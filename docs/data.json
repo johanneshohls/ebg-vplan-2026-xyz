@@ -1,7 +1,7 @@
 {
  "schule": "Ernst-Barlach-Gymnasium",
- "generiert": "27.11.2026, 22:54 Uhr",
- "last_changed": "2026-11-27T13:55:00",
+ "generiert": "28.11.2026, 13:50 Uhr",
+ "last_changed": "2026-11-28T09:00:00",
  "lehrer": [
   "Bar",
   "Bes",
@@ -21517,7 +21517,7 @@
    "tage": {
     "20261130": {
      "datum": "Montag, 30. November 2026",
-     "zeitstempel": "27.11.2026, 13:55",
+     "zeitstempel": "28.11.2026, 09:00",
      "tagesinfo": [],
      "lehrer": {
       "Bar": {
@@ -22127,7 +22127,24 @@
        ]
       },
       "Hin": {
-       "entries": [],
+       "entries": [
+        {
+         "stunde": "3",
+         "fach": "Geo",
+         "klasse": "9B",
+         "raum": "103",
+         "info": "für Geo See, s. IServ: Aufgaben durch FL erteilt",
+         "geaendert": true
+        },
+        {
+         "stunde": "4",
+         "fach": "Geo",
+         "klasse": "9B",
+         "raum": "103",
+         "info": "für Geo See, s. IServ: Aufgaben durch FL erteilt",
+         "geaendert": true
+        }
+       ],
        "aufsichten": []
       },
       "Hofm": {
@@ -23273,35 +23290,35 @@
        "entries": [
         {
          "stunde": "1",
-         "fach": "geo2",
-         "klasse": "11D,11A-11C,11E",
-         "raum": "105",
-         "info": "",
-         "geaendert": false
+         "fach": "---",
+         "klasse": "",
+         "raum": "",
+         "info": "Geo 11D,11A-11C,11E selbst. (v), s. IServ: Aufgaben durch FL erteilt; kann zu Hause erledigt werden",
+         "geaendert": true
         },
         {
          "stunde": "2",
-         "fach": "geo2",
-         "klasse": "11D,11A-11C,11E",
-         "raum": "105",
-         "info": "",
-         "geaendert": false
+         "fach": "---",
+         "klasse": "",
+         "raum": "",
+         "info": "Geo 11D,11A-11C,11E selbst. (v), s. IServ: Aufgaben durch FL erteilt; kann zu Hause erledigt werden",
+         "geaendert": true
         },
         {
          "stunde": "3",
-         "fach": "Geo",
-         "klasse": "9B",
-         "raum": "103",
-         "info": "",
-         "geaendert": false
+         "fach": "---",
+         "klasse": "",
+         "raum": "",
+         "info": "Geo 9B Hin, s. IServ: Aufgaben durch FL erteilt",
+         "geaendert": true
         },
         {
          "stunde": "4",
-         "fach": "Geo",
-         "klasse": "9B",
-         "raum": "103",
-         "info": "",
-         "geaendert": false
+         "fach": "---",
+         "klasse": "",
+         "raum": "",
+         "info": "Geo 9B Hin, s. IServ: Aufgaben durch FL erteilt",
+         "geaendert": true
         }
        ],
        "aufsichten": []
@@ -23683,7 +23700,7 @@
     },
     "20261201": {
      "datum": "Dienstag, 01. Dezember 2026",
-     "zeitstempel": "27.11.2026, 13:55",
+     "zeitstempel": "28.11.2026, 09:00",
      "tagesinfo": [
       "Das Sekretariat ist heute nicht besetzt.",
       "Verkauf der Weihnachtskarten erfolgt bei Frau Carrie (Cafeteria)."
@@ -23863,19 +23880,35 @@
         },
         {
          "stunde": "5",
+         "fach": "---",
+         "klasse": "",
+         "raum": "",
+         "info": "Ku 8A verlegt nach Mi (02.12.) St.5",
+         "geaendert": true
+        },
+        {
+         "stunde": "5",
          "fach": "Ku",
-         "klasse": "8A",
-         "raum": "001",
-         "info": "",
-         "geaendert": false
+         "klasse": "8B",
+         "raum": "207",
+         "info": "für Ku Rat",
+         "geaendert": true
+        },
+        {
+         "stunde": "6",
+         "fach": "---",
+         "klasse": "",
+         "raum": "",
+         "info": "Ku 8A verlegt nach Mi (02.12.) St.6",
+         "geaendert": true
         },
         {
          "stunde": "6",
          "fach": "Ku",
-         "klasse": "8A",
-         "raum": "001",
-         "info": "",
-         "geaendert": false
+         "klasse": "8B",
+         "raum": "207",
+         "info": "für Ku Rat",
+         "geaendert": true
         }
        ],
        "aufsichten": []
@@ -24373,6 +24406,22 @@
          "raum": "Co3",
          "info": "",
          "geaendert": false
+        },
+        {
+         "stunde": "5",
+         "fach": "AWT",
+         "klasse": "8A",
+         "raum": "001",
+         "info": "AWT 8A statt Mi (02.12.) St.5",
+         "geaendert": true
+        },
+        {
+         "stunde": "6",
+         "fach": "AWT",
+         "klasse": "8A",
+         "raum": "001",
+         "info": "AWT 8A statt Mi (02.12.) St.6",
+         "geaendert": true
         },
         {
          "stunde": "7",
@@ -25289,19 +25338,19 @@
         },
         {
          "stunde": "5",
-         "fach": "Ku",
-         "klasse": "8B",
-         "raum": "207",
-         "info": "",
-         "geaendert": false
+         "fach": "---",
+         "klasse": "",
+         "raum": "",
+         "info": "Ku 8B Bob",
+         "geaendert": true
         },
         {
          "stunde": "6",
-         "fach": "Ku",
-         "klasse": "8B",
-         "raum": "207",
-         "info": "",
-         "geaendert": false
+         "fach": "---",
+         "klasse": "",
+         "raum": "",
+         "info": "Ku 8B Bob",
+         "geaendert": true
         }
        ],
        "aufsichten": [
@@ -25444,19 +25493,19 @@
        "entries": [
         {
          "stunde": "1",
-         "fach": "GEO2",
-         "klasse": "11D,11A-11C,11E",
-         "raum": "105",
-         "info": "",
-         "geaendert": false
+         "fach": "---",
+         "klasse": "",
+         "raum": "",
+         "info": "Geo 11D,11A-11C,11E selbst. (v), s. IServ: Aufgaben durch FL erteilt; kann zu Hause erledigt werden",
+         "geaendert": true
         },
         {
          "stunde": "2",
-         "fach": "GEO2",
-         "klasse": "11D,11A-11C,11E",
-         "raum": "105",
-         "info": "",
-         "geaendert": false
+         "fach": "---",
+         "klasse": "",
+         "raum": "",
+         "info": "Geo 11D,11A-11C,11E selbst. (v), s. IServ: Aufgaben durch FL erteilt; kann zu Hause erledigt werden",
+         "geaendert": true
         }
        ],
        "aufsichten": []
@@ -25740,7 +25789,7 @@
     },
     "20261202": {
      "datum": "Mittwoch, 02. Dezember 2026",
-     "zeitstempel": "27.11.2026, 13:55",
+     "zeitstempel": "28.11.2026, 09:00",
      "tagesinfo": [
       "Das Sekretariat ist heute nicht besetzt.",
       "Verkauf der Weihnachtskarten erfolgt bei Frau Carrie (Cafeteria).",
@@ -25934,6 +25983,22 @@
          "raum": "205",
          "info": "",
          "geaendert": false
+        },
+        {
+         "stunde": "5",
+         "fach": "Ku",
+         "klasse": "8A",
+         "raum": "001",
+         "info": "Ku 8A statt Di (01.12.) St.5",
+         "geaendert": true
+        },
+        {
+         "stunde": "6",
+         "fach": "Ku",
+         "klasse": "8A",
+         "raum": "001",
+         "info": "Ku 8A statt Di (01.12.) St.6",
+         "geaendert": true
         }
        ],
        "aufsichten": []
@@ -26352,19 +26417,19 @@
         },
         {
          "stunde": "5",
-         "fach": "AWT",
-         "klasse": "8A",
-         "raum": "001",
-         "info": "",
-         "geaendert": false
+         "fach": "---",
+         "klasse": "",
+         "raum": "",
+         "info": "AWT 8A gehalten am Di (01.12.) St.5",
+         "geaendert": true
         },
         {
          "stunde": "6",
-         "fach": "AWT",
-         "klasse": "8A",
-         "raum": "001",
-         "info": "",
-         "geaendert": false
+         "fach": "---",
+         "klasse": "",
+         "raum": "",
+         "info": "AWT 8A gehalten am Di (01.12.) St.6",
+         "geaendert": true
         },
         {
          "stunde": "7",
@@ -27110,6 +27175,22 @@
          "geaendert": false
         },
         {
+         "stunde": "3",
+         "fach": "Bio",
+         "klasse": "7D",
+         "raum": "204",
+         "info": "für Bio See, s. IServ: Aufgaben durch FL erteilt",
+         "geaendert": true
+        },
+        {
+         "stunde": "4",
+         "fach": "Bio",
+         "klasse": "7D",
+         "raum": "204",
+         "info": "für Bio See, s. IServ: Aufgaben durch FL erteilt",
+         "geaendert": true
+        },
+        {
          "stunde": "5",
          "fach": "Bio",
          "klasse": "7A",
@@ -27379,51 +27460,51 @@
        "entries": [
         {
          "stunde": "1",
-         "fach": "bio2",
-         "klasse": "11A-11E",
-         "raum": "204",
-         "info": "",
-         "geaendert": false
+         "fach": "---",
+         "klasse": "",
+         "raum": "",
+         "info": "Bio 11A-11E selbst. (v), s. IServ: Aufgaben durch FL erteilt; kann zu Hause erledigt werden",
+         "geaendert": true
         },
         {
          "stunde": "2",
-         "fach": "bio2",
-         "klasse": "11A-11E",
-         "raum": "204",
-         "info": "",
-         "geaendert": false
+         "fach": "---",
+         "klasse": "",
+         "raum": "",
+         "info": "Bio 11A-11E selbst. (v), s. IServ: Aufgaben durch FL erteilt; kann zu Hause erledigt werden",
+         "geaendert": true
         },
         {
          "stunde": "3",
-         "fach": "Bio",
-         "klasse": "7D",
-         "raum": "204",
-         "info": "",
-         "geaendert": false
+         "fach": "---",
+         "klasse": "",
+         "raum": "",
+         "info": "Bio 7D Ost, s. IServ: Aufgaben durch FL erteilt",
+         "geaendert": true
         },
         {
          "stunde": "4",
-         "fach": "Bio",
-         "klasse": "7D",
-         "raum": "204",
-         "info": "",
-         "geaendert": false
+         "fach": "---",
+         "klasse": "",
+         "raum": "",
+         "info": "Bio 7D Ost, s. IServ: Aufgaben durch FL erteilt",
+         "geaendert": true
         },
         {
          "stunde": "5",
-         "fach": "GEO2",
-         "klasse": "11D,11A-11C,11E",
-         "raum": "105",
-         "info": "",
-         "geaendert": false
+         "fach": "---",
+         "klasse": "",
+         "raum": "",
+         "info": "Geo 11D,11A-11C,11E selbst. (v), s. IServ: Aufgaben durch FL erteilt",
+         "geaendert": true
         },
         {
          "stunde": "6",
-         "fach": "GEO2",
-         "klasse": "11D,11A-11C,11E",
-         "raum": "105",
-         "info": "",
-         "geaendert": false
+         "fach": "---",
+         "klasse": "",
+         "raum": "",
+         "info": "Geo 11D,11A-11C,11E selbst. (v), s. IServ: Aufgaben durch FL erteilt",
+         "geaendert": true
         }
        ],
        "aufsichten": []
@@ -27724,7 +27805,7 @@
     },
     "20261203": {
      "datum": "Donnerstag, 03. Dezember 2026",
-     "zeitstempel": "27.11.2026, 13:55",
+     "zeitstempel": "28.11.2026, 09:00",
      "tagesinfo": [
       "2. Block: Chorprobe in der Aula für MUE 11+12, Club 8",
       "3. Block: Chorprobe in der Palmberghalle für MUE 11+12, Club 8"
@@ -29779,7 +29860,7 @@
     },
     "20261204": {
      "datum": "Freitag, 04. Dezember 2026",
-     "zeitstempel": "27.11.2026, 13:55",
+     "zeitstempel": "28.11.2026, 09:00",
      "tagesinfo": [
       "3. Block: Chorprobe in der Pamberghalle für MUE 11+12, Club 8"
      ],
