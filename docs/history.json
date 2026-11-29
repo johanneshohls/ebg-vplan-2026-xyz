@@ -1777,5 +1777,31 @@
    "Std 8 (14:25): für Ch Kno, Raumänderung"
   ],
   "zeitstempel": "11.11.2026, 11:07"
+ },
+ {
+  "timestamp": "2026-11-29T10:55:09.935888",
+  "lehrer": "Hol",
+  "datum": "Montag, 30. November 2026",
+  "date_key": "20261130",
+  "changes": [
+   "Std 3 (09:40): Ge 10C Isb (für En)",
+   "Std 4 (10:25): Ge 10C Isb (für En)",
+   "Std 5 (11:40): En 12A-12D selbst. (v), Weiterarbeit am Projekt",
+   "Std 6 (12:25): En 12A-12D selbst. (v), Weiterarbeit am Projekt",
+   "Std 7 (13:40): Fr 11D,11A-11C,11E selbst. (v), s. IServ: Aufgaben durch FL erteilt; kann zu Hause erledigt werden",
+   "Std 8 (14:25): Fr 11D,11A-11C,11E selbst. (v), s. IServ: Aufgaben durch FL erteilt; kann zu Hause erledigt werden"
+  ],
+  "zeitstempel": "29.11.2026, 11:50"
+ },
+ {
+  "timestamp": "2026-11-29T10:55:09.935888",
+  "lehrer": "Isb",
+  "datum": "Montag, 30. November 2026",
+  "date_key": "20261130",
+  "changes": [
+   "Std 3 (09:40): für En Hol",
+   "Std 4 (10:25): für En Hol"
+  ],
+  "zeitstempel": "29.11.2026, 11:50"
  }
 ]

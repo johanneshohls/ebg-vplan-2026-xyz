@@ -1,7 +1,7 @@
 {
  "schule": "Ernst-Barlach-Gymnasium",
- "generiert": "29.11.2026, 10:50 Uhr",
- "last_changed": "2026-11-28T09:00:00",
+ "generiert": "29.11.2026, 10:55 Uhr",
+ "last_changed": "2026-11-29T11:50:00",
  "lehrer": [
   "Bar",
   "Bes",
@@ -21517,7 +21517,7 @@
    "tage": {
     "20261130": {
      "datum": "Montag, 30. November 2026",
-     "zeitstempel": "28.11.2026, 09:00",
+     "zeitstempel": "29.11.2026, 11:50",
      "tagesinfo": [],
      "lehrer": {
       "Bar": {
@@ -22208,51 +22208,51 @@
        "entries": [
         {
          "stunde": "3",
-         "fach": "En",
-         "klasse": "10C",
-         "raum": "005",
-         "info": "",
-         "geaendert": false
+         "fach": "---",
+         "klasse": "",
+         "raum": "",
+         "info": "Ge 10C Isb (für En)",
+         "geaendert": true
         },
         {
          "stunde": "4",
-         "fach": "En",
-         "klasse": "10C",
-         "raum": "005",
-         "info": "",
-         "geaendert": false
+         "fach": "---",
+         "klasse": "",
+         "raum": "",
+         "info": "Ge 10C Isb (für En)",
+         "geaendert": true
         },
         {
          "stunde": "5",
-         "fach": "EN2",
-         "klasse": "12A-12D",
-         "raum": "007",
-         "info": "",
-         "geaendert": false
+         "fach": "---",
+         "klasse": "",
+         "raum": "",
+         "info": "En 12A-12D selbst. (v), Weiterarbeit am Projekt",
+         "geaendert": true
         },
         {
          "stunde": "6",
-         "fach": "EN2",
-         "klasse": "12A-12D",
-         "raum": "007",
-         "info": "",
-         "geaendert": false
+         "fach": "---",
+         "klasse": "",
+         "raum": "",
+         "info": "En 12A-12D selbst. (v), Weiterarbeit am Projekt",
+         "geaendert": true
         },
         {
          "stunde": "7",
-         "fach": "fr1",
-         "klasse": "11D,11A-11C,11E",
-         "raum": "005",
-         "info": "",
-         "geaendert": false
+         "fach": "---",
+         "klasse": "",
+         "raum": "",
+         "info": "Fr 11D,11A-11C,11E selbst. (v), s. IServ: Aufgaben durch FL erteilt; kann zu Hause erledigt werden",
+         "geaendert": true
         },
         {
          "stunde": "8",
-         "fach": "fr1",
-         "klasse": "11D,11A-11C,11E",
-         "raum": "005",
-         "info": "",
-         "geaendert": false
+         "fach": "---",
+         "klasse": "",
+         "raum": "",
+         "info": "Fr 11D,11A-11C,11E selbst. (v), s. IServ: Aufgaben durch FL erteilt; kann zu Hause erledigt werden",
+         "geaendert": true
         }
        ],
        "aufsichten": []
@@ -22388,6 +22388,22 @@
       },
       "Isb": {
        "entries": [
+        {
+         "stunde": "3",
+         "fach": "Ge",
+         "klasse": "10C",
+         "raum": "005",
+         "info": "für En Hol",
+         "geaendert": true
+        },
+        {
+         "stunde": "4",
+         "fach": "Ge",
+         "klasse": "10C",
+         "raum": "005",
+         "info": "für En Hol",
+         "geaendert": true
+        },
         {
          "stunde": "7",
          "fach": "Ge",
