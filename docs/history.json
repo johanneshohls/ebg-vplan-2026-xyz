@@ -1723,5 +1723,16 @@
    "Std 6 (12:25): für Ma Leu, Raumänderung"
   ],
   "zeitstempel": "30.11.2026, 09:30"
+ },
+ {
+  "timestamp": "2026-11-30T08:50:10.538002",
+  "lehrer": "Hön",
+  "datum": "Montag, 30. November 2026",
+  "date_key": "20261130",
+  "changes": [
+   "Std 7 (13:40): für De Jur, Klausur; Aula",
+   "Std 8 (14:25): für De Jur, Klausur; Aula"
+  ],
+  "zeitstempel": "30.11.2026, 09:49"
  }
 ]
