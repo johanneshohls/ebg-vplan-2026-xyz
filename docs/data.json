@@ -1,7 +1,7 @@
 {
  "schule": "Ernst-Barlach-Gymnasium",
- "generiert": "01.12.2026, 19:30 Uhr",
- "last_changed": "2026-12-01T13:36:00",
+ "generiert": "01.12.2026, 19:35 Uhr",
+ "last_changed": "2026-12-01T20:33:00",
  "lehrer": [
   "Bar",
   "Bes",
@@ -17045,7 +17045,7 @@
     },
     "20261203": {
      "datum": "Donnerstag, 03. Dezember 2026",
-     "zeitstempel": "01.12.2026, 13:34",
+     "zeitstempel": "01.12.2026, 20:33",
      "tagesinfo": [
       "2. Block: Chorprobe in der Aula für MUE 11+12, Club 8",
       "3. Block: Chorprobe in der Palmberghalle für MUE 11+12, Club 8"
@@ -18792,51 +18792,51 @@
        "entries": [
         {
          "stunde": "1",
-         "fach": "Geo",
-         "klasse": "9C",
-         "raum": "005",
-         "info": "",
-         "geaendert": false
+         "fach": "---",
+         "klasse": "",
+         "raum": "",
+         "info": "Geo 9C Sto, s. IServ: Aufgaben durch FL erteilt; Anwesenheitspflicht",
+         "geaendert": true
         },
         {
          "stunde": "2",
-         "fach": "Geo",
-         "klasse": "9C",
-         "raum": "005",
-         "info": "",
-         "geaendert": false
+         "fach": "---",
+         "klasse": "",
+         "raum": "",
+         "info": "Geo 9C Sto, s. IServ: Aufgaben durch FL erteilt; Anwesenheitspflicht",
+         "geaendert": true
         },
         {
          "stunde": "3",
-         "fach": "GEO2",
-         "klasse": "11D,11A-11C,11E",
-         "raum": "105",
-         "info": "",
-         "geaendert": false
+         "fach": "---",
+         "klasse": "",
+         "raum": "",
+         "info": "Geo 11D,11A-11C,11E selbst. (v), s. IServ: Aufgaben durch FL erteilt; Anwesenheitspflicht",
+         "geaendert": true
         },
         {
          "stunde": "4",
-         "fach": "GEO2",
-         "klasse": "11D,11A-11C,11E",
-         "raum": "105",
-         "info": "",
-         "geaendert": false
+         "fach": "---",
+         "klasse": "",
+         "raum": "",
+         "info": "Geo 11D,11A-11C,11E selbst. (v), s. IServ: Aufgaben durch FL erteilt; Anwesenheitspflicht",
+         "geaendert": true
         },
         {
          "stunde": "7",
-         "fach": "Bio",
-         "klasse": "10A",
-         "raum": "201",
-         "info": "",
-         "geaendert": false
+         "fach": "---",
+         "klasse": "",
+         "raum": "",
+         "info": "Bio 10A selbst. (v), s. IServ: Aufgaben durch FL erteilt; kann zu Hause erledigt werden",
+         "geaendert": true
         },
         {
          "stunde": "8",
-         "fach": "Bio",
-         "klasse": "10A",
-         "raum": "201",
-         "info": "",
-         "geaendert": false
+         "fach": "---",
+         "klasse": "",
+         "raum": "",
+         "info": "Bio 10A selbst. (v), s. IServ: Aufgaben durch FL erteilt; kann zu Hause erledigt werden",
+         "geaendert": true
         }
        ],
        "aufsichten": []
@@ -18883,7 +18883,24 @@
        "aufsichten": []
       },
       "Sto": {
-       "entries": [],
+       "entries": [
+        {
+         "stunde": "1",
+         "fach": "Geo",
+         "klasse": "9C",
+         "raum": "005",
+         "info": "für Geo See, s. IServ: Aufgaben durch FL erteilt; Anwesenheitspflicht",
+         "geaendert": true
+        },
+        {
+         "stunde": "2",
+         "fach": "Geo",
+         "klasse": "9C",
+         "raum": "005",
+         "info": "für Geo See, s. IServ: Aufgaben durch FL erteilt; Anwesenheitspflicht",
+         "geaendert": true
+        }
+       ],
        "aufsichten": []
       },
       "Stu": {
