@@ -1,7 +1,7 @@
 {
  "schule": "Ernst-Barlach-Gymnasium",
- "generiert": "01.12.2026, 12:35 Uhr",
- "last_changed": "2026-12-01T13:34:00",
+ "generiert": "01.12.2026, 12:40 Uhr",
+ "last_changed": "2026-12-01T13:36:00",
  "lehrer": [
   "Bar",
   "Bes",
@@ -19116,7 +19116,7 @@
     },
     "20261204": {
      "datum": "Freitag, 04. Dezember 2026",
-     "zeitstempel": "01.12.2026, 13:34",
+     "zeitstempel": "01.12.2026, 13:36",
      "tagesinfo": [
       "3. Block: Chorprobe in der Pamberghalle für MUE 11+12, Club 8"
      ],
@@ -20522,19 +20522,19 @@
         },
         {
          "stunde": "3",
-         "fach": "---",
-         "klasse": "",
-         "raum": "",
-         "info": "Ma 11D,11A-11C,11E selbst. (v), s. IServ: Aufgaben durch FL erteilt; Anwesenheitspflicht",
-         "geaendert": true
+         "fach": "ma2",
+         "klasse": "11D,11A-11C,11E",
+         "raum": "Co2",
+         "info": "",
+         "geaendert": false
         },
         {
          "stunde": "4",
-         "fach": "---",
-         "klasse": "",
-         "raum": "",
-         "info": "Ma 11D,11A-11C,11E selbst. (v), s. IServ: Aufgaben durch FL erteilt; Anwesenheitspflicht",
-         "geaendert": true
+         "fach": "ma2",
+         "klasse": "11D,11A-11C,11E",
+         "raum": "Co2",
+         "info": "",
+         "geaendert": false
         },
         {
          "stunde": "5",
