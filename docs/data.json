@@ -1,7 +1,7 @@
 {
  "schule": "Ernst-Barlach-Gymnasium",
- "generiert": "02.12.2026, 09:55 Uhr",
- "last_changed": "2026-12-02T06:59:00",
+ "generiert": "02.12.2026, 10:00 Uhr",
+ "last_changed": "2026-12-02T10:55:00",
  "lehrer": [
   "Bar",
   "Bes",
@@ -17069,7 +17069,7 @@
     },
     "20261203": {
      "datum": "Donnerstag, 03. Dezember 2026",
-     "zeitstempel": "01.12.2026, 20:33",
+     "zeitstempel": "02.12.2026, 10:55",
      "tagesinfo": [
       "2. Block: Chorprobe in der Aula für MUE 11+12, Club 8",
       "3. Block: Chorprobe in der Palmberghalle für MUE 11+12, Club 8"
@@ -18721,18 +18721,18 @@
         },
         {
          "stunde": "5",
-         "fach": "thea2",
-         "klasse": "11A-11E",
-         "raum": "Co1",
-         "info": "für Thea Schil, Raumänderung",
+         "fach": "---",
+         "klasse": "",
+         "raum": "",
+         "info": "thea2 11D,11A-11C,11E fällt aus",
          "geaendert": true
         },
         {
          "stunde": "6",
-         "fach": "thea2",
-         "klasse": "11A-11E",
-         "raum": "Co1",
-         "info": "für Thea Schil, Raumänderung",
+         "fach": "---",
+         "klasse": "",
+         "raum": "",
+         "info": "thea2 11D,11A-11C,11E fällt aus",
          "geaendert": true
         }
        ],
