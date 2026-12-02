@@ -1,7 +1,7 @@
 {
  "schule": "Ernst-Barlach-Gymnasium",
- "generiert": "02.12.2026, 05:55 Uhr",
- "last_changed": "2026-12-01T20:36:00",
+ "generiert": "02.12.2026, 06:00 Uhr",
+ "last_changed": "2026-12-02T06:59:00",
  "lehrer": [
   "Bar",
   "Bes",
@@ -15013,7 +15013,7 @@
     },
     "20261202": {
      "datum": "Mittwoch, 02. Dezember 2026",
-     "zeitstempel": "01.12.2026, 13:34",
+     "zeitstempel": "02.12.2026, 06:59",
      "tagesinfo": [
       "Das Sekretariat ist heute nicht besetzt.",
       "Verkauf der Weihnachtskarten erfolgt bei Frau Carrie (Cafeteria).",
@@ -15745,7 +15745,7 @@
          "fach": "Ma",
          "klasse": "9A",
          "raum": "104",
-         "info": "",
+         "info": "für Ma Hoh, Hospitation",
          "geaendert": false
         },
         {
@@ -15755,6 +15755,14 @@
          "raum": "104",
          "info": "",
          "geaendert": false
+        },
+        {
+         "stunde": "3",
+         "fach": "Ma",
+         "klasse": "",
+         "raum": "",
+         "info": "Gespräch",
+         "geaendert": true
         },
         {
          "stunde": "5",
@@ -16474,6 +16482,22 @@
       },
       "Pel": {
        "entries": [
+        {
+         "stunde": "1",
+         "fach": "Ma",
+         "klasse": "",
+         "raum": "",
+         "info": "Hospitation",
+         "geaendert": true
+        },
+        {
+         "stunde": "3",
+         "fach": "Ma",
+         "klasse": "",
+         "raum": "",
+         "info": "Gespräch",
+         "geaendert": true
+        },
         {
          "stunde": "5",
          "fach": "Ch",

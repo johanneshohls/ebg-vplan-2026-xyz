@@ -1999,5 +1999,27 @@
    "Hinweis: 12D (Con): R 201"
   ],
   "zeitstempel": "01.12.2026, 20:36"
+ },
+ {
+  "timestamp": "2026-12-02T06:00:14.061857",
+  "lehrer": "Hoh",
+  "datum": "Mittwoch, 02. Dezember 2026",
+  "date_key": "20261202",
+  "changes": [
+   "Std 1 (07:40): für Ma Hoh, Hospitation",
+   "Std 3 (09:40): Gespräch"
+  ],
+  "zeitstempel": "02.12.2026, 06:59"
+ },
+ {
+  "timestamp": "2026-12-02T06:00:14.061857",
+  "lehrer": "Pel",
+  "datum": "Mittwoch, 02. Dezember 2026",
+  "date_key": "20261202",
+  "changes": [
+   "Std 1 (07:40): Hospitation",
+   "Std 3 (09:40): Gespräch"
+  ],
+  "zeitstempel": "02.12.2026, 06:59"
  }
 ]
