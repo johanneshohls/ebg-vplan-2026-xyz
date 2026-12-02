@@ -1963,5 +1963,78 @@
    "Std 6 (12:25): thea2 11D,11A-11C,11E fällt aus"
   ],
   "zeitstempel": "02.12.2026, 10:55"
+ },
+ {
+  "timestamp": "2026-12-02T14:00:13.682065",
+  "lehrer": "Hun",
+  "datum": "Donnerstag, 03. Dezember 2026",
+  "date_key": "20261203",
+  "changes": [
+   "Std 3 (09:40): für eRe Rat, Aufgaben b itte aus R 308 abholen!",
+   "Std 4 (10:25): für eRe Rat, Aufgaben b itte aus R 308 abholen!"
+  ],
+  "zeitstempel": "02.12.2026, 14:59"
+ },
+ {
+  "timestamp": "2026-12-02T14:00:13.682065",
+  "lehrer": "Käc",
+  "datum": "Donnerstag, 03. Dezember 2026",
+  "date_key": "20261203",
+  "changes": [
+   "Planänderung (Details nicht spezifiziert)"
+  ],
+  "zeitstempel": "02.12.2026, 14:59"
+ },
+ {
+  "timestamp": "2026-12-02T14:00:13.682065",
+  "lehrer": "Lan",
+  "datum": "Donnerstag, 03. Dezember 2026",
+  "date_key": "20261203",
+  "changes": [
+   "Planänderung (Details nicht spezifiziert)"
+  ],
+  "zeitstempel": "02.12.2026, 14:59"
+ },
+ {
+  "timestamp": "2026-12-02T14:00:13.682065",
+  "lehrer": "Bes",
+  "datum": "Freitag, 04. Dezember 2026",
+  "date_key": "20261204",
+  "changes": [
+   "Std 5 (11:40): für Ma Bes, Videokonferenz-Betreuung durch Fachlehrer",
+   "Std 6 (12:25): für Ma Bes, Videokonferenz-Betreuung durch Fachlehrer"
+  ],
+  "zeitstempel": "02.12.2026, 14:59"
+ },
+ {
+  "timestamp": "2026-12-02T14:00:13.682065",
+  "lehrer": "Bob",
+  "datum": "Freitag, 04. Dezember 2026",
+  "date_key": "20261204",
+  "changes": [
+   "Planänderung (Details nicht spezifiziert)"
+  ],
+  "zeitstempel": "02.12.2026, 14:59"
+ },
+ {
+  "timestamp": "2026-12-02T14:00:13.682065",
+  "lehrer": "Fel",
+  "datum": "Freitag, 04. Dezember 2026",
+  "date_key": "20261204",
+  "changes": [
+   "Std 7 (13:40): Span 12A-12D selbst. (v), s. IServ: Aufgaben durch FL erteilt; kann zu Hause erledigt werden",
+   "Std 8 (14:25): Span 12A-12D selbst. (v), s. IServ: Aufgaben durch FL erteilt; kann zu Hause erledigt werden"
+  ],
+  "zeitstempel": "02.12.2026, 14:59"
+ },
+ {
+  "timestamp": "2026-12-02T14:00:13.682065",
+  "lehrer": "Lan",
+  "datum": "Freitag, 04. Dezember 2026",
+  "date_key": "20261204",
+  "changes": [
+   "Planänderung (Details nicht spezifiziert)"
+  ],
+  "zeitstempel": "02.12.2026, 14:59"
  }
 ]

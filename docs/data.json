@@ -1,7 +1,7 @@
 {
  "schule": "Ernst-Barlach-Gymnasium",
- "generiert": "02.12.2026, 13:55 Uhr",
- "last_changed": "2026-12-02T10:55:00",
+ "generiert": "02.12.2026, 14:00 Uhr",
+ "last_changed": "2026-12-02T14:59:00",
  "lehrer": [
   "Bar",
   "Bes",
@@ -17069,7 +17069,7 @@
     },
     "20261203": {
      "datum": "Donnerstag, 03. Dezember 2026",
-     "zeitstempel": "02.12.2026, 10:55",
+     "zeitstempel": "02.12.2026, 14:59",
      "tagesinfo": [
       "2. Block: Chorprobe in der Aula für MUE 11+12, Club 8",
       "3. Block: Chorprobe in der Palmberghalle für MUE 11+12, Club 8"
@@ -17979,22 +17979,6 @@
          "raum": "001",
          "info": "für eRe Rat, Aufgaben b itte aus R 308 abholen!",
          "geaendert": true
-        },
-        {
-         "stunde": "5",
-         "fach": "Ch",
-         "klasse": "10D",
-         "raum": "207",
-         "info": "für AWT Lan",
-         "geaendert": true
-        },
-        {
-         "stunde": "6",
-         "fach": "Ch",
-         "klasse": "10D",
-         "raum": "207",
-         "info": "für AWT Lan",
-         "geaendert": true
         }
        ],
        "aufsichten": []
@@ -18086,22 +18070,6 @@
       },
       "Käc": {
        "entries": [
-        {
-         "stunde": "1",
-         "fach": "Ma",
-         "klasse": "8C",
-         "raum": "101",
-         "info": "für AWT Lan",
-         "geaendert": true
-        },
-        {
-         "stunde": "2",
-         "fach": "Ma",
-         "klasse": "8C",
-         "raum": "101",
-         "info": "für AWT Lan",
-         "geaendert": true
-        },
         {
          "stunde": "5",
          "fach": "Ph",
@@ -18226,35 +18194,35 @@
        "entries": [
         {
          "stunde": "1",
-         "fach": "---",
-         "klasse": "",
-         "raum": "",
-         "info": "Ma 8C Käc (für AWT)",
-         "geaendert": true
+         "fach": "AWT",
+         "klasse": "8C",
+         "raum": "101",
+         "info": "",
+         "geaendert": false
         },
         {
          "stunde": "2",
-         "fach": "---",
-         "klasse": "",
-         "raum": "",
-         "info": "Ma 8C Käc (für AWT)",
-         "geaendert": true
+         "fach": "AWT",
+         "klasse": "8C",
+         "raum": "101",
+         "info": "",
+         "geaendert": false
         },
         {
          "stunde": "5",
-         "fach": "---",
-         "klasse": "",
-         "raum": "",
-         "info": "Ch 10D Hun (für AWT)",
-         "geaendert": true
+         "fach": "AWT",
+         "klasse": "10D",
+         "raum": "102",
+         "info": "",
+         "geaendert": false
         },
         {
          "stunde": "6",
-         "fach": "---",
-         "klasse": "",
-         "raum": "",
-         "info": "Ch 10D Hun (für AWT)",
-         "geaendert": true
+         "fach": "AWT",
+         "klasse": "10D",
+         "raum": "102",
+         "info": "",
+         "geaendert": false
         }
        ],
        "aufsichten": []
@@ -19157,7 +19125,7 @@
     },
     "20261204": {
      "datum": "Freitag, 04. Dezember 2026",
-     "zeitstempel": "01.12.2026, 20:36",
+     "zeitstempel": "02.12.2026, 14:59",
      "tagesinfo": [
       "3. Block: Chorprobe in der Pamberghalle für MUE 11+12, Club 8",
       "Studienbuchausgabe: Jahrgang 12: 07:30-07:40 Uhr",
@@ -19208,17 +19176,17 @@
         {
          "stunde": "5",
          "fach": "ma3",
-         "klasse": "11D,11A-11C,11E",
+         "klasse": "11A-11E",
          "raum": "102",
-         "info": "",
+         "info": "für Ma Bes, Videokonferenz-Betreuung durch Fachlehrer",
          "geaendert": false
         },
         {
          "stunde": "6",
          "fach": "ma3",
-         "klasse": "11D,11A-11C,11E",
+         "klasse": "11A-11E",
          "raum": "102",
-         "info": "",
+         "info": "für Ma Bes, Videokonferenz-Betreuung durch Fachlehrer",
          "geaendert": false
         }
        ],
@@ -19290,22 +19258,6 @@
       },
       "Bob": {
        "entries": [
-        {
-         "stunde": "1",
-         "fach": "As",
-         "klasse": "9D",
-         "raum": "K07",
-         "info": "für AWT Lan",
-         "geaendert": true
-        },
-        {
-         "stunde": "2",
-         "fach": "As",
-         "klasse": "9D",
-         "raum": "K07",
-         "info": "für AWT Lan",
-         "geaendert": true
-        },
         {
          "stunde": "3",
          "fach": "Ch",
@@ -19557,22 +19509,6 @@
       },
       "Fel": {
        "entries": [
-        {
-         "stunde": "3",
-         "fach": "AWT",
-         "klasse": "10A",
-         "raum": "Co1",
-         "info": "für AWT Lan",
-         "geaendert": true
-        },
-        {
-         "stunde": "4",
-         "fach": "AWT",
-         "klasse": "10A",
-         "raum": "Co1",
-         "info": "für AWT Lan",
-         "geaendert": true
-        },
         {
          "stunde": "5",
          "fach": "Span",
@@ -20498,51 +20434,51 @@
        "entries": [
         {
          "stunde": "1",
-         "fach": "---",
-         "klasse": "",
-         "raum": "",
-         "info": "As 9D Bob (für AWT)",
-         "geaendert": true
+         "fach": "AWT",
+         "klasse": "9D",
+         "raum": "K07",
+         "info": "",
+         "geaendert": false
         },
         {
          "stunde": "2",
-         "fach": "---",
-         "klasse": "",
-         "raum": "",
-         "info": "As 9D Bob (für AWT)",
-         "geaendert": true
+         "fach": "AWT",
+         "klasse": "9D",
+         "raum": "K07",
+         "info": "",
+         "geaendert": false
         },
         {
          "stunde": "3",
-         "fach": "---",
-         "klasse": "",
-         "raum": "",
-         "info": "AWT 10A Fel",
-         "geaendert": true
+         "fach": "AWT",
+         "klasse": "10A",
+         "raum": "Co1",
+         "info": "",
+         "geaendert": false
         },
         {
          "stunde": "4",
-         "fach": "---",
-         "klasse": "",
-         "raum": "",
-         "info": "AWT 10A Fel",
-         "geaendert": true
+         "fach": "AWT",
+         "klasse": "10A",
+         "raum": "Co1",
+         "info": "",
+         "geaendert": false
         },
         {
          "stunde": "5",
-         "fach": "---",
-         "klasse": "",
-         "raum": "",
-         "info": "W 11D,11A-11C,11E selbst. (v), s. IServ: Aufgaben durch FL erteilt",
-         "geaendert": true
+         "fach": "w1",
+         "klasse": "11D,11A-11C,11E",
+         "raum": "106",
+         "info": "",
+         "geaendert": false
         },
         {
          "stunde": "6",
-         "fach": "---",
-         "klasse": "",
-         "raum": "",
-         "info": "W 11D,11A-11C,11E selbst. (v), s. IServ: Aufgaben durch FL erteilt",
-         "geaendert": true
+         "fach": "w1",
+         "klasse": "11D,11A-11C,11E",
+         "raum": "106",
+         "info": "",
+         "geaendert": false
         }
        ],
        "aufsichten": []
