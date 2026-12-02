@@ -1,7 +1,7 @@
 {
  "schule": "Ernst-Barlach-Gymnasium",
- "generiert": "02.12.2026, 19:45 Uhr",
- "last_changed": "2026-12-02T16:50:00",
+ "generiert": "02.12.2026, 19:50 Uhr",
+ "last_changed": "2026-12-02T20:45:00",
  "lehrer": [
   "Bar",
   "Bes",
@@ -17069,7 +17069,7 @@
     },
     "20261203": {
      "datum": "Donnerstag, 03. Dezember 2026",
-     "zeitstempel": "02.12.2026, 16:50",
+     "zeitstempel": "02.12.2026, 20:45",
      "tagesinfo": [
       "2. Block: Chorprobe in der Aula für MUE 11+12, Club 8",
       "3. Block: Chorprobe in der Palmberghalle für MUE 11+12, Club 8"
@@ -17297,61 +17297,54 @@
        "entries": [
         {
          "stunde": "1",
-         "fach": "Ma",
-         "klasse": "7C",
-         "raum": "004",
-         "info": "",
-         "geaendert": false
+         "fach": "---",
+         "klasse": "",
+         "raum": "",
+         "info": "Ma 7C Käc",
+         "geaendert": true
         },
         {
          "stunde": "2",
-         "fach": "Ma",
-         "klasse": "7C",
-         "raum": "004",
-         "info": "",
-         "geaendert": false
+         "fach": "---",
+         "klasse": "",
+         "raum": "",
+         "info": "Ma 7C Käc",
+         "geaendert": true
         },
         {
          "stunde": "5",
-         "fach": "Ma",
-         "klasse": "8E",
-         "raum": "103",
-         "info": "",
-         "geaendert": false
+         "fach": "---",
+         "klasse": "",
+         "raum": "",
+         "info": "Ma 8E Sta",
+         "geaendert": true
         },
         {
          "stunde": "6",
-         "fach": "Ma",
-         "klasse": "8E",
-         "raum": "103",
-         "info": "",
-         "geaendert": false
+         "fach": "---",
+         "klasse": "",
+         "raum": "",
+         "info": "Ma 8E Sta",
+         "geaendert": true
         },
         {
          "stunde": "7",
-         "fach": "Ma",
-         "klasse": "9B",
-         "raum": "106",
-         "info": "",
-         "geaendert": false
+         "fach": "---",
+         "klasse": "",
+         "raum": "",
+         "info": "Ma 9B fällt aus",
+         "geaendert": true
         },
         {
          "stunde": "8",
-         "fach": "Ma",
-         "klasse": "9B",
-         "raum": "106",
-         "info": "",
-         "geaendert": false
+         "fach": "---",
+         "klasse": "",
+         "raum": "",
+         "info": "Ma 9B fällt aus",
+         "geaendert": true
         }
        ],
-       "aufsichten": [
-        {
-         "vor_stunde": "3",
-         "uhrzeit": "09:10",
-         "ort": "Hof1, WCs, Container",
-         "info": "für Jur"
-        }
-       ]
+       "aufsichten": []
       },
       "Bri": {
        "entries": [
@@ -18080,12 +18073,28 @@
          "vor_stunde": "3",
          "uhrzeit": "09:10",
          "ort": "Hof1, WCs, Container",
-         "info": "entfällt, V: Bom"
+         "info": "entfällt, V: OLop"
         }
        ]
       },
       "Käc": {
        "entries": [
+        {
+         "stunde": "1",
+         "fach": "Ma",
+         "klasse": "7C",
+         "raum": "004",
+         "info": "für Ma Bom",
+         "geaendert": true
+        },
+        {
+         "stunde": "2",
+         "fach": "Ma",
+         "klasse": "7C",
+         "raum": "004",
+         "info": "für Ma Bom",
+         "geaendert": true
+        },
         {
          "stunde": "5",
          "fach": "Ph",
@@ -18453,7 +18462,14 @@
          "geaendert": false
         }
        ],
-       "aufsichten": []
+       "aufsichten": [
+        {
+         "vor_stunde": "3",
+         "uhrzeit": "09:10",
+         "ort": "Hof1, WCs, Container",
+         "info": "für Jur"
+        }
+       ]
       },
       "Ost": {
        "entries": [
@@ -18882,6 +18898,22 @@
          "raum": "005",
          "info": "",
          "geaendert": false
+        },
+        {
+         "stunde": "5",
+         "fach": "Ma",
+         "klasse": "8E",
+         "raum": "103",
+         "info": "für Ma Bom",
+         "geaendert": true
+        },
+        {
+         "stunde": "6",
+         "fach": "Ma",
+         "klasse": "8E",
+         "raum": "103",
+         "info": "für Ma Bom",
+         "geaendert": true
         }
        ],
        "aufsichten": []
@@ -19157,7 +19189,7 @@
     },
     "20261204": {
      "datum": "Freitag, 04. Dezember 2026",
-     "zeitstempel": "02.12.2026, 16:50",
+     "zeitstempel": "02.12.2026, 20:45",
      "tagesinfo": [
       "3. Block: Chorprobe in der Pamberghalle für MUE 11+12, Club 8",
       "Studienbuchausgabe: Jahrgang 12: 07:30-07:40 Uhr",
@@ -19405,35 +19437,35 @@
        "entries": [
         {
          "stunde": "1",
-         "fach": "Ma",
-         "klasse": "9B",
-         "raum": "106",
-         "info": "",
-         "geaendert": false
+         "fach": "---",
+         "klasse": "",
+         "raum": "",
+         "info": "Ma 9B Hoh",
+         "geaendert": true
         },
         {
          "stunde": "2",
-         "fach": "Ma",
-         "klasse": "9B",
-         "raum": "106",
-         "info": "",
-         "geaendert": false
+         "fach": "---",
+         "klasse": "",
+         "raum": "",
+         "info": "Ma 9B Hoh",
+         "geaendert": true
         },
         {
          "stunde": "3",
-         "fach": "Ma",
-         "klasse": "8E",
-         "raum": "103",
-         "info": "",
-         "geaendert": false
+         "fach": "---",
+         "klasse": "",
+         "raum": "",
+         "info": "De 8E Fech (für Ma)",
+         "geaendert": true
         },
         {
          "stunde": "4",
-         "fach": "Ma",
-         "klasse": "8E",
-         "raum": "103",
-         "info": "",
-         "geaendert": false
+         "fach": "---",
+         "klasse": "",
+         "raum": "",
+         "info": "De 8E Fech (für Ma)",
+         "geaendert": true
         }
        ],
        "aufsichten": [
@@ -19441,7 +19473,7 @@
          "vor_stunde": "3",
          "uhrzeit": "09:10",
          "ort": "Hof1, WCs, Container",
-         "info": ""
+         "info": "entfällt, V: Puk"
         }
        ]
       },
@@ -19535,6 +19567,22 @@
          "raum": "002",
          "info": "",
          "geaendert": false
+        },
+        {
+         "stunde": "3",
+         "fach": "De",
+         "klasse": "8E",
+         "raum": "002",
+         "info": "für Ma Bom",
+         "geaendert": true
+        },
+        {
+         "stunde": "4",
+         "fach": "De",
+         "klasse": "8E",
+         "raum": "002",
+         "info": "für Ma Bom",
+         "geaendert": true
         }
        ],
        "aufsichten": []
@@ -19752,17 +19800,17 @@
          "stunde": "3",
          "fach": "Fr",
          "klasse": "7A",
-         "raum": "002",
-         "info": "",
-         "geaendert": false
+         "raum": "103",
+         "info": "für Fr Hei, Raumänderung",
+         "geaendert": true
         },
         {
          "stunde": "4",
          "fach": "Fr",
          "klasse": "7A",
-         "raum": "002",
-         "info": "",
-         "geaendert": false
+         "raum": "103",
+         "info": "für Fr Hei, Raumänderung",
+         "geaendert": true
         },
         {
          "stunde": "5",
@@ -19950,6 +19998,22 @@
       },
       "Hoh": {
        "entries": [
+        {
+         "stunde": "1",
+         "fach": "Ma",
+         "klasse": "9B",
+         "raum": "106",
+         "info": "für Ma Bom",
+         "geaendert": true
+        },
+        {
+         "stunde": "2",
+         "fach": "Ma",
+         "klasse": "9B",
+         "raum": "106",
+         "info": "für Ma Bom",
+         "geaendert": true
+        },
         {
          "stunde": "3",
          "fach": "Ph",
@@ -20951,7 +21015,14 @@
          "geaendert": false
         }
        ],
-       "aufsichten": []
+       "aufsichten": [
+        {
+         "vor_stunde": "3",
+         "uhrzeit": "09:10",
+         "ort": "Hof1, WCs, Container",
+         "info": "für Bom"
+        }
+       ]
       },
       "Rat": {
        "entries": [],
