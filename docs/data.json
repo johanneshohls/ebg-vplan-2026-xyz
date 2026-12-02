@@ -1,7 +1,7 @@
 {
  "schule": "Ernst-Barlach-Gymnasium",
- "generiert": "02.12.2026, 15:50 Uhr",
- "last_changed": "2026-12-02T14:59:00",
+ "generiert": "02.12.2026, 15:55 Uhr",
+ "last_changed": "2026-12-02T16:50:00",
  "lehrer": [
   "Bar",
   "Bes",
@@ -17069,7 +17069,7 @@
     },
     "20261203": {
      "datum": "Donnerstag, 03. Dezember 2026",
-     "zeitstempel": "02.12.2026, 14:59",
+     "zeitstempel": "02.12.2026, 16:50",
      "tagesinfo": [
       "2. Block: Chorprobe in der Aula für MUE 11+12, Club 8",
       "3. Block: Chorprobe in der Palmberghalle für MUE 11+12, Club 8"
@@ -17958,6 +17958,22 @@
          "raum": "104",
          "info": "",
          "geaendert": false
+        },
+        {
+         "stunde": "5",
+         "fach": "Ge",
+         "klasse": "7A",
+         "raum": "002",
+         "info": "für Ge Isb, s. IServ: Aufgaben durch FL erteilt; Anwesenheitspflicht",
+         "geaendert": true
+        },
+        {
+         "stunde": "6",
+         "fach": "Ge",
+         "klasse": "7A",
+         "raum": "002",
+         "info": "für Ge Isb, s. IServ: Aufgaben durch FL erteilt; Anwesenheitspflicht",
+         "geaendert": true
         }
        ],
        "aufsichten": []
@@ -17987,35 +18003,35 @@
        "entries": [
         {
          "stunde": "1",
-         "fach": "En",
-         "klasse": "7A",
-         "raum": "002",
-         "info": "",
-         "geaendert": false
+         "fach": "---",
+         "klasse": "",
+         "raum": "",
+         "info": "En 7A Wag, s. IServ: Aufgaben durch FL erteilt; Anwesenheitspflicht",
+         "geaendert": true
         },
         {
          "stunde": "2",
-         "fach": "En",
-         "klasse": "7A",
-         "raum": "002",
-         "info": "",
-         "geaendert": false
+         "fach": "---",
+         "klasse": "",
+         "raum": "",
+         "info": "En 7A Wag, s. IServ: Aufgaben durch FL erteilt; Anwesenheitspflicht",
+         "geaendert": true
         },
         {
          "stunde": "5",
-         "fach": "Ge",
-         "klasse": "7A",
-         "raum": "002",
-         "info": "",
-         "geaendert": false
+         "fach": "---",
+         "klasse": "",
+         "raum": "",
+         "info": "Ge 7A Hön, s. IServ: Aufgaben durch FL erteilt; Anwesenheitspflicht",
+         "geaendert": true
         },
         {
          "stunde": "6",
-         "fach": "Ge",
-         "klasse": "7A",
-         "raum": "002",
-         "info": "",
-         "geaendert": false
+         "fach": "---",
+         "klasse": "",
+         "raum": "",
+         "info": "Ge 7A Hön, s. IServ: Aufgaben durch FL erteilt; Anwesenheitspflicht",
+         "geaendert": true
         }
        ],
        "aufsichten": []
@@ -19066,6 +19082,22 @@
       "Wag": {
        "entries": [
         {
+         "stunde": "1",
+         "fach": "En",
+         "klasse": "7A",
+         "raum": "002",
+         "info": "für En Isb, s. IServ: Aufgaben durch FL erteilt; Anwesenheitspflicht",
+         "geaendert": true
+        },
+        {
+         "stunde": "2",
+         "fach": "En",
+         "klasse": "7A",
+         "raum": "002",
+         "info": "für En Isb, s. IServ: Aufgaben durch FL erteilt; Anwesenheitspflicht",
+         "geaendert": true
+        },
+        {
          "stunde": "3",
          "fach": "En",
          "klasse": "8D",
@@ -19125,7 +19157,7 @@
     },
     "20261204": {
      "datum": "Freitag, 04. Dezember 2026",
-     "zeitstempel": "02.12.2026, 14:59",
+     "zeitstempel": "02.12.2026, 16:50",
      "tagesinfo": [
       "3. Block: Chorprobe in der Pamberghalle für MUE 11+12, Club 8",
       "Studienbuchausgabe: Jahrgang 12: 07:30-07:40 Uhr",
@@ -19215,7 +19247,7 @@
          "fach": "---",
          "klasse": "",
          "raum": "",
-         "info": "Ge 9A Isb (für Mu)",
+         "info": "Ge 9A Pri (für Mu), s. IServ: Aufgaben durch FL erteilt; Anwesenheitspflicht",
          "geaendert": true
         },
         {
@@ -19223,7 +19255,7 @@
          "fach": "---",
          "klasse": "",
          "raum": "",
-         "info": "Ge 9A Isb (für Mu)",
+         "info": "Ge 9A Pri (für Mu)",
          "geaendert": true
         },
         {
@@ -19668,16 +19700,16 @@
          "fach": "Ge",
          "klasse": "10C",
          "raum": "104",
-         "info": "",
-         "geaendert": false
+         "info": "für Ge Isb, s. IServ: Aufgaben durch FL erteilt; Anwesenheitspflicht",
+         "geaendert": true
         },
         {
          "stunde": "2",
          "fach": "Ge",
          "klasse": "10C",
          "raum": "104",
-         "info": "",
-         "geaendert": false
+         "info": "für Ge Isb, s. IServ: Aufgaben durch FL erteilt; Anwesenheitspflicht",
+         "geaendert": true
         },
         {
          "stunde": "3",
@@ -20114,34 +20146,18 @@
        "entries": [
         {
          "stunde": "1",
-         "fach": "Ge",
-         "klasse": "10C",
-         "raum": "104",
-         "info": "",
-         "geaendert": false
-        },
-        {
-         "stunde": "2",
-         "fach": "Ge",
-         "klasse": "10C",
-         "raum": "104",
-         "info": "",
-         "geaendert": false
-        },
-        {
-         "stunde": "3",
-         "fach": "Ge",
-         "klasse": "9A",
-         "raum": "107",
-         "info": "für Mu Bir",
+         "fach": "---",
+         "klasse": "",
+         "raum": "",
+         "info": "Ge 10C Gor, s. IServ: Aufgaben durch FL erteilt; Anwesenheitspflicht",
          "geaendert": true
         },
         {
-         "stunde": "4",
-         "fach": "Ge",
-         "klasse": "9A",
-         "raum": "107",
-         "info": "für Mu Bir",
+         "stunde": "2",
+         "fach": "---",
+         "klasse": "",
+         "raum": "",
+         "info": "Ge 10C Gor, s. IServ: Aufgaben durch FL erteilt; Anwesenheitspflicht",
          "geaendert": true
         }
        ],
@@ -20816,6 +20832,22 @@
          "raum": "005",
          "info": "",
          "geaendert": false
+        },
+        {
+         "stunde": "3",
+         "fach": "Ge",
+         "klasse": "9A",
+         "raum": "107",
+         "info": "für Mu Bir, s. IServ: Aufgaben durch FL erteilt; Anwesenheitspflicht",
+         "geaendert": true
+        },
+        {
+         "stunde": "4",
+         "fach": "Ge",
+         "klasse": "9A",
+         "raum": "107",
+         "info": "für Mu Bir",
+         "geaendert": true
         },
         {
          "stunde": "5",
