@@ -1,6 +1,6 @@
 {
  "schule": "Ernst-Barlach-Gymnasium",
- "generiert": "02.12.2026, 06:45 Uhr",
+ "generiert": "02.12.2026, 06:50 Uhr",
  "last_changed": "2026-12-02T06:59:00",
  "lehrer": [
   "Bar",
@@ -4257,6 +4257,2236 @@
         {
          "vor_stunde": "5",
          "uhrzeit": "11:10",
+         "ort": "Hof1, WCs, Container",
+         "info": ""
+        }
+       ]
+      },
+      "Zec": {
+       "entries": [],
+       "aufsichten": []
+      }
+     }
+    },
+    "20261125": {
+     "datum": "Mittwoch, 25. November 2026",
+     "zeitstempel": "25.11.2026, 06:43",
+     "tagesinfo": [],
+     "lehrer": {
+      "Bar": {
+       "entries": [
+        {
+         "stunde": "3",
+         "fach": "inf3",
+         "klasse": "12A-12D",
+         "raum": "K10",
+         "info": "",
+         "geaendert": false
+        },
+        {
+         "stunde": "4",
+         "fach": "inf3",
+         "klasse": "12A-12D",
+         "raum": "K10",
+         "info": "",
+         "geaendert": false
+        },
+        {
+         "stunde": "5",
+         "fach": "Bio",
+         "klasse": "",
+         "raum": "",
+         "info": "Hospitation",
+         "geaendert": true
+        },
+        {
+         "stunde": "7",
+         "fach": "Bio",
+         "klasse": "",
+         "raum": "",
+         "info": "Auswertung",
+         "geaendert": true
+        }
+       ],
+       "aufsichten": []
+      },
+      "Bes": {
+       "entries": [
+        {
+         "stunde": "3",
+         "fach": "ma3",
+         "klasse": "11D,11A-11C,11E",
+         "raum": "102",
+         "info": "",
+         "geaendert": false
+        },
+        {
+         "stunde": "4",
+         "fach": "ma3",
+         "klasse": "11D,11A-11C,11E",
+         "raum": "102",
+         "info": "",
+         "geaendert": false
+        },
+        {
+         "stunde": "5",
+         "fach": "PH1",
+         "klasse": "11D,11A-11C,11E",
+         "raum": "205",
+         "info": "",
+         "geaendert": false
+        },
+        {
+         "stunde": "6",
+         "fach": "PH1",
+         "klasse": "11D,11A-11C,11E",
+         "raum": "205",
+         "info": "",
+         "geaendert": false
+        },
+        {
+         "stunde": "7",
+         "fach": "---",
+         "klasse": "",
+         "raum": "",
+         "info": "GS07 7A-7D,8A-8E fällt aus",
+         "geaendert": true
+        },
+        {
+         "stunde": "8",
+         "fach": "---",
+         "klasse": "",
+         "raum": "",
+         "info": "GS07 7A-7D,8A-8E fällt aus",
+         "geaendert": true
+        }
+       ],
+       "aufsichten": [
+        {
+         "vor_stunde": "7",
+         "uhrzeit": "13:10",
+         "ort": "Haus, WCs, Caféteria",
+         "info": ""
+        }
+       ]
+      },
+      "Bir": {
+       "entries": [
+        {
+         "stunde": "7",
+         "fach": "GS03",
+         "klasse": "7A-7D,8A-8E",
+         "raum": "107",
+         "info": "",
+         "geaendert": false
+        },
+        {
+         "stunde": "8",
+         "fach": "GS03",
+         "klasse": "7A-7D,8A-8E",
+         "raum": "107",
+         "info": "",
+         "geaendert": false
+        },
+        {
+         "stunde": "9",
+         "fach": "mue2",
+         "klasse": "12A-12D",
+         "raum": "Aula",
+         "info": "",
+         "geaendert": false
+        },
+        {
+         "stunde": "10",
+         "fach": "mue2",
+         "klasse": "12A-12D",
+         "raum": "Aula",
+         "info": "",
+         "geaendert": false
+        }
+       ],
+       "aufsichten": []
+      },
+      "Bis": {
+       "entries": [],
+       "aufsichten": []
+      },
+      "Bob": {
+       "entries": [
+        {
+         "stunde": "1",
+         "fach": "As",
+         "klasse": "9D",
+         "raum": "205",
+         "info": "",
+         "geaendert": false
+        },
+        {
+         "stunde": "2",
+         "fach": "As",
+         "klasse": "9D",
+         "raum": "205",
+         "info": "",
+         "geaendert": false
+        },
+        {
+         "stunde": "3",
+         "fach": "Ch",
+         "klasse": "7B",
+         "raum": "K12",
+         "info": "",
+         "geaendert": false
+        },
+        {
+         "stunde": "4",
+         "fach": "Ch",
+         "klasse": "7B",
+         "raum": "K12",
+         "info": "",
+         "geaendert": false
+        },
+        {
+         "stunde": "5",
+         "fach": "Ch",
+         "klasse": "9D",
+         "raum": "K12",
+         "info": "",
+         "geaendert": false
+        },
+        {
+         "stunde": "6",
+         "fach": "Ch",
+         "klasse": "9D",
+         "raum": "K12",
+         "info": "",
+         "geaendert": false
+        }
+       ],
+       "aufsichten": []
+      },
+      "Bod": {
+       "entries": [
+        {
+         "stunde": "1",
+         "fach": "SpJu",
+         "klasse": "10A,10D",
+         "raum": "Tu1",
+         "info": "",
+         "geaendert": false
+        },
+        {
+         "stunde": "2",
+         "fach": "SpJu",
+         "klasse": "10A,10D",
+         "raum": "Tu1",
+         "info": "",
+         "geaendert": false
+        },
+        {
+         "stunde": "3",
+         "fach": "SpJu",
+         "klasse": "10B,10C",
+         "raum": "Tu1",
+         "info": "",
+         "geaendert": false
+        },
+        {
+         "stunde": "4",
+         "fach": "SpJu",
+         "klasse": "10B,10C",
+         "raum": "Tu1",
+         "info": "",
+         "geaendert": false
+        },
+        {
+         "stunde": "7",
+         "fach": "sp1",
+         "klasse": "11D,11A-11C,11E",
+         "raum": "Tu1",
+         "info": "",
+         "geaendert": false
+        },
+        {
+         "stunde": "8",
+         "fach": "sp1",
+         "klasse": "11D,11A-11C,11E",
+         "raum": "Tu1",
+         "info": "",
+         "geaendert": false
+        }
+       ],
+       "aufsichten": []
+      },
+      "Bom": {
+       "entries": [
+        {
+         "stunde": "5",
+         "fach": "Bio",
+         "klasse": "7C",
+         "raum": "102",
+         "info": "für Bio Bom, Hospitation",
+         "geaendert": false
+        },
+        {
+         "stunde": "6",
+         "fach": "Bio",
+         "klasse": "7C",
+         "raum": "102",
+         "info": "",
+         "geaendert": false
+        },
+        {
+         "stunde": "7",
+         "fach": "Bio",
+         "klasse": "",
+         "raum": "",
+         "info": "Auswertung",
+         "geaendert": true
+        }
+       ],
+       "aufsichten": []
+      },
+      "Bri": {
+       "entries": [
+        {
+         "stunde": "3",
+         "fach": "ma1",
+         "klasse": "12A-12D",
+         "raum": "Co2",
+         "info": "",
+         "geaendert": false
+        },
+        {
+         "stunde": "4",
+         "fach": "ma1",
+         "klasse": "12A-12D",
+         "raum": "Co2",
+         "info": "",
+         "geaendert": false
+        },
+        {
+         "stunde": "5",
+         "fach": "MA1",
+         "klasse": "11D,11A-11C,11E",
+         "raum": "Co2",
+         "info": "",
+         "geaendert": false
+        },
+        {
+         "stunde": "6",
+         "fach": "MA1",
+         "klasse": "11D,11A-11C,11E",
+         "raum": "Co2",
+         "info": "",
+         "geaendert": false
+        },
+        {
+         "stunde": "7",
+         "fach": "MA1",
+         "klasse": "12A-12D",
+         "raum": "Co2",
+         "info": "",
+         "geaendert": false
+        },
+        {
+         "stunde": "8",
+         "fach": "MA1",
+         "klasse": "12A-12D",
+         "raum": "Co2",
+         "info": "",
+         "geaendert": false
+        }
+       ],
+       "aufsichten": []
+      },
+      "Con": {
+       "entries": [
+        {
+         "stunde": "1",
+         "fach": "inf1",
+         "klasse": "11D,11A-11C,11E",
+         "raum": "K10",
+         "info": "",
+         "geaendert": false
+        },
+        {
+         "stunde": "2",
+         "fach": "inf1",
+         "klasse": "11D,11A-11C,11E",
+         "raum": "K10",
+         "info": "",
+         "geaendert": false
+        },
+        {
+         "stunde": "3",
+         "fach": "IMB",
+         "klasse": "8C",
+         "raum": "K09",
+         "info": "",
+         "geaendert": false
+        },
+        {
+         "stunde": "4",
+         "fach": "IMB",
+         "klasse": "8C",
+         "raum": "K09",
+         "info": "",
+         "geaendert": false
+        }
+       ],
+       "aufsichten": []
+      },
+      "Epp": {
+       "entries": [],
+       "aufsichten": []
+      },
+      "Eul": {
+       "entries": [],
+       "aufsichten": []
+      },
+      "Fech": {
+       "entries": [
+        {
+         "stunde": "5",
+         "fach": "De",
+         "klasse": "9A",
+         "raum": "001",
+         "info": "",
+         "geaendert": false
+        },
+        {
+         "stunde": "6",
+         "fach": "De",
+         "klasse": "9A",
+         "raum": "001",
+         "info": "",
+         "geaendert": false
+        },
+        {
+         "stunde": "7",
+         "fach": "GS09",
+         "klasse": "7A-7D,8A-8E",
+         "raum": "001",
+         "info": "",
+         "geaendert": false
+        },
+        {
+         "stunde": "8",
+         "fach": "GS09",
+         "klasse": "7A-7D,8A-8E",
+         "raum": "001",
+         "info": "",
+         "geaendert": false
+        }
+       ],
+       "aufsichten": [
+        {
+         "vor_stunde": "5",
+         "uhrzeit": "11:10",
+         "ort": "Essenraum und Keller",
+         "info": ""
+        }
+       ]
+      },
+      "Fel": {
+       "entries": [
+        {
+         "stunde": "1",
+         "fach": "---",
+         "klasse": "",
+         "raum": "",
+         "info": "Sk 7A verlegt nach Fr (27.11.) St.3",
+         "geaendert": true
+        },
+        {
+         "stunde": "2",
+         "fach": "---",
+         "klasse": "",
+         "raum": "",
+         "info": "Sk 7A verlegt nach Fr (27.11.) St.4",
+         "geaendert": true
+        },
+        {
+         "stunde": "5",
+         "fach": "Präsi",
+         "klasse": "10C",
+         "raum": "K09",
+         "info": "Präsi 10C statt Fr (27.11.) St.1",
+         "geaendert": true
+        },
+        {
+         "stunde": "6",
+         "fach": "Präsi",
+         "klasse": "10C",
+         "raum": "K09",
+         "info": "Präsi 10C statt Fr (27.11.) St.2",
+         "geaendert": true
+        }
+       ],
+       "aufsichten": []
+      },
+      "Fer": {
+       "entries": [],
+       "aufsichten": []
+      },
+      "Fla": {
+       "entries": [
+        {
+         "stunde": "1",
+         "fach": "---",
+         "klasse": "",
+         "raum": "",
+         "info": "De 8C Jur",
+         "geaendert": true
+        },
+        {
+         "stunde": "2",
+         "fach": "---",
+         "klasse": "",
+         "raum": "",
+         "info": "De 8C Jur",
+         "geaendert": true
+        },
+        {
+         "stunde": "5",
+         "fach": "---",
+         "klasse": "",
+         "raum": "",
+         "info": "Bio 11A-11E selbst. (v), s. IServ: Aufgaben durch FL erteilt",
+         "geaendert": true
+        },
+        {
+         "stunde": "6",
+         "fach": "---",
+         "klasse": "",
+         "raum": "",
+         "info": "Bio 11A-11E selbst. (v), s. IServ: Aufgaben durch FL erteilt",
+         "geaendert": true
+        }
+       ],
+       "aufsichten": []
+      },
+      "Gol": {
+       "entries": [
+        {
+         "stunde": "1",
+         "fach": "ge2",
+         "klasse": "11D,11A-11C,11E",
+         "raum": "K07",
+         "info": "",
+         "geaendert": false
+        },
+        {
+         "stunde": "2",
+         "fach": "ge2",
+         "klasse": "11D,11A-11C,11E",
+         "raum": "K07",
+         "info": "",
+         "geaendert": false
+        },
+        {
+         "stunde": "5",
+         "fach": "Ge",
+         "klasse": "8D",
+         "raum": "K07",
+         "info": "",
+         "geaendert": false
+        },
+        {
+         "stunde": "6",
+         "fach": "Ge",
+         "klasse": "8D",
+         "raum": "K07",
+         "info": "",
+         "geaendert": false
+        }
+       ],
+       "aufsichten": [
+        {
+         "vor_stunde": "1",
+         "uhrzeit": "07:10",
+         "ort": "Haus, WCs, Caféteria",
+         "info": ""
+        }
+       ]
+      },
+      "Gor": {
+       "entries": [
+        {
+         "stunde": "5",
+         "fach": "GE2",
+         "klasse": "12A-12D",
+         "raum": "104",
+         "info": "",
+         "geaendert": false
+        },
+        {
+         "stunde": "6",
+         "fach": "GE2",
+         "klasse": "12A-12D",
+         "raum": "104",
+         "info": "",
+         "geaendert": false
+        },
+        {
+         "stunde": "7",
+         "fach": "sk2",
+         "klasse": "11D,11A-11C,11E",
+         "raum": "102",
+         "info": "",
+         "geaendert": false
+        },
+        {
+         "stunde": "8",
+         "fach": "sk2",
+         "klasse": "11D,11A-11C,11E",
+         "raum": "102",
+         "info": "",
+         "geaendert": false
+        }
+       ],
+       "aufsichten": []
+      },
+      "Hei": {
+       "entries": [
+        {
+         "stunde": "3",
+         "fach": "Fr",
+         "klasse": "8A",
+         "raum": "001",
+         "info": "",
+         "geaendert": false
+        },
+        {
+         "stunde": "4",
+         "fach": "Fr",
+         "klasse": "8A",
+         "raum": "001",
+         "info": "",
+         "geaendert": false
+        },
+        {
+         "stunde": "5",
+         "fach": "GEO1",
+         "klasse": "11D,11A-11C,11E",
+         "raum": "105",
+         "info": "",
+         "geaendert": false
+        },
+        {
+         "stunde": "6",
+         "fach": "GEO1",
+         "klasse": "11D,11A-11C,11E",
+         "raum": "105",
+         "info": "",
+         "geaendert": false
+        },
+        {
+         "stunde": "7",
+         "fach": "GS05",
+         "klasse": "7A-7D,8A-8E",
+         "raum": "105",
+         "info": "",
+         "geaendert": false
+        },
+        {
+         "stunde": "8",
+         "fach": "GS05",
+         "klasse": "7A-7D,8A-8E",
+         "raum": "105",
+         "info": "",
+         "geaendert": false
+        }
+       ],
+       "aufsichten": []
+      },
+      "Her": {
+       "entries": [
+        {
+         "stunde": "1",
+         "fach": "AWT",
+         "klasse": "8A",
+         "raum": "001",
+         "info": "",
+         "geaendert": false
+        },
+        {
+         "stunde": "2",
+         "fach": "AWT",
+         "klasse": "8A",
+         "raum": "001",
+         "info": "",
+         "geaendert": false
+        },
+        {
+         "stunde": "3",
+         "fach": "bo1",
+         "klasse": "11A-11E",
+         "raum": "106",
+         "info": "",
+         "geaendert": false
+        },
+        {
+         "stunde": "4",
+         "fach": "bo1",
+         "klasse": "11A-11E",
+         "raum": "106",
+         "info": "",
+         "geaendert": false
+        },
+        {
+         "stunde": "5",
+         "fach": "KILZ",
+         "klasse": "8A",
+         "raum": "K04",
+         "info": "",
+         "geaendert": false
+        },
+        {
+         "stunde": "6",
+         "fach": "KILZ",
+         "klasse": "8A",
+         "raum": "K04",
+         "info": "",
+         "geaendert": false
+        }
+       ],
+       "aufsichten": [
+        {
+         "vor_stunde": "5",
+         "uhrzeit": "11:10",
+         "ort": "Hof, WCs, Grünes Klassenzimmer",
+         "info": ""
+        }
+       ]
+      },
+      "Hin": {
+       "entries": [],
+       "aufsichten": []
+      },
+      "Hofm": {
+       "entries": [
+        {
+         "stunde": "1",
+         "fach": "---",
+         "klasse": "",
+         "raum": "",
+         "info": "En 8B verlegt nach Do (26.11.) St.1",
+         "geaendert": true
+        },
+        {
+         "stunde": "2",
+         "fach": "---",
+         "klasse": "",
+         "raum": "",
+         "info": "En 8B verlegt nach Do (26.11.) St.2",
+         "geaendert": true
+        },
+        {
+         "stunde": "3",
+         "fach": "---",
+         "klasse": "",
+         "raum": "",
+         "info": "Geo 10D See (für En), Bitte mit Tina abstimmen.",
+         "geaendert": true
+        },
+        {
+         "stunde": "4",
+         "fach": "---",
+         "klasse": "",
+         "raum": "",
+         "info": "Geo 10D See (für En), Bitte mit Tina abstimmen.",
+         "geaendert": true
+        },
+        {
+         "stunde": "5",
+         "fach": "---",
+         "klasse": "",
+         "raum": "",
+         "info": "Bio 9C Pel (für En)",
+         "geaendert": true
+        },
+        {
+         "stunde": "6",
+         "fach": "---",
+         "klasse": "",
+         "raum": "",
+         "info": "Bio 9C Pel (für En)",
+         "geaendert": true
+        }
+       ],
+       "aufsichten": []
+      },
+      "Hoh": {
+       "entries": [
+        {
+         "stunde": "1",
+         "fach": "Ma",
+         "klasse": "9A",
+         "raum": "104",
+         "info": "",
+         "geaendert": false
+        },
+        {
+         "stunde": "2",
+         "fach": "Ma",
+         "klasse": "9A",
+         "raum": "104",
+         "info": "",
+         "geaendert": false
+        },
+        {
+         "stunde": "3",
+         "fach": "Ma",
+         "klasse": "8D",
+         "raum": "103",
+         "info": "",
+         "geaendert": false
+        },
+        {
+         "stunde": "4",
+         "fach": "Ma",
+         "klasse": "8D",
+         "raum": "103",
+         "info": "",
+         "geaendert": false
+        },
+        {
+         "stunde": "5",
+         "fach": "Präsi",
+         "klasse": "",
+         "raum": "",
+         "info": "10c, Präsi, K09",
+         "geaendert": true
+        },
+        {
+         "stunde": "6",
+         "fach": "Präsi",
+         "klasse": "",
+         "raum": "",
+         "info": "10c, Präsi, K09",
+         "geaendert": true
+        },
+        {
+         "stunde": "7",
+         "fach": "ILZ",
+         "klasse": "",
+         "raum": "",
+         "info": "ILZ 10b, R 207",
+         "geaendert": true
+        },
+        {
+         "stunde": "8",
+         "fach": "ILZ",
+         "klasse": "",
+         "raum": "",
+         "info": "ILZ 10b, R 207",
+         "geaendert": true
+        }
+       ],
+       "aufsichten": [
+        {
+         "vor_stunde": "5",
+         "uhrzeit": "11:10",
+         "ort": "Haus, WCs, Caféteria",
+         "info": ""
+        }
+       ]
+      },
+      "Hol": {
+       "entries": [
+        {
+         "stunde": "1",
+         "fach": "En",
+         "klasse": "10C",
+         "raum": "007",
+         "info": "",
+         "geaendert": false
+        },
+        {
+         "stunde": "2",
+         "fach": "En",
+         "klasse": "10C",
+         "raum": "007",
+         "info": "",
+         "geaendert": false
+        },
+        {
+         "stunde": "3",
+         "fach": "En",
+         "klasse": "7C",
+         "raum": "006",
+         "info": "",
+         "geaendert": false
+        },
+        {
+         "stunde": "4",
+         "fach": "En",
+         "klasse": "7C",
+         "raum": "006",
+         "info": "",
+         "geaendert": false
+        },
+        {
+         "stunde": "5",
+         "fach": "EN2",
+         "klasse": "12A-12D",
+         "raum": "006",
+         "info": "",
+         "geaendert": false
+        },
+        {
+         "stunde": "6",
+         "fach": "EN2",
+         "klasse": "12A-12D",
+         "raum": "006",
+         "info": "",
+         "geaendert": false
+        }
+       ],
+       "aufsichten": []
+      },
+      "Hön": {
+       "entries": [
+        {
+         "stunde": "3",
+         "fach": "De",
+         "klasse": "7A",
+         "raum": "002",
+         "info": "De 7A statt Do (26.11.) St.3",
+         "geaendert": true
+        },
+        {
+         "stunde": "4",
+         "fach": "De",
+         "klasse": "7A",
+         "raum": "002",
+         "info": "De 7A statt Do (26.11.) St.4",
+         "geaendert": true
+        },
+        {
+         "stunde": "5",
+         "fach": "DE3",
+         "klasse": "11D,11A-11C,11E",
+         "raum": "Aula",
+         "info": "",
+         "geaendert": false
+        },
+        {
+         "stunde": "6",
+         "fach": "DE3",
+         "klasse": "11D,11A-11C,11E",
+         "raum": "Aula",
+         "info": "",
+         "geaendert": false
+        },
+        {
+         "stunde": "7",
+         "fach": "DE1",
+         "klasse": "12A-12D",
+         "raum": "007",
+         "info": "",
+         "geaendert": false
+        },
+        {
+         "stunde": "8",
+         "fach": "DE1",
+         "klasse": "12A-12D",
+         "raum": "007",
+         "info": "",
+         "geaendert": false
+        }
+       ],
+       "aufsichten": []
+      },
+      "Hun": {
+       "entries": [
+        {
+         "stunde": "1",
+         "fach": "Ph",
+         "klasse": "7A",
+         "raum": "008",
+         "info": "Ph 7A verlegt von St.3",
+         "geaendert": true
+        },
+        {
+         "stunde": "2",
+         "fach": "Ph",
+         "klasse": "7A",
+         "raum": "008",
+         "info": "Ph 7A verlegt von St.4",
+         "geaendert": true
+        },
+        {
+         "stunde": "3",
+         "fach": "---",
+         "klasse": "",
+         "raum": "",
+         "info": "Ph 7A verlegt nach St.1",
+         "geaendert": true
+        },
+        {
+         "stunde": "4",
+         "fach": "---",
+         "klasse": "",
+         "raum": "",
+         "info": "Ph 7A verlegt nach St.2",
+         "geaendert": true
+        },
+        {
+         "stunde": "5",
+         "fach": "Ph",
+         "klasse": "10D",
+         "raum": "K10",
+         "info": "",
+         "geaendert": false
+        },
+        {
+         "stunde": "6",
+         "fach": "Ph",
+         "klasse": "10D",
+         "raum": "K10",
+         "info": "",
+         "geaendert": false
+        },
+        {
+         "stunde": "7",
+         "fach": "ph1",
+         "klasse": "11D,11A-11C,11E",
+         "raum": "205",
+         "info": "",
+         "geaendert": false
+        },
+        {
+         "stunde": "8",
+         "fach": "ph1",
+         "klasse": "11D,11A-11C,11E",
+         "raum": "205",
+         "info": "",
+         "geaendert": false
+        }
+       ],
+       "aufsichten": []
+      },
+      "Isb": {
+       "entries": [],
+       "aufsichten": []
+      },
+      "Jac": {
+       "entries": [],
+       "aufsichten": []
+      },
+      "Jur": {
+       "entries": [
+        {
+         "stunde": "1",
+         "fach": "De",
+         "klasse": "8C",
+         "raum": "101",
+         "info": "für De Fla",
+         "geaendert": true
+        },
+        {
+         "stunde": "2",
+         "fach": "De",
+         "klasse": "8C",
+         "raum": "101",
+         "info": "für De Fla",
+         "geaendert": true
+        },
+        {
+         "stunde": "3",
+         "fach": "---",
+         "klasse": "",
+         "raum": "",
+         "info": "Phi 9C gehalten am Mo (23.11.) St.3",
+         "geaendert": true
+        },
+        {
+         "stunde": "4",
+         "fach": "---",
+         "klasse": "",
+         "raum": "",
+         "info": "Phi 9C gehalten am Mo (23.11.) St.4",
+         "geaendert": true
+        },
+        {
+         "stunde": "5",
+         "fach": "DE1",
+         "klasse": "11A-11E",
+         "raum": "007",
+         "info": "",
+         "geaendert": false
+        },
+        {
+         "stunde": "6",
+         "fach": "DE1",
+         "klasse": "11A-11E",
+         "raum": "007",
+         "info": "",
+         "geaendert": false
+        },
+        {
+         "stunde": "7",
+         "fach": "ILZ",
+         "klasse": "9C",
+         "raum": "103",
+         "info": "",
+         "geaendert": false
+        },
+        {
+         "stunde": "8",
+         "fach": "ILZ",
+         "klasse": "9C",
+         "raum": "103",
+         "info": "",
+         "geaendert": false
+        }
+       ],
+       "aufsichten": []
+      },
+      "Käc": {
+       "entries": [],
+       "aufsichten": []
+      },
+      "Kar": {
+       "entries": [],
+       "aufsichten": []
+      },
+      "Kno": {
+       "entries": [
+        {
+         "stunde": "5",
+         "fach": "---",
+         "klasse": "",
+         "raum": "",
+         "info": "Bio 8E Mue (für AWT), Bitte mit U. Ostendorf abstimmen.",
+         "geaendert": true
+        },
+        {
+         "stunde": "6",
+         "fach": "---",
+         "klasse": "",
+         "raum": "",
+         "info": "Bio 8E Mue (für AWT), Bitte mit U. Ostendorf abstimmen.",
+         "geaendert": true
+        },
+        {
+         "stunde": "7",
+         "fach": "---",
+         "klasse": "",
+         "raum": "",
+         "info": "Ch 10A selbst. (v), Wiederholung des U-Stoffes der letzten Stunden, kann zu Hause erfolgen",
+         "geaendert": true
+        },
+        {
+         "stunde": "8",
+         "fach": "---",
+         "klasse": "",
+         "raum": "",
+         "info": "Ch 10A selbst. (v), Wiederholung des U-Stoffes der letzten Stunden, kann zu Hause erfolgen",
+         "geaendert": true
+        }
+       ],
+       "aufsichten": []
+      },
+      "Köh": {
+       "entries": [
+        {
+         "stunde": "1",
+         "fach": "Span",
+         "klasse": "8D",
+         "raum": "102",
+         "info": "",
+         "geaendert": false
+        },
+        {
+         "stunde": "2",
+         "fach": "Span",
+         "klasse": "8D",
+         "raum": "102",
+         "info": "",
+         "geaendert": false
+        },
+        {
+         "stunde": "3",
+         "fach": "Span",
+         "klasse": "8E",
+         "raum": "107",
+         "info": "",
+         "geaendert": false
+        },
+        {
+         "stunde": "4",
+         "fach": "Span",
+         "klasse": "8E",
+         "raum": "107",
+         "info": "",
+         "geaendert": false
+        },
+        {
+         "stunde": "5",
+         "fach": "Span",
+         "klasse": "7B",
+         "raum": "003",
+         "info": "",
+         "geaendert": false
+        },
+        {
+         "stunde": "6",
+         "fach": "Span",
+         "klasse": "7B",
+         "raum": "003",
+         "info": "",
+         "geaendert": false
+        }
+       ],
+       "aufsichten": []
+      },
+      "Lan": {
+       "entries": [
+        {
+         "stunde": "1",
+         "fach": "sk1",
+         "klasse": "12A-12D",
+         "raum": "103",
+         "info": "",
+         "geaendert": false
+        },
+        {
+         "stunde": "2",
+         "fach": "sk1",
+         "klasse": "12A-12D",
+         "raum": "103",
+         "info": "",
+         "geaendert": false
+        },
+        {
+         "stunde": "3",
+         "fach": "w1",
+         "klasse": "11D,11A-11C,11E",
+         "raum": "Co3",
+         "info": "",
+         "geaendert": false
+        },
+        {
+         "stunde": "4",
+         "fach": "w1",
+         "klasse": "11D,11A-11C,11E",
+         "raum": "Co3",
+         "info": "",
+         "geaendert": false
+        },
+        {
+         "stunde": "5",
+         "fach": "Sk",
+         "klasse": "9B",
+         "raum": "101",
+         "info": "für Sk Lan, Raumänderung",
+         "geaendert": true
+        },
+        {
+         "stunde": "6",
+         "fach": "Sk",
+         "klasse": "9B",
+         "raum": "101",
+         "info": "für Sk Lan, Raumänderung",
+         "geaendert": true
+        }
+       ],
+       "aufsichten": []
+      },
+      "Leu": {
+       "entries": [
+        {
+         "stunde": "1",
+         "fach": "ma3",
+         "klasse": "12A-12D",
+         "raum": "Co1",
+         "info": "",
+         "geaendert": false
+        },
+        {
+         "stunde": "2",
+         "fach": "ma3",
+         "klasse": "12A-12D",
+         "raum": "Co1",
+         "info": "",
+         "geaendert": false
+        },
+        {
+         "stunde": "3",
+         "fach": "ma1",
+         "klasse": "11D,11A-11C,11E",
+         "raum": "003",
+         "info": "",
+         "geaendert": false
+        },
+        {
+         "stunde": "4",
+         "fach": "ma1",
+         "klasse": "11D,11A-11C,11E",
+         "raum": "003",
+         "info": "",
+         "geaendert": false
+        },
+        {
+         "stunde": "7",
+         "fach": "GS10",
+         "klasse": "7A-7D,8A-8E",
+         "raum": "008",
+         "info": "",
+         "geaendert": false
+        },
+        {
+         "stunde": "8",
+         "fach": "GS10",
+         "klasse": "7A-7D,8A-8E",
+         "raum": "008",
+         "info": "",
+         "geaendert": false
+        }
+       ],
+       "aufsichten": [
+        {
+         "vor_stunde": "3",
+         "uhrzeit": "09:10",
+         "ort": "Haus, WCs, Caféteria",
+         "info": ""
+        }
+       ]
+      },
+      "Lie": {
+       "entries": [
+        {
+         "stunde": "1",
+         "fach": "Ge",
+         "klasse": "7D",
+         "raum": "005",
+         "info": "",
+         "geaendert": false
+        },
+        {
+         "stunde": "2",
+         "fach": "Ge",
+         "klasse": "7D",
+         "raum": "005",
+         "info": "",
+         "geaendert": false
+        },
+        {
+         "stunde": "3",
+         "fach": "Sk",
+         "klasse": "8B",
+         "raum": "008",
+         "info": "",
+         "geaendert": false
+        },
+        {
+         "stunde": "4",
+         "fach": "Sk",
+         "klasse": "8B",
+         "raum": "008",
+         "info": "",
+         "geaendert": false
+        },
+        {
+         "stunde": "5",
+         "fach": "Sk",
+         "klasse": "7D",
+         "raum": "005",
+         "info": "",
+         "geaendert": false
+        },
+        {
+         "stunde": "6",
+         "fach": "Sk",
+         "klasse": "7D",
+         "raum": "005",
+         "info": "",
+         "geaendert": false
+        },
+        {
+         "stunde": "7",
+         "fach": "Sk",
+         "klasse": "9A",
+         "raum": "104",
+         "info": "",
+         "geaendert": false
+        },
+        {
+         "stunde": "8",
+         "fach": "Sk",
+         "klasse": "9A",
+         "raum": "104",
+         "info": "",
+         "geaendert": false
+        }
+       ],
+       "aufsichten": []
+      },
+      "LX": {
+       "entries": [],
+       "aufsichten": []
+      },
+      "LY": {
+       "entries": [],
+       "aufsichten": []
+      },
+      "Mar": {
+       "entries": [
+        {
+         "stunde": "1",
+         "fach": "En",
+         "klasse": "7B",
+         "raum": "003",
+         "info": "",
+         "geaendert": false
+        },
+        {
+         "stunde": "2",
+         "fach": "En",
+         "klasse": "7B",
+         "raum": "003",
+         "info": "",
+         "geaendert": false
+        },
+        {
+         "stunde": "3",
+         "fach": "En",
+         "klasse": "9A",
+         "raum": "104",
+         "info": "",
+         "geaendert": false
+        },
+        {
+         "stunde": "4",
+         "fach": "En",
+         "klasse": "9A",
+         "raum": "104",
+         "info": "",
+         "geaendert": false
+        },
+        {
+         "stunde": "7",
+         "fach": "Ge",
+         "klasse": "9B",
+         "raum": "106",
+         "info": "",
+         "geaendert": false
+        },
+        {
+         "stunde": "8",
+         "fach": "Ge",
+         "klasse": "9B",
+         "raum": "106",
+         "info": "",
+         "geaendert": false
+        }
+       ],
+       "aufsichten": [
+        {
+         "vor_stunde": "3",
+         "uhrzeit": "09:10",
+         "ort": "erst Haus, dann Hof2+GKLZ",
+         "info": ""
+        }
+       ]
+      },
+      "Mue": {
+       "entries": [
+        {
+         "stunde": "1",
+         "fach": "SpMä",
+         "klasse": "10A,10D",
+         "raum": "Tu2",
+         "info": "",
+         "geaendert": false
+        },
+        {
+         "stunde": "2",
+         "fach": "SpMä",
+         "klasse": "10A,10D",
+         "raum": "Tu2",
+         "info": "",
+         "geaendert": false
+        },
+        {
+         "stunde": "3",
+         "fach": "SpMä",
+         "klasse": "10B,10C",
+         "raum": "Tu2",
+         "info": "",
+         "geaendert": false
+        },
+        {
+         "stunde": "4",
+         "fach": "SpMä",
+         "klasse": "10B,10C",
+         "raum": "Tu2",
+         "info": "",
+         "geaendert": false
+        },
+        {
+         "stunde": "5",
+         "fach": "Bio",
+         "klasse": "8E",
+         "raum": "103",
+         "info": "für AWT Kno, Bitte mit U. Ostendorf abstimmen.",
+         "geaendert": true
+        },
+        {
+         "stunde": "6",
+         "fach": "Bio",
+         "klasse": "8E",
+         "raum": "103",
+         "info": "für AWT Kno, Bitte mit U. Ostendorf abstimmen.",
+         "geaendert": true
+        }
+       ],
+       "aufsichten": []
+      },
+      "Neu": {
+       "entries": [
+        {
+         "stunde": "7",
+         "fach": "GS06",
+         "klasse": "7A-7D,8A-8E",
+         "raum": "Tu2",
+         "info": "",
+         "geaendert": false
+        },
+        {
+         "stunde": "8",
+         "fach": "GS06",
+         "klasse": "7A-7D,8A-8E",
+         "raum": "Tu2",
+         "info": "",
+         "geaendert": false
+        }
+       ],
+       "aufsichten": []
+      },
+      "OLop": {
+       "entries": [],
+       "aufsichten": []
+      },
+      "Ost": {
+       "entries": [
+        {
+         "stunde": "1",
+         "fach": "De",
+         "klasse": "10B",
+         "raum": "Co2",
+         "info": "",
+         "geaendert": false
+        },
+        {
+         "stunde": "2",
+         "fach": "De",
+         "klasse": "10B",
+         "raum": "Co2",
+         "info": "",
+         "geaendert": false
+        },
+        {
+         "stunde": "5",
+         "fach": "Bio",
+         "klasse": "7A",
+         "raum": "204",
+         "info": "",
+         "geaendert": false
+        },
+        {
+         "stunde": "6",
+         "fach": "Bio",
+         "klasse": "7A",
+         "raum": "204",
+         "info": "",
+         "geaendert": false
+        },
+        {
+         "stunde": "7",
+         "fach": "GS09",
+         "klasse": "7A-7D,8A-8E",
+         "raum": "001",
+         "info": "",
+         "geaendert": false
+        },
+        {
+         "stunde": "8",
+         "fach": "GS09",
+         "klasse": "7A-7D,8A-8E",
+         "raum": "001",
+         "info": "",
+         "geaendert": false
+        }
+       ],
+       "aufsichten": [
+        {
+         "vor_stunde": "5",
+         "uhrzeit": "11:10",
+         "ort": "Hof1, WCs, Container",
+         "info": ""
+        }
+       ]
+      },
+      "Pel": {
+       "entries": [
+        {
+         "stunde": "1",
+         "fach": "ILZ",
+         "klasse": "8B",
+         "raum": "Aula",
+         "info": "statt Do (26.11.) St.1 (ILZ Hofm)",
+         "geaendert": true
+        },
+        {
+         "stunde": "2",
+         "fach": "ILZ",
+         "klasse": "8B",
+         "raum": "Aula",
+         "info": "statt Do (26.11.) St.2 (ILZ Hofm)",
+         "geaendert": true
+        },
+        {
+         "stunde": "3",
+         "fach": "Ch",
+         "klasse": "9C",
+         "raum": "204",
+         "info": "Ch 9C statt Mo (23.11.) St.3",
+         "geaendert": true
+        },
+        {
+         "stunde": "4",
+         "fach": "Ch",
+         "klasse": "9C",
+         "raum": "204",
+         "info": "Ch 9C statt Mo (23.11.) St.4",
+         "geaendert": true
+        },
+        {
+         "stunde": "5",
+         "fach": "Bio",
+         "klasse": "9C",
+         "raum": "008",
+         "info": "für En Hofm",
+         "geaendert": true
+        },
+        {
+         "stunde": "6",
+         "fach": "Bio",
+         "klasse": "9C",
+         "raum": "008",
+         "info": "für En Hofm",
+         "geaendert": true
+        }
+       ],
+       "aufsichten": []
+      },
+      "Pri": {
+       "entries": [
+        {
+         "stunde": "1",
+         "fach": "En",
+         "klasse": "9B",
+         "raum": "106",
+         "info": "",
+         "geaendert": false
+        },
+        {
+         "stunde": "2",
+         "fach": "En",
+         "klasse": "9B",
+         "raum": "106",
+         "info": "",
+         "geaendert": false
+        },
+        {
+         "stunde": "5",
+         "fach": "En",
+         "klasse": "10B",
+         "raum": "002",
+         "info": "für En Pri, Raumänderung",
+         "geaendert": true
+        },
+        {
+         "stunde": "6",
+         "fach": "En",
+         "klasse": "10B",
+         "raum": "002",
+         "info": "für En Pri, Raumänderung",
+         "geaendert": true
+        },
+        {
+         "stunde": "7",
+         "fach": "GS11",
+         "klasse": "7A-7D,8A-8E",
+         "raum": "002",
+         "info": "",
+         "geaendert": false
+        },
+        {
+         "stunde": "8",
+         "fach": "GS11",
+         "klasse": "7A-7D,8A-8E",
+         "raum": "002",
+         "info": "",
+         "geaendert": false
+        }
+       ],
+       "aufsichten": []
+      },
+      "Puk": {
+       "entries": [],
+       "aufsichten": []
+      },
+      "Rat": {
+       "entries": [
+        {
+         "stunde": "5",
+         "fach": "---",
+         "klasse": "",
+         "raum": "",
+         "info": "Ku 8C Schud",
+         "geaendert": true
+        },
+        {
+         "stunde": "6",
+         "fach": "---",
+         "klasse": "",
+         "raum": "",
+         "info": "Ku 8C Schud",
+         "geaendert": true
+        }
+       ],
+       "aufsichten": []
+      },
+      "Schil": {
+       "entries": [
+        {
+         "stunde": "1",
+         "fach": "---",
+         "klasse": "",
+         "raum": "",
+         "info": "Geo 8E selbst. (v), Aula",
+         "geaendert": true
+        },
+        {
+         "stunde": "2",
+         "fach": "---",
+         "klasse": "",
+         "raum": "",
+         "info": "Geo 8E selbst. (v), Aula",
+         "geaendert": true
+        },
+        {
+         "stunde": "5",
+         "fach": "---",
+         "klasse": "",
+         "raum": "",
+         "info": "De 12A-12D selbst. (v), s. IServ: Aufgaben durch FL erteilt",
+         "geaendert": true
+        },
+        {
+         "stunde": "6",
+         "fach": "---",
+         "klasse": "",
+         "raum": "",
+         "info": "De 12A-12D selbst. (v), s. IServ: Aufgaben durch FL erteilt",
+         "geaendert": true
+        }
+       ],
+       "aufsichten": []
+      },
+      "Schuc": {
+       "entries": [
+        {
+         "stunde": "5",
+         "fach": "GE1",
+         "klasse": "11A-11E",
+         "raum": "107",
+         "info": "",
+         "geaendert": false
+        },
+        {
+         "stunde": "6",
+         "fach": "GE1",
+         "klasse": "11A-11E",
+         "raum": "107",
+         "info": "",
+         "geaendert": false
+        },
+        {
+         "stunde": "7",
+         "fach": "GE1",
+         "klasse": "12A-12D",
+         "raum": "Co3",
+         "info": "",
+         "geaendert": false
+        },
+        {
+         "stunde": "8",
+         "fach": "GE1",
+         "klasse": "12A-12D",
+         "raum": "Co3",
+         "info": "",
+         "geaendert": false
+        }
+       ],
+       "aufsichten": [
+        {
+         "vor_stunde": "7",
+         "uhrzeit": "13:10",
+         "ort": "Hof, WCs, Grünes Klassenzimmer",
+         "info": ""
+        }
+       ]
+      },
+      "Schud": {
+       "entries": [
+        {
+         "stunde": "1",
+         "fach": "ku1",
+         "klasse": "12A-12D",
+         "raum": "207",
+         "info": "",
+         "geaendert": false
+        },
+        {
+         "stunde": "2",
+         "fach": "ku1",
+         "klasse": "12A-12D",
+         "raum": "207",
+         "info": "",
+         "geaendert": false
+        },
+        {
+         "stunde": "3",
+         "fach": "Ku",
+         "klasse": "9B",
+         "raum": "207",
+         "info": "",
+         "geaendert": false
+        },
+        {
+         "stunde": "4",
+         "fach": "Ku",
+         "klasse": "9B",
+         "raum": "207",
+         "info": "",
+         "geaendert": false
+        },
+        {
+         "stunde": "5",
+         "fach": "Ku",
+         "klasse": "8C",
+         "raum": "207",
+         "info": "für Ku Rat",
+         "geaendert": true
+        },
+        {
+         "stunde": "6",
+         "fach": "Ku",
+         "klasse": "8C",
+         "raum": "207",
+         "info": "für Ku Rat",
+         "geaendert": true
+        },
+        {
+         "stunde": "7",
+         "fach": "ILZ",
+         "klasse": "10B",
+         "raum": "207",
+         "info": "ILZ 10B statt Mo (23.11.) St.7",
+         "geaendert": true
+        },
+        {
+         "stunde": "8",
+         "fach": "ILZ",
+         "klasse": "10B",
+         "raum": "207",
+         "info": "ILZ 10B statt Mo (23.11.) St.8",
+         "geaendert": true
+        }
+       ],
+       "aufsichten": [
+        {
+         "vor_stunde": "3",
+         "uhrzeit": "09:10",
+         "ort": "Hof, WCs, Grünes Klassenzimmer",
+         "info": ""
+        }
+       ]
+      },
+      "See": {
+       "entries": [
+        {
+         "stunde": "1",
+         "fach": "bio2",
+         "klasse": "11A-11E",
+         "raum": "204",
+         "info": "",
+         "geaendert": false
+        },
+        {
+         "stunde": "2",
+         "fach": "bio2",
+         "klasse": "11A-11E",
+         "raum": "204",
+         "info": "",
+         "geaendert": false
+        },
+        {
+         "stunde": "3",
+         "fach": "Geo",
+         "klasse": "10D",
+         "raum": "105",
+         "info": "für En Hofm, Bitte mit Tina abstimmen.",
+         "geaendert": true
+        },
+        {
+         "stunde": "4",
+         "fach": "Geo",
+         "klasse": "10D",
+         "raum": "105",
+         "info": "für En Hofm, Bitte mit Tina abstimmen.",
+         "geaendert": true
+        }
+       ],
+       "aufsichten": []
+      },
+      "Sta": {
+       "entries": [
+        {
+         "stunde": "1",
+         "fach": "IMB",
+         "klasse": "9C",
+         "raum": "K09",
+         "info": "",
+         "geaendert": false
+        },
+        {
+         "stunde": "2",
+         "fach": "IMB",
+         "klasse": "9C",
+         "raum": "K09",
+         "info": "",
+         "geaendert": false
+        },
+        {
+         "stunde": "3",
+         "fach": "Ma",
+         "klasse": "7D",
+         "raum": "005",
+         "info": "",
+         "geaendert": false
+        },
+        {
+         "stunde": "4",
+         "fach": "Ma",
+         "klasse": "7D",
+         "raum": "005",
+         "info": "",
+         "geaendert": false
+        },
+        {
+         "stunde": "5",
+         "fach": "Ma",
+         "klasse": "8B",
+         "raum": "004",
+         "info": "",
+         "geaendert": false
+        },
+        {
+         "stunde": "6",
+         "fach": "Ma",
+         "klasse": "8B",
+         "raum": "004",
+         "info": "",
+         "geaendert": false
+        }
+       ],
+       "aufsichten": [
+        {
+         "vor_stunde": "3",
+         "uhrzeit": "09:10",
+         "ort": "Essenraum und Keller",
+         "info": ""
+        }
+       ]
+      },
+      "Stä": {
+       "entries": [
+        {
+         "stunde": "7",
+         "fach": "GS14",
+         "klasse": "7A-7D,8A-8E",
+         "raum": "K07",
+         "info": "",
+         "geaendert": false
+        },
+        {
+         "stunde": "8",
+         "fach": "GS14",
+         "klasse": "7A-7D,8A-8E",
+         "raum": "K07",
+         "info": "",
+         "geaendert": false
+        }
+       ],
+       "aufsichten": []
+      },
+      "Sto": {
+       "entries": [],
+       "aufsichten": []
+      },
+      "Stu": {
+       "entries": [],
+       "aufsichten": []
+      },
+      "Ten": {
+       "entries": [
+        {
+         "stunde": "7",
+         "fach": "GS12",
+         "klasse": "7A-7D,8A-8E",
+         "raum": "004",
+         "info": "",
+         "geaendert": false
+        },
+        {
+         "stunde": "8",
+         "fach": "GS12",
+         "klasse": "7A-7D,8A-8E",
+         "raum": "004",
+         "info": "",
+         "geaendert": false
+        }
+       ],
+       "aufsichten": []
+      },
+      "Ter": {
+       "entries": [
+        {
+         "stunde": "3",
+         "fach": "thea1",
+         "klasse": "11D,11A-11C,11E",
+         "raum": "Aula",
+         "info": "",
+         "geaendert": false
+        },
+        {
+         "stunde": "4",
+         "fach": "thea1",
+         "klasse": "11D,11A-11C,11E",
+         "raum": "Aula",
+         "info": "",
+         "geaendert": false
+        },
+        {
+         "stunde": "5",
+         "fach": "BIO1",
+         "klasse": "12A-12D",
+         "raum": "106",
+         "info": "",
+         "geaendert": false
+        },
+        {
+         "stunde": "6",
+         "fach": "BIO1",
+         "klasse": "12A-12D",
+         "raum": "106",
+         "info": "",
+         "geaendert": false
+        }
+       ],
+       "aufsichten": []
+      },
+      "Tie": {
+       "entries": [
+        {
+         "stunde": "3",
+         "fach": "De",
+         "klasse": "9D",
+         "raum": "004",
+         "info": "",
+         "geaendert": false
+        },
+        {
+         "stunde": "4",
+         "fach": "De",
+         "klasse": "9D",
+         "raum": "004",
+         "info": "",
+         "geaendert": false
+        },
+        {
+         "stunde": "5",
+         "fach": "De",
+         "klasse": "10A",
+         "raum": "Co1",
+         "info": "",
+         "geaendert": false
+        },
+        {
+         "stunde": "6",
+         "fach": "De",
+         "klasse": "10A",
+         "raum": "Co1",
+         "info": "",
+         "geaendert": false
+        },
+        {
+         "stunde": "7",
+         "fach": "Ge",
+         "klasse": "9D",
+         "raum": "003",
+         "info": "",
+         "geaendert": false
+        },
+        {
+         "stunde": "8",
+         "fach": "Ge",
+         "klasse": "9D",
+         "raum": "003",
+         "info": "",
+         "geaendert": false
+        }
+       ],
+       "aufsichten": []
+      },
+      "Tuh": {
+       "entries": [
+        {
+         "stunde": "1",
+         "fach": "De",
+         "klasse": "7C",
+         "raum": "004",
+         "info": "",
+         "geaendert": false
+        },
+        {
+         "stunde": "2",
+         "fach": "De",
+         "klasse": "7C",
+         "raum": "004",
+         "info": "",
+         "geaendert": false
+        },
+        {
+         "stunde": "3",
+         "fach": "de1",
+         "klasse": "12A-12D",
+         "raum": "101",
+         "info": "",
+         "geaendert": false
+        },
+        {
+         "stunde": "4",
+         "fach": "de1",
+         "klasse": "12A-12D",
+         "raum": "101",
+         "info": "",
+         "geaendert": false
+        },
+        {
+         "stunde": "5",
+         "fach": "---",
+         "klasse": "",
+         "raum": "",
+         "info": "De 10C verlegt nach St.7",
+         "geaendert": true
+        },
+        {
+         "stunde": "6",
+         "fach": "---",
+         "klasse": "",
+         "raum": "",
+         "info": "De 10C verlegt nach St.8",
+         "geaendert": true
+        },
+        {
+         "stunde": "7",
+         "fach": "De",
+         "klasse": "10C",
+         "raum": "101",
+         "info": "De 10C verlegt von St.5",
+         "geaendert": true
+        },
+        {
+         "stunde": "8",
+         "fach": "De",
+         "klasse": "10C",
+         "raum": "101",
+         "info": "De 10C verlegt von St.6",
+         "geaendert": true
+        }
+       ],
+       "aufsichten": [
+        {
+         "vor_stunde": "3",
+         "uhrzeit": "09:10",
+         "ort": "Hof1, WCs, Container",
+         "info": ""
+        }
+       ]
+      },
+      "Wag": {
+       "entries": [
+        {
+         "stunde": "1",
+         "fach": "en1",
+         "klasse": "11D,11A-11C,11E",
+         "raum": "107",
+         "info": "",
+         "geaendert": false
+        },
+        {
+         "stunde": "2",
+         "fach": "en1",
+         "klasse": "11D,11A-11C,11E",
+         "raum": "107",
+         "info": "",
+         "geaendert": false
+        },
+        {
+         "stunde": "3",
+         "fach": "En",
+         "klasse": "10A",
+         "raum": "Co1",
+         "info": "",
+         "geaendert": false
+        },
+        {
+         "stunde": "4",
+         "fach": "En",
+         "klasse": "10A",
+         "raum": "Co1",
+         "info": "",
+         "geaendert": false
+        },
+        {
+         "stunde": "7",
+         "fach": "EN1",
+         "klasse": "12A-12D",
+         "raum": "006",
+         "info": "",
+         "geaendert": false
+        },
+        {
+         "stunde": "8",
+         "fach": "EN1",
+         "klasse": "12A-12D",
+         "raum": "006",
+         "info": "",
+         "geaendert": false
+        }
+       ],
+       "aufsichten": [
+        {
+         "vor_stunde": "7",
+         "uhrzeit": "13:10",
          "ort": "Hof1, WCs, Container",
          "info": ""
         }
@@ -23462,6 +25692,2019 @@
         {
          "vor_stunde": "5",
          "uhrzeit": "11:10",
+         "ort": "Hof1, WCs, Container",
+         "info": ""
+        }
+       ]
+      },
+      "Zec": {
+       "entries": [],
+       "aufsichten": []
+      }
+     }
+    },
+    "20261209": {
+     "datum": "Mittwoch, 09. Dezember 2026",
+     "zeitstempel": "30.11.2026, 13:08",
+     "tagesinfo": [],
+     "lehrer": {
+      "Bar": {
+       "entries": [
+        {
+         "stunde": "3",
+         "fach": "inf3",
+         "klasse": "12A-12D",
+         "raum": "K10",
+         "info": "",
+         "geaendert": false
+        },
+        {
+         "stunde": "4",
+         "fach": "inf3",
+         "klasse": "12A-12D",
+         "raum": "K10",
+         "info": "",
+         "geaendert": false
+        }
+       ],
+       "aufsichten": []
+      },
+      "Bes": {
+       "entries": [
+        {
+         "stunde": "3",
+         "fach": "ma3",
+         "klasse": "11A-11E",
+         "raum": "",
+         "info": "für Ma Bes, Klausur; Aula",
+         "geaendert": true
+        },
+        {
+         "stunde": "4",
+         "fach": "ma3",
+         "klasse": "11A-11E",
+         "raum": "",
+         "info": "für Ma Bes, Klausur; Aula",
+         "geaendert": true
+        },
+        {
+         "stunde": "5",
+         "fach": "PH1",
+         "klasse": "11D,11A-11C,11E",
+         "raum": "205",
+         "info": "",
+         "geaendert": false
+        },
+        {
+         "stunde": "6",
+         "fach": "PH1",
+         "klasse": "11D,11A-11C,11E",
+         "raum": "205",
+         "info": "",
+         "geaendert": false
+        },
+        {
+         "stunde": "7",
+         "fach": "GS07",
+         "klasse": "7A-7D,8A-8E",
+         "raum": "005",
+         "info": "",
+         "geaendert": false
+        },
+        {
+         "stunde": "8",
+         "fach": "GS07",
+         "klasse": "7A-7D,8A-8E",
+         "raum": "005",
+         "info": "",
+         "geaendert": false
+        }
+       ],
+       "aufsichten": [
+        {
+         "vor_stunde": "7",
+         "uhrzeit": "13:10",
+         "ort": "Haus, WCs, Caféteria",
+         "info": ""
+        }
+       ]
+      },
+      "Bir": {
+       "entries": [
+        {
+         "stunde": "7",
+         "fach": "GS03",
+         "klasse": "7A-7D,8A-8E",
+         "raum": "107",
+         "info": "",
+         "geaendert": false
+        },
+        {
+         "stunde": "8",
+         "fach": "GS03",
+         "klasse": "7A-7D,8A-8E",
+         "raum": "107",
+         "info": "",
+         "geaendert": false
+        },
+        {
+         "stunde": "9",
+         "fach": "mue2",
+         "klasse": "12A-12D",
+         "raum": "Aula",
+         "info": "",
+         "geaendert": false
+        },
+        {
+         "stunde": "10",
+         "fach": "mue2",
+         "klasse": "12A-12D",
+         "raum": "Aula",
+         "info": "",
+         "geaendert": false
+        }
+       ],
+       "aufsichten": []
+      },
+      "Bis": {
+       "entries": [],
+       "aufsichten": []
+      },
+      "Bob": {
+       "entries": [
+        {
+         "stunde": "1",
+         "fach": "As",
+         "klasse": "9D",
+         "raum": "205",
+         "info": "",
+         "geaendert": false
+        },
+        {
+         "stunde": "2",
+         "fach": "As",
+         "klasse": "9D",
+         "raum": "205",
+         "info": "",
+         "geaendert": false
+        },
+        {
+         "stunde": "3",
+         "fach": "---",
+         "klasse": "",
+         "raum": "",
+         "info": "Ch 7B verlegt nach Do (10.12.) St.1",
+         "geaendert": true
+        },
+        {
+         "stunde": "4",
+         "fach": "---",
+         "klasse": "",
+         "raum": "",
+         "info": "Ch 7B verlegt nach Do (10.12.) St.2",
+         "geaendert": true
+        },
+        {
+         "stunde": "5",
+         "fach": "Ch",
+         "klasse": "9D",
+         "raum": "K12",
+         "info": "",
+         "geaendert": false
+        },
+        {
+         "stunde": "6",
+         "fach": "Ch",
+         "klasse": "9D",
+         "raum": "K12",
+         "info": "",
+         "geaendert": false
+        }
+       ],
+       "aufsichten": []
+      },
+      "Bod": {
+       "entries": [
+        {
+         "stunde": "1",
+         "fach": "SpJu",
+         "klasse": "10A,10D",
+         "raum": "Tu1",
+         "info": "",
+         "geaendert": false
+        },
+        {
+         "stunde": "2",
+         "fach": "SpJu",
+         "klasse": "10A,10D",
+         "raum": "Tu1",
+         "info": "",
+         "geaendert": false
+        },
+        {
+         "stunde": "3",
+         "fach": "SpJu",
+         "klasse": "10B,10C",
+         "raum": "Tu1",
+         "info": "",
+         "geaendert": false
+        },
+        {
+         "stunde": "4",
+         "fach": "SpJu",
+         "klasse": "10B,10C",
+         "raum": "Tu1",
+         "info": "",
+         "geaendert": false
+        },
+        {
+         "stunde": "7",
+         "fach": "sp1",
+         "klasse": "11D,11A-11C,11E",
+         "raum": "Tu1",
+         "info": "",
+         "geaendert": false
+        },
+        {
+         "stunde": "8",
+         "fach": "sp1",
+         "klasse": "11D,11A-11C,11E",
+         "raum": "Tu1",
+         "info": "",
+         "geaendert": false
+        }
+       ],
+       "aufsichten": []
+      },
+      "Bom": {
+       "entries": [
+        {
+         "stunde": "5",
+         "fach": "Bio",
+         "klasse": "7C",
+         "raum": "102",
+         "info": "",
+         "geaendert": false
+        },
+        {
+         "stunde": "6",
+         "fach": "Bio",
+         "klasse": "7C",
+         "raum": "102",
+         "info": "",
+         "geaendert": false
+        }
+       ],
+       "aufsichten": []
+      },
+      "Bri": {
+       "entries": [
+        {
+         "stunde": "3",
+         "fach": "ma1",
+         "klasse": "12A-12D",
+         "raum": "Co2",
+         "info": "",
+         "geaendert": false
+        },
+        {
+         "stunde": "4",
+         "fach": "ma1",
+         "klasse": "12A-12D",
+         "raum": "Co2",
+         "info": "",
+         "geaendert": false
+        },
+        {
+         "stunde": "5",
+         "fach": "MA1",
+         "klasse": "11D,11A-11C,11E",
+         "raum": "Co2",
+         "info": "",
+         "geaendert": false
+        },
+        {
+         "stunde": "6",
+         "fach": "MA1",
+         "klasse": "11D,11A-11C,11E",
+         "raum": "Co2",
+         "info": "",
+         "geaendert": false
+        },
+        {
+         "stunde": "7",
+         "fach": "MA1",
+         "klasse": "12A-12D",
+         "raum": "Co2",
+         "info": "",
+         "geaendert": false
+        },
+        {
+         "stunde": "8",
+         "fach": "MA1",
+         "klasse": "12A-12D",
+         "raum": "Co2",
+         "info": "",
+         "geaendert": false
+        }
+       ],
+       "aufsichten": []
+      },
+      "Con": {
+       "entries": [
+        {
+         "stunde": "1",
+         "fach": "inf1",
+         "klasse": "11D,11A-11C,11E",
+         "raum": "K10",
+         "info": "",
+         "geaendert": false
+        },
+        {
+         "stunde": "2",
+         "fach": "inf1",
+         "klasse": "11D,11A-11C,11E",
+         "raum": "K10",
+         "info": "",
+         "geaendert": false
+        },
+        {
+         "stunde": "3",
+         "fach": "IMB",
+         "klasse": "8C",
+         "raum": "K09",
+         "info": "",
+         "geaendert": false
+        },
+        {
+         "stunde": "4",
+         "fach": "IMB",
+         "klasse": "8C",
+         "raum": "K09",
+         "info": "",
+         "geaendert": false
+        }
+       ],
+       "aufsichten": []
+      },
+      "Epp": {
+       "entries": [],
+       "aufsichten": []
+      },
+      "Eul": {
+       "entries": [],
+       "aufsichten": []
+      },
+      "Fech": {
+       "entries": [
+        {
+         "stunde": "5",
+         "fach": "De",
+         "klasse": "9A",
+         "raum": "001",
+         "info": "",
+         "geaendert": false
+        },
+        {
+         "stunde": "6",
+         "fach": "De",
+         "klasse": "9A",
+         "raum": "001",
+         "info": "",
+         "geaendert": false
+        },
+        {
+         "stunde": "7",
+         "fach": "GS09",
+         "klasse": "7A-7D,8A-8E",
+         "raum": "001",
+         "info": "",
+         "geaendert": false
+        },
+        {
+         "stunde": "8",
+         "fach": "GS09",
+         "klasse": "7A-7D,8A-8E",
+         "raum": "001",
+         "info": "",
+         "geaendert": false
+        }
+       ],
+       "aufsichten": [
+        {
+         "vor_stunde": "5",
+         "uhrzeit": "11:10",
+         "ort": "Essenraum und Keller",
+         "info": ""
+        }
+       ]
+      },
+      "Fel": {
+       "entries": [
+        {
+         "stunde": "1",
+         "fach": "Sk",
+         "klasse": "7A",
+         "raum": "002",
+         "info": "",
+         "geaendert": false
+        },
+        {
+         "stunde": "2",
+         "fach": "Sk",
+         "klasse": "7A",
+         "raum": "002",
+         "info": "",
+         "geaendert": false
+        }
+       ],
+       "aufsichten": []
+      },
+      "Fer": {
+       "entries": [],
+       "aufsichten": []
+      },
+      "Fla": {
+       "entries": [
+        {
+         "stunde": "1",
+         "fach": "De",
+         "klasse": "8C",
+         "raum": "101",
+         "info": "",
+         "geaendert": false
+        },
+        {
+         "stunde": "2",
+         "fach": "De",
+         "klasse": "8C",
+         "raum": "101",
+         "info": "",
+         "geaendert": false
+        },
+        {
+         "stunde": "5",
+         "fach": "BIO1",
+         "klasse": "11A-11E",
+         "raum": "201",
+         "info": "",
+         "geaendert": false
+        },
+        {
+         "stunde": "6",
+         "fach": "BIO1",
+         "klasse": "11A-11E",
+         "raum": "201",
+         "info": "",
+         "geaendert": false
+        }
+       ],
+       "aufsichten": []
+      },
+      "Gol": {
+       "entries": [
+        {
+         "stunde": "1",
+         "fach": "ge2",
+         "klasse": "11D,11A-11C,11E",
+         "raum": "K07",
+         "info": "",
+         "geaendert": false
+        },
+        {
+         "stunde": "2",
+         "fach": "ge2",
+         "klasse": "11D,11A-11C,11E",
+         "raum": "K07",
+         "info": "",
+         "geaendert": false
+        },
+        {
+         "stunde": "5",
+         "fach": "Ge",
+         "klasse": "8D",
+         "raum": "K07",
+         "info": "",
+         "geaendert": false
+        },
+        {
+         "stunde": "6",
+         "fach": "Ge",
+         "klasse": "8D",
+         "raum": "K07",
+         "info": "",
+         "geaendert": false
+        }
+       ],
+       "aufsichten": [
+        {
+         "vor_stunde": "1",
+         "uhrzeit": "07:10",
+         "ort": "Haus, WCs, Caféteria",
+         "info": ""
+        }
+       ]
+      },
+      "Gor": {
+       "entries": [
+        {
+         "stunde": "5",
+         "fach": "GE2",
+         "klasse": "12A-12D",
+         "raum": "104",
+         "info": "",
+         "geaendert": false
+        },
+        {
+         "stunde": "6",
+         "fach": "GE2",
+         "klasse": "12A-12D",
+         "raum": "104",
+         "info": "",
+         "geaendert": false
+        },
+        {
+         "stunde": "7",
+         "fach": "sk2",
+         "klasse": "11D,11A-11C,11E",
+         "raum": "102",
+         "info": "",
+         "geaendert": false
+        },
+        {
+         "stunde": "8",
+         "fach": "sk2",
+         "klasse": "11D,11A-11C,11E",
+         "raum": "102",
+         "info": "",
+         "geaendert": false
+        }
+       ],
+       "aufsichten": []
+      },
+      "Hei": {
+       "entries": [
+        {
+         "stunde": "3",
+         "fach": "Fr",
+         "klasse": "8A",
+         "raum": "001",
+         "info": "",
+         "geaendert": false
+        },
+        {
+         "stunde": "4",
+         "fach": "Fr",
+         "klasse": "8A",
+         "raum": "001",
+         "info": "",
+         "geaendert": false
+        },
+        {
+         "stunde": "5",
+         "fach": "GEO1",
+         "klasse": "11D,11A-11C,11E",
+         "raum": "105",
+         "info": "",
+         "geaendert": false
+        },
+        {
+         "stunde": "6",
+         "fach": "GEO1",
+         "klasse": "11D,11A-11C,11E",
+         "raum": "105",
+         "info": "",
+         "geaendert": false
+        },
+        {
+         "stunde": "7",
+         "fach": "GS05",
+         "klasse": "7A-7D,8A-8E",
+         "raum": "105",
+         "info": "",
+         "geaendert": false
+        },
+        {
+         "stunde": "8",
+         "fach": "GS05",
+         "klasse": "7A-7D,8A-8E",
+         "raum": "105",
+         "info": "",
+         "geaendert": false
+        }
+       ],
+       "aufsichten": []
+      },
+      "Her": {
+       "entries": [
+        {
+         "stunde": "1",
+         "fach": "AWT",
+         "klasse": "8A",
+         "raum": "001",
+         "info": "",
+         "geaendert": false
+        },
+        {
+         "stunde": "2",
+         "fach": "AWT",
+         "klasse": "8A",
+         "raum": "001",
+         "info": "",
+         "geaendert": false
+        },
+        {
+         "stunde": "3",
+         "fach": "bo1",
+         "klasse": "11A-11E",
+         "raum": "106",
+         "info": "",
+         "geaendert": false
+        },
+        {
+         "stunde": "4",
+         "fach": "bo1",
+         "klasse": "11A-11E",
+         "raum": "106",
+         "info": "",
+         "geaendert": false
+        },
+        {
+         "stunde": "5",
+         "fach": "KILZ",
+         "klasse": "8A",
+         "raum": "K04",
+         "info": "",
+         "geaendert": false
+        },
+        {
+         "stunde": "6",
+         "fach": "KILZ",
+         "klasse": "8A",
+         "raum": "K04",
+         "info": "",
+         "geaendert": false
+        }
+       ],
+       "aufsichten": [
+        {
+         "vor_stunde": "5",
+         "uhrzeit": "11:10",
+         "ort": "Hof, WCs, Grünes Klassenzimmer",
+         "info": ""
+        }
+       ]
+      },
+      "Hin": {
+       "entries": [],
+       "aufsichten": []
+      },
+      "Hofm": {
+       "entries": [
+        {
+         "stunde": "1",
+         "fach": "En",
+         "klasse": "8B",
+         "raum": "006",
+         "info": "",
+         "geaendert": false
+        },
+        {
+         "stunde": "2",
+         "fach": "En",
+         "klasse": "8B",
+         "raum": "006",
+         "info": "",
+         "geaendert": false
+        },
+        {
+         "stunde": "3",
+         "fach": "En",
+         "klasse": "10D",
+         "raum": "105",
+         "info": "",
+         "geaendert": false
+        },
+        {
+         "stunde": "4",
+         "fach": "En",
+         "klasse": "10D",
+         "raum": "105",
+         "info": "",
+         "geaendert": false
+        },
+        {
+         "stunde": "5",
+         "fach": "En",
+         "klasse": "9C",
+         "raum": "008",
+         "info": "",
+         "geaendert": false
+        },
+        {
+         "stunde": "6",
+         "fach": "En",
+         "klasse": "9C",
+         "raum": "008",
+         "info": "",
+         "geaendert": false
+        }
+       ],
+       "aufsichten": []
+      },
+      "Hoh": {
+       "entries": [
+        {
+         "stunde": "1",
+         "fach": "Ma",
+         "klasse": "9A",
+         "raum": "104",
+         "info": "",
+         "geaendert": false
+        },
+        {
+         "stunde": "2",
+         "fach": "Ma",
+         "klasse": "9A",
+         "raum": "104",
+         "info": "",
+         "geaendert": false
+        },
+        {
+         "stunde": "3",
+         "fach": "Ma",
+         "klasse": "8D",
+         "raum": "103",
+         "info": "",
+         "geaendert": false
+        },
+        {
+         "stunde": "4",
+         "fach": "Ma",
+         "klasse": "8D",
+         "raum": "103",
+         "info": "",
+         "geaendert": false
+        }
+       ],
+       "aufsichten": [
+        {
+         "vor_stunde": "5",
+         "uhrzeit": "11:10",
+         "ort": "Haus, WCs, Caféteria",
+         "info": ""
+        }
+       ]
+      },
+      "Hol": {
+       "entries": [
+        {
+         "stunde": "1",
+         "fach": "En",
+         "klasse": "10C",
+         "raum": "007",
+         "info": "",
+         "geaendert": false
+        },
+        {
+         "stunde": "2",
+         "fach": "En",
+         "klasse": "10C",
+         "raum": "007",
+         "info": "",
+         "geaendert": false
+        },
+        {
+         "stunde": "3",
+         "fach": "En",
+         "klasse": "7C",
+         "raum": "006",
+         "info": "",
+         "geaendert": false
+        },
+        {
+         "stunde": "4",
+         "fach": "En",
+         "klasse": "7C",
+         "raum": "006",
+         "info": "",
+         "geaendert": false
+        },
+        {
+         "stunde": "5",
+         "fach": "EN2",
+         "klasse": "12A-12D",
+         "raum": "006",
+         "info": "",
+         "geaendert": false
+        },
+        {
+         "stunde": "6",
+         "fach": "EN2",
+         "klasse": "12A-12D",
+         "raum": "006",
+         "info": "",
+         "geaendert": false
+        }
+       ],
+       "aufsichten": []
+      },
+      "Hön": {
+       "entries": [
+        {
+         "stunde": "3",
+         "fach": "De",
+         "klasse": "7B",
+         "raum": "003",
+         "info": "De 7B statt Fr (11.12.) St.3",
+         "geaendert": true
+        },
+        {
+         "stunde": "4",
+         "fach": "De",
+         "klasse": "7B",
+         "raum": "003",
+         "info": "De 7B statt Fr (11.12.) St.4",
+         "geaendert": true
+        },
+        {
+         "stunde": "5",
+         "fach": "DE3",
+         "klasse": "11D,11A-11C,11E",
+         "raum": "Aula",
+         "info": "",
+         "geaendert": false
+        },
+        {
+         "stunde": "6",
+         "fach": "DE3",
+         "klasse": "11D,11A-11C,11E",
+         "raum": "Aula",
+         "info": "",
+         "geaendert": false
+        },
+        {
+         "stunde": "7",
+         "fach": "DE1",
+         "klasse": "12A-12D",
+         "raum": "007",
+         "info": "",
+         "geaendert": false
+        },
+        {
+         "stunde": "8",
+         "fach": "DE1",
+         "klasse": "12A-12D",
+         "raum": "007",
+         "info": "",
+         "geaendert": false
+        }
+       ],
+       "aufsichten": []
+      },
+      "Hun": {
+       "entries": [
+        {
+         "stunde": "3",
+         "fach": "Ph",
+         "klasse": "7A",
+         "raum": "205",
+         "info": "",
+         "geaendert": false
+        },
+        {
+         "stunde": "4",
+         "fach": "Ph",
+         "klasse": "7A",
+         "raum": "205",
+         "info": "",
+         "geaendert": false
+        },
+        {
+         "stunde": "5",
+         "fach": "Ph",
+         "klasse": "10D",
+         "raum": "004",
+         "info": "für Ph Hun, Raumänderung",
+         "geaendert": true
+        },
+        {
+         "stunde": "6",
+         "fach": "Ph",
+         "klasse": "10D",
+         "raum": "004",
+         "info": "für Ph Hun, Raumänderung",
+         "geaendert": true
+        },
+        {
+         "stunde": "7",
+         "fach": "ph1",
+         "klasse": "11D,11A-11C,11E",
+         "raum": "205",
+         "info": "",
+         "geaendert": false
+        },
+        {
+         "stunde": "8",
+         "fach": "ph1",
+         "klasse": "11D,11A-11C,11E",
+         "raum": "205",
+         "info": "",
+         "geaendert": false
+        }
+       ],
+       "aufsichten": []
+      },
+      "Isb": {
+       "entries": [],
+       "aufsichten": []
+      },
+      "Jac": {
+       "entries": [],
+       "aufsichten": []
+      },
+      "Jur": {
+       "entries": [
+        {
+         "stunde": "3",
+         "fach": "Phi",
+         "klasse": "9C",
+         "raum": "007",
+         "info": "",
+         "geaendert": false
+        },
+        {
+         "stunde": "4",
+         "fach": "Phi",
+         "klasse": "9C",
+         "raum": "007",
+         "info": "",
+         "geaendert": false
+        },
+        {
+         "stunde": "5",
+         "fach": "DE1",
+         "klasse": "11A-11E",
+         "raum": "007",
+         "info": "",
+         "geaendert": false
+        },
+        {
+         "stunde": "6",
+         "fach": "DE1",
+         "klasse": "11A-11E",
+         "raum": "007",
+         "info": "",
+         "geaendert": false
+        },
+        {
+         "stunde": "7",
+         "fach": "ILZ",
+         "klasse": "9C",
+         "raum": "103",
+         "info": "",
+         "geaendert": false
+        },
+        {
+         "stunde": "8",
+         "fach": "ILZ",
+         "klasse": "9C",
+         "raum": "103",
+         "info": "",
+         "geaendert": false
+        }
+       ],
+       "aufsichten": []
+      },
+      "Käc": {
+       "entries": [],
+       "aufsichten": []
+      },
+      "Kar": {
+       "entries": [],
+       "aufsichten": []
+      },
+      "Kno": {
+       "entries": [
+        {
+         "stunde": "5",
+         "fach": "AWT",
+         "klasse": "8E",
+         "raum": "103",
+         "info": "",
+         "geaendert": false
+        },
+        {
+         "stunde": "6",
+         "fach": "AWT",
+         "klasse": "8E",
+         "raum": "103",
+         "info": "",
+         "geaendert": false
+        },
+        {
+         "stunde": "7",
+         "fach": "Ch",
+         "klasse": "10A",
+         "raum": "K12",
+         "info": "",
+         "geaendert": false
+        },
+        {
+         "stunde": "8",
+         "fach": "Ch",
+         "klasse": "10A",
+         "raum": "K12",
+         "info": "",
+         "geaendert": false
+        }
+       ],
+       "aufsichten": []
+      },
+      "Köh": {
+       "entries": [
+        {
+         "stunde": "1",
+         "fach": "Span",
+         "klasse": "8D",
+         "raum": "102",
+         "info": "",
+         "geaendert": false
+        },
+        {
+         "stunde": "2",
+         "fach": "Span",
+         "klasse": "8D",
+         "raum": "102",
+         "info": "",
+         "geaendert": false
+        },
+        {
+         "stunde": "3",
+         "fach": "Span",
+         "klasse": "8E",
+         "raum": "107",
+         "info": "",
+         "geaendert": false
+        },
+        {
+         "stunde": "4",
+         "fach": "Span",
+         "klasse": "8E",
+         "raum": "107",
+         "info": "",
+         "geaendert": false
+        },
+        {
+         "stunde": "5",
+         "fach": "Span",
+         "klasse": "7B",
+         "raum": "003",
+         "info": "",
+         "geaendert": false
+        },
+        {
+         "stunde": "6",
+         "fach": "Span",
+         "klasse": "7B",
+         "raum": "003",
+         "info": "",
+         "geaendert": false
+        }
+       ],
+       "aufsichten": []
+      },
+      "Lan": {
+       "entries": [
+        {
+         "stunde": "1",
+         "fach": "sk1",
+         "klasse": "12A-12D",
+         "raum": "103",
+         "info": "",
+         "geaendert": false
+        },
+        {
+         "stunde": "2",
+         "fach": "sk1",
+         "klasse": "12A-12D",
+         "raum": "103",
+         "info": "",
+         "geaendert": false
+        },
+        {
+         "stunde": "3",
+         "fach": "w1",
+         "klasse": "11A-11E",
+         "raum": "Co3",
+         "info": "für W Lan, Klausur",
+         "geaendert": false
+        },
+        {
+         "stunde": "4",
+         "fach": "w1",
+         "klasse": "11A-11E",
+         "raum": "Co3",
+         "info": "für W Lan, Klausur",
+         "geaendert": false
+        },
+        {
+         "stunde": "5",
+         "fach": "Sk",
+         "klasse": "9B",
+         "raum": "002",
+         "info": "",
+         "geaendert": false
+        },
+        {
+         "stunde": "6",
+         "fach": "Sk",
+         "klasse": "9B",
+         "raum": "002",
+         "info": "",
+         "geaendert": false
+        }
+       ],
+       "aufsichten": []
+      },
+      "Leu": {
+       "entries": [
+        {
+         "stunde": "1",
+         "fach": "ma3",
+         "klasse": "12A-12D",
+         "raum": "Co1",
+         "info": "",
+         "geaendert": false
+        },
+        {
+         "stunde": "2",
+         "fach": "ma3",
+         "klasse": "12A-12D",
+         "raum": "Co1",
+         "info": "",
+         "geaendert": false
+        },
+        {
+         "stunde": "3",
+         "fach": "ma1",
+         "klasse": "11A-11E",
+         "raum": "Aula",
+         "info": "für Ma Leu, Klausur",
+         "geaendert": true
+        },
+        {
+         "stunde": "4",
+         "fach": "ma1",
+         "klasse": "11A-11E",
+         "raum": "Aula",
+         "info": "für Ma Leu, Klausur",
+         "geaendert": true
+        },
+        {
+         "stunde": "7",
+         "fach": "GS10",
+         "klasse": "7A-7D,8A-8E",
+         "raum": "008",
+         "info": "",
+         "geaendert": false
+        },
+        {
+         "stunde": "8",
+         "fach": "GS10",
+         "klasse": "7A-7D,8A-8E",
+         "raum": "008",
+         "info": "",
+         "geaendert": false
+        }
+       ],
+       "aufsichten": [
+        {
+         "vor_stunde": "3",
+         "uhrzeit": "09:10",
+         "ort": "Haus, WCs, Caféteria",
+         "info": ""
+        }
+       ]
+      },
+      "Lie": {
+       "entries": [
+        {
+         "stunde": "1",
+         "fach": "Ge",
+         "klasse": "7D",
+         "raum": "005",
+         "info": "",
+         "geaendert": false
+        },
+        {
+         "stunde": "2",
+         "fach": "Ge",
+         "klasse": "7D",
+         "raum": "005",
+         "info": "",
+         "geaendert": false
+        },
+        {
+         "stunde": "3",
+         "fach": "Sk",
+         "klasse": "8B",
+         "raum": "008",
+         "info": "",
+         "geaendert": false
+        },
+        {
+         "stunde": "4",
+         "fach": "Sk",
+         "klasse": "8B",
+         "raum": "008",
+         "info": "",
+         "geaendert": false
+        },
+        {
+         "stunde": "5",
+         "fach": "Sk",
+         "klasse": "7D",
+         "raum": "005",
+         "info": "",
+         "geaendert": false
+        },
+        {
+         "stunde": "6",
+         "fach": "Sk",
+         "klasse": "7D",
+         "raum": "005",
+         "info": "",
+         "geaendert": false
+        },
+        {
+         "stunde": "7",
+         "fach": "Sk",
+         "klasse": "9A",
+         "raum": "104",
+         "info": "",
+         "geaendert": false
+        },
+        {
+         "stunde": "8",
+         "fach": "Sk",
+         "klasse": "9A",
+         "raum": "104",
+         "info": "",
+         "geaendert": false
+        }
+       ],
+       "aufsichten": []
+      },
+      "LX": {
+       "entries": [],
+       "aufsichten": []
+      },
+      "LY": {
+       "entries": [],
+       "aufsichten": []
+      },
+      "Mar": {
+       "entries": [
+        {
+         "stunde": "1",
+         "fach": "En",
+         "klasse": "7B",
+         "raum": "003",
+         "info": "",
+         "geaendert": false
+        },
+        {
+         "stunde": "2",
+         "fach": "En",
+         "klasse": "7B",
+         "raum": "003",
+         "info": "",
+         "geaendert": false
+        },
+        {
+         "stunde": "3",
+         "fach": "En",
+         "klasse": "9A",
+         "raum": "104",
+         "info": "",
+         "geaendert": false
+        },
+        {
+         "stunde": "4",
+         "fach": "En",
+         "klasse": "9A",
+         "raum": "104",
+         "info": "",
+         "geaendert": false
+        },
+        {
+         "stunde": "7",
+         "fach": "Ge",
+         "klasse": "9B",
+         "raum": "106",
+         "info": "",
+         "geaendert": false
+        },
+        {
+         "stunde": "8",
+         "fach": "Ge",
+         "klasse": "9B",
+         "raum": "106",
+         "info": "",
+         "geaendert": false
+        }
+       ],
+       "aufsichten": [
+        {
+         "vor_stunde": "3",
+         "uhrzeit": "09:10",
+         "ort": "erst Haus, dann Hof2+GKLZ",
+         "info": ""
+        }
+       ]
+      },
+      "Mue": {
+       "entries": [
+        {
+         "stunde": "1",
+         "fach": "SpMä",
+         "klasse": "10A,10D",
+         "raum": "Tu2",
+         "info": "",
+         "geaendert": false
+        },
+        {
+         "stunde": "2",
+         "fach": "SpMä",
+         "klasse": "10A,10D",
+         "raum": "Tu2",
+         "info": "",
+         "geaendert": false
+        },
+        {
+         "stunde": "3",
+         "fach": "SpMä",
+         "klasse": "10B,10C",
+         "raum": "Tu2",
+         "info": "",
+         "geaendert": false
+        },
+        {
+         "stunde": "4",
+         "fach": "SpMä",
+         "klasse": "10B,10C",
+         "raum": "Tu2",
+         "info": "",
+         "geaendert": false
+        }
+       ],
+       "aufsichten": []
+      },
+      "Neu": {
+       "entries": [
+        {
+         "stunde": "7",
+         "fach": "GS06",
+         "klasse": "7A-7D,8A-8E",
+         "raum": "Tu2",
+         "info": "",
+         "geaendert": false
+        },
+        {
+         "stunde": "8",
+         "fach": "GS06",
+         "klasse": "7A-7D,8A-8E",
+         "raum": "Tu2",
+         "info": "",
+         "geaendert": false
+        }
+       ],
+       "aufsichten": []
+      },
+      "OLop": {
+       "entries": [],
+       "aufsichten": []
+      },
+      "Ost": {
+       "entries": [
+        {
+         "stunde": "1",
+         "fach": "De",
+         "klasse": "10B",
+         "raum": "Co2",
+         "info": "",
+         "geaendert": false
+        },
+        {
+         "stunde": "2",
+         "fach": "De",
+         "klasse": "10B",
+         "raum": "Co2",
+         "info": "",
+         "geaendert": false
+        },
+        {
+         "stunde": "5",
+         "fach": "Bio",
+         "klasse": "7A",
+         "raum": "204",
+         "info": "",
+         "geaendert": false
+        },
+        {
+         "stunde": "6",
+         "fach": "Bio",
+         "klasse": "7A",
+         "raum": "204",
+         "info": "",
+         "geaendert": false
+        },
+        {
+         "stunde": "7",
+         "fach": "GS09",
+         "klasse": "7A-7D,8A-8E",
+         "raum": "001",
+         "info": "",
+         "geaendert": false
+        },
+        {
+         "stunde": "8",
+         "fach": "GS09",
+         "klasse": "7A-7D,8A-8E",
+         "raum": "001",
+         "info": "",
+         "geaendert": false
+        }
+       ],
+       "aufsichten": [
+        {
+         "vor_stunde": "5",
+         "uhrzeit": "11:10",
+         "ort": "Hof1, WCs, Container",
+         "info": ""
+        }
+       ]
+      },
+      "Pel": {
+       "entries": [],
+       "aufsichten": []
+      },
+      "Pri": {
+       "entries": [
+        {
+         "stunde": "1",
+         "fach": "En",
+         "klasse": "9B",
+         "raum": "106",
+         "info": "",
+         "geaendert": false
+        },
+        {
+         "stunde": "2",
+         "fach": "En",
+         "klasse": "9B",
+         "raum": "106",
+         "info": "",
+         "geaendert": false
+        },
+        {
+         "stunde": "5",
+         "fach": "---",
+         "klasse": "",
+         "raum": "",
+         "info": "En 10B verlegt nach Fr (11.12.) St.1",
+         "geaendert": true
+        },
+        {
+         "stunde": "6",
+         "fach": "---",
+         "klasse": "",
+         "raum": "",
+         "info": "En 10B verlegt nach Fr (11.12.) St.2",
+         "geaendert": true
+        },
+        {
+         "stunde": "7",
+         "fach": "GS11",
+         "klasse": "7A-7D,8A-8E",
+         "raum": "002",
+         "info": "",
+         "geaendert": false
+        },
+        {
+         "stunde": "8",
+         "fach": "GS11",
+         "klasse": "7A-7D,8A-8E",
+         "raum": "002",
+         "info": "",
+         "geaendert": false
+        }
+       ],
+       "aufsichten": []
+      },
+      "Puk": {
+       "entries": [],
+       "aufsichten": []
+      },
+      "Rat": {
+       "entries": [
+        {
+         "stunde": "5",
+         "fach": "Ku",
+         "klasse": "8C",
+         "raum": "207",
+         "info": "",
+         "geaendert": false
+        },
+        {
+         "stunde": "6",
+         "fach": "Ku",
+         "klasse": "8C",
+         "raum": "207",
+         "info": "",
+         "geaendert": false
+        }
+       ],
+       "aufsichten": []
+      },
+      "Schil": {
+       "entries": [
+        {
+         "stunde": "1",
+         "fach": "Geo",
+         "klasse": "8E",
+         "raum": "105",
+         "info": "",
+         "geaendert": false
+        },
+        {
+         "stunde": "2",
+         "fach": "Geo",
+         "klasse": "8E",
+         "raum": "105",
+         "info": "",
+         "geaendert": false
+        },
+        {
+         "stunde": "5",
+         "fach": "DE2",
+         "klasse": "12A-12D",
+         "raum": "Co3",
+         "info": "",
+         "geaendert": false
+        },
+        {
+         "stunde": "6",
+         "fach": "DE2",
+         "klasse": "12A-12D",
+         "raum": "Co3",
+         "info": "",
+         "geaendert": false
+        }
+       ],
+       "aufsichten": []
+      },
+      "Schuc": {
+       "entries": [
+        {
+         "stunde": "5",
+         "fach": "GE1",
+         "klasse": "11A-11E",
+         "raum": "107",
+         "info": "",
+         "geaendert": false
+        },
+        {
+         "stunde": "6",
+         "fach": "GE1",
+         "klasse": "11A-11E",
+         "raum": "107",
+         "info": "",
+         "geaendert": false
+        },
+        {
+         "stunde": "7",
+         "fach": "GE1",
+         "klasse": "12A-12D",
+         "raum": "Co3",
+         "info": "",
+         "geaendert": false
+        },
+        {
+         "stunde": "8",
+         "fach": "GE1",
+         "klasse": "12A-12D",
+         "raum": "Co3",
+         "info": "",
+         "geaendert": false
+        }
+       ],
+       "aufsichten": [
+        {
+         "vor_stunde": "7",
+         "uhrzeit": "13:10",
+         "ort": "Hof, WCs, Grünes Klassenzimmer",
+         "info": ""
+        }
+       ]
+      },
+      "Schud": {
+       "entries": [
+        {
+         "stunde": "1",
+         "fach": "ku1",
+         "klasse": "12A-12D",
+         "raum": "207",
+         "info": "",
+         "geaendert": false
+        },
+        {
+         "stunde": "2",
+         "fach": "ku1",
+         "klasse": "12A-12D",
+         "raum": "207",
+         "info": "",
+         "geaendert": false
+        },
+        {
+         "stunde": "3",
+         "fach": "Ku",
+         "klasse": "9B",
+         "raum": "207",
+         "info": "",
+         "geaendert": false
+        },
+        {
+         "stunde": "4",
+         "fach": "Ku",
+         "klasse": "9B",
+         "raum": "207",
+         "info": "",
+         "geaendert": false
+        },
+        {
+         "stunde": "5",
+         "fach": "Präsi",
+         "klasse": "10B",
+         "raum": "K09",
+         "info": "Präsi 10B statt Di (08.12.) St.5",
+         "geaendert": true
+        },
+        {
+         "stunde": "6",
+         "fach": "Präsi",
+         "klasse": "10B",
+         "raum": "K09",
+         "info": "Präsi 10B statt Di (08.12.) St.6",
+         "geaendert": true
+        }
+       ],
+       "aufsichten": [
+        {
+         "vor_stunde": "3",
+         "uhrzeit": "09:10",
+         "ort": "Hof, WCs, Grünes Klassenzimmer",
+         "info": ""
+        }
+       ]
+      },
+      "See": {
+       "entries": [
+        {
+         "stunde": "1",
+         "fach": "bio2",
+         "klasse": "11A-11E",
+         "raum": "204",
+         "info": "",
+         "geaendert": false
+        },
+        {
+         "stunde": "2",
+         "fach": "bio2",
+         "klasse": "11A-11E",
+         "raum": "204",
+         "info": "",
+         "geaendert": false
+        }
+       ],
+       "aufsichten": []
+      },
+      "Sta": {
+       "entries": [
+        {
+         "stunde": "1",
+         "fach": "IMB",
+         "klasse": "9C",
+         "raum": "K09",
+         "info": "",
+         "geaendert": false
+        },
+        {
+         "stunde": "2",
+         "fach": "IMB",
+         "klasse": "9C",
+         "raum": "K09",
+         "info": "",
+         "geaendert": false
+        },
+        {
+         "stunde": "3",
+         "fach": "Ma",
+         "klasse": "7D",
+         "raum": "005",
+         "info": "",
+         "geaendert": false
+        },
+        {
+         "stunde": "4",
+         "fach": "Ma",
+         "klasse": "7D",
+         "raum": "005",
+         "info": "",
+         "geaendert": false
+        },
+        {
+         "stunde": "5",
+         "fach": "Ma",
+         "klasse": "8B",
+         "raum": "K10",
+         "info": "für Ma Sta, Raumänderung",
+         "geaendert": true
+        },
+        {
+         "stunde": "6",
+         "fach": "Ma",
+         "klasse": "8B",
+         "raum": "K10",
+         "info": "für Ma Sta, Raumänderung",
+         "geaendert": true
+        }
+       ],
+       "aufsichten": [
+        {
+         "vor_stunde": "3",
+         "uhrzeit": "09:10",
+         "ort": "Essenraum und Keller",
+         "info": ""
+        }
+       ]
+      },
+      "Stä": {
+       "entries": [
+        {
+         "stunde": "7",
+         "fach": "GS14",
+         "klasse": "7A-7D,8A-8E",
+         "raum": "K07",
+         "info": "",
+         "geaendert": false
+        },
+        {
+         "stunde": "8",
+         "fach": "GS14",
+         "klasse": "7A-7D,8A-8E",
+         "raum": "K07",
+         "info": "",
+         "geaendert": false
+        }
+       ],
+       "aufsichten": []
+      },
+      "Sto": {
+       "entries": [],
+       "aufsichten": []
+      },
+      "Stu": {
+       "entries": [],
+       "aufsichten": []
+      },
+      "Ten": {
+       "entries": [
+        {
+         "stunde": "7",
+         "fach": "GS12",
+         "klasse": "7A-7D,8A-8E",
+         "raum": "004",
+         "info": "",
+         "geaendert": false
+        },
+        {
+         "stunde": "8",
+         "fach": "GS12",
+         "klasse": "7A-7D,8A-8E",
+         "raum": "004",
+         "info": "",
+         "geaendert": false
+        }
+       ],
+       "aufsichten": []
+      },
+      "Ter": {
+       "entries": [
+        {
+         "stunde": "3",
+         "fach": "thea1",
+         "klasse": "11A-11E",
+         "raum": "002",
+         "info": "für Thea Ter, Klausur",
+         "geaendert": true
+        },
+        {
+         "stunde": "4",
+         "fach": "thea1",
+         "klasse": "11A-11E",
+         "raum": "002",
+         "info": "für Thea Ter, Klausur",
+         "geaendert": true
+        },
+        {
+         "stunde": "5",
+         "fach": "BIO1",
+         "klasse": "12A-12D",
+         "raum": "106",
+         "info": "",
+         "geaendert": false
+        },
+        {
+         "stunde": "6",
+         "fach": "BIO1",
+         "klasse": "12A-12D",
+         "raum": "106",
+         "info": "",
+         "geaendert": false
+        }
+       ],
+       "aufsichten": []
+      },
+      "Tie": {
+       "entries": [
+        {
+         "stunde": "3",
+         "fach": "De",
+         "klasse": "9D",
+         "raum": "004",
+         "info": "",
+         "geaendert": false
+        },
+        {
+         "stunde": "4",
+         "fach": "De",
+         "klasse": "9D",
+         "raum": "004",
+         "info": "",
+         "geaendert": false
+        },
+        {
+         "stunde": "5",
+         "fach": "De",
+         "klasse": "10A",
+         "raum": "Co1",
+         "info": "",
+         "geaendert": false
+        },
+        {
+         "stunde": "6",
+         "fach": "De",
+         "klasse": "10A",
+         "raum": "Co1",
+         "info": "",
+         "geaendert": false
+        },
+        {
+         "stunde": "7",
+         "fach": "Ge",
+         "klasse": "9D",
+         "raum": "003",
+         "info": "",
+         "geaendert": false
+        },
+        {
+         "stunde": "8",
+         "fach": "Ge",
+         "klasse": "9D",
+         "raum": "003",
+         "info": "",
+         "geaendert": false
+        }
+       ],
+       "aufsichten": []
+      },
+      "Tuh": {
+       "entries": [
+        {
+         "stunde": "1",
+         "fach": "De",
+         "klasse": "7C",
+         "raum": "004",
+         "info": "",
+         "geaendert": false
+        },
+        {
+         "stunde": "2",
+         "fach": "De",
+         "klasse": "7C",
+         "raum": "004",
+         "info": "",
+         "geaendert": false
+        },
+        {
+         "stunde": "3",
+         "fach": "de1",
+         "klasse": "12A-12D",
+         "raum": "101",
+         "info": "",
+         "geaendert": false
+        },
+        {
+         "stunde": "4",
+         "fach": "de1",
+         "klasse": "12A-12D",
+         "raum": "101",
+         "info": "",
+         "geaendert": false
+        },
+        {
+         "stunde": "5",
+         "fach": "De",
+         "klasse": "10C",
+         "raum": "101",
+         "info": "",
+         "geaendert": false
+        },
+        {
+         "stunde": "6",
+         "fach": "De",
+         "klasse": "10C",
+         "raum": "101",
+         "info": "",
+         "geaendert": false
+        }
+       ],
+       "aufsichten": [
+        {
+         "vor_stunde": "3",
+         "uhrzeit": "09:10",
+         "ort": "Hof1, WCs, Container",
+         "info": ""
+        }
+       ]
+      },
+      "Wag": {
+       "entries": [
+        {
+         "stunde": "1",
+         "fach": "en1",
+         "klasse": "11D,11A-11C,11E",
+         "raum": "107",
+         "info": "",
+         "geaendert": false
+        },
+        {
+         "stunde": "2",
+         "fach": "en1",
+         "klasse": "11D,11A-11C,11E",
+         "raum": "107",
+         "info": "",
+         "geaendert": false
+        },
+        {
+         "stunde": "3",
+         "fach": "En",
+         "klasse": "10A",
+         "raum": "Co1",
+         "info": "",
+         "geaendert": false
+        },
+        {
+         "stunde": "4",
+         "fach": "En",
+         "klasse": "10A",
+         "raum": "Co1",
+         "info": "",
+         "geaendert": false
+        },
+        {
+         "stunde": "7",
+         "fach": "EN1",
+         "klasse": "12A-12D",
+         "raum": "006",
+         "info": "",
+         "geaendert": false
+        },
+        {
+         "stunde": "8",
+         "fach": "EN1",
+         "klasse": "12A-12D",
+         "raum": "006",
+         "info": "",
+         "geaendert": false
+        }
+       ],
+       "aufsichten": [
+        {
+         "vor_stunde": "7",
+         "uhrzeit": "13:10",
          "ort": "Hof1, WCs, Container",
          "info": ""
         }
