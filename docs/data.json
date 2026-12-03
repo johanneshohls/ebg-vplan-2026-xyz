@@ -1,7 +1,7 @@
 {
  "schule": "Ernst-Barlach-Gymnasium",
- "generiert": "03.12.2026, 11:55 Uhr",
- "last_changed": "2026-12-03T12:38:00",
+ "generiert": "03.12.2026, 12:00 Uhr",
+ "last_changed": "2026-12-03T12:58:00",
  "lehrer": [
   "Bar",
   "Bes",
@@ -17069,7 +17069,7 @@
     },
     "20261203": {
      "datum": "Donnerstag, 03. Dezember 2026",
-     "zeitstempel": "03.12.2026, 12:38",
+     "zeitstempel": "03.12.2026, 12:58",
      "tagesinfo": [
       "2. Block: Chorprobe in der Aula für MUE 11+12, Club 8",
       "3. Block: Chorprobe in der Palmberghalle für MUE 11+12, Club 8"
@@ -19189,7 +19189,7 @@
     },
     "20261204": {
      "datum": "Freitag, 04. Dezember 2026",
-     "zeitstempel": "03.12.2026, 05:17",
+     "zeitstempel": "03.12.2026, 12:58",
      "tagesinfo": [
       "3. Block: Chorprobe in der Pamberghalle für MUE 11+12, Club 8",
       "Studienbuchausgabe: Jahrgang 12: 07:30-07:40 Uhr",
@@ -20018,17 +20018,17 @@
          "stunde": "3",
          "fach": "Ph",
          "klasse": "8C",
-         "raum": "205",
-         "info": "",
-         "geaendert": false
+         "raum": "201",
+         "info": "für Ph Hoh, Raumänderung",
+         "geaendert": true
         },
         {
          "stunde": "4",
          "fach": "Ph",
          "klasse": "8C",
-         "raum": "205",
-         "info": "",
-         "geaendert": false
+         "raum": "201",
+         "info": "für Ph Hoh, Raumänderung",
+         "geaendert": true
         },
         {
          "stunde": "5",
@@ -20159,17 +20159,17 @@
          "stunde": "3",
          "fach": "Ph",
          "klasse": "8A",
-         "raum": "201",
-         "info": "",
-         "geaendert": false
+         "raum": "205",
+         "info": "für Ph Hun, Raumänderung",
+         "geaendert": true
         },
         {
          "stunde": "4",
          "fach": "Ph",
          "klasse": "8A",
-         "raum": "201",
-         "info": "",
-         "geaendert": false
+         "raum": "205",
+         "info": "für Ph Hun, Raumänderung",
+         "geaendert": true
         },
         {
          "stunde": "5",
@@ -20290,17 +20290,17 @@
          "stunde": "3",
          "fach": "Ph",
          "klasse": "8A",
-         "raum": "201",
-         "info": "",
-         "geaendert": false
+         "raum": "205",
+         "info": "für Ph Hun, Raumänderung",
+         "geaendert": true
         },
         {
          "stunde": "4",
          "fach": "Ph",
          "klasse": "8A",
-         "raum": "201",
-         "info": "",
-         "geaendert": false
+         "raum": "205",
+         "info": "für Ph Hun, Raumänderung",
+         "geaendert": true
         },
         {
          "stunde": "5",
@@ -21462,7 +21462,7 @@
    "tage": {
     "20261207": {
      "datum": "Montag, 07. Dezember 2026",
-     "zeitstempel": "03.12.2026, 05:17",
+     "zeitstempel": "03.12.2026, 12:58",
      "tagesinfo": [],
      "lehrer": {
       "Bar": {
@@ -23085,7 +23085,7 @@
          "fach": "---",
          "klasse": "",
          "raum": "",
-         "info": "Ge 10B Schud (für eRe)",
+         "info": "eRe 10B selbst. (v), s. IServ: Aufgaben durch FL erteilt; kann zu Hause erledigt werden",
          "geaendert": true
         },
         {
@@ -23093,7 +23093,7 @@
          "fach": "---",
          "klasse": "",
          "raum": "",
-         "info": "Ge 10B Schud (für eRe)",
+         "info": "eRe 10B selbst. (v), s. IServ: Aufgaben durch FL erteilt; kann zu Hause erledigt werden",
          "geaendert": true
         },
         {
@@ -23230,22 +23230,6 @@
       },
       "Schud": {
        "entries": [
-        {
-         "stunde": "1",
-         "fach": "Ge",
-         "klasse": "10B",
-         "raum": "104",
-         "info": "für eRe Rat",
-         "geaendert": true
-        },
-        {
-         "stunde": "2",
-         "fach": "Ge",
-         "klasse": "10B",
-         "raum": "104",
-         "info": "für eRe Rat",
-         "geaendert": true
-        },
         {
          "stunde": "5",
          "fach": "Ku",
@@ -23662,7 +23646,7 @@
     },
     "20261208": {
      "datum": "Dienstag, 08. Dezember 2026",
-     "zeitstempel": "03.12.2026, 05:17",
+     "zeitstempel": "03.12.2026, 12:58",
      "tagesinfo": [
       "2. Block (10.00 - 11.30 Uhr): Jahrgang 7, Webinar zum Thema \"Cybermobbing\"; Aula",
       "Pause Jahrgang 7: von 11.30 - 11.50 Uhr (in den Fachräumren: s. 3. Block)"
@@ -24742,6 +24726,22 @@
          "raum": "K12",
          "info": "",
          "geaendert": false
+        },
+        {
+         "stunde": "7",
+         "fach": "ILZ",
+         "klasse": "8E",
+         "raum": "103",
+         "info": "Weihnachtswichteln",
+         "geaendert": true
+        },
+        {
+         "stunde": "8",
+         "fach": "ILZ",
+         "klasse": "8E",
+         "raum": "103",
+         "info": "Weihnachtswichteln",
+         "geaendert": true
         }
        ],
        "aufsichten": []
@@ -25760,7 +25760,7 @@
     },
     "20261209": {
      "datum": "Mittwoch, 09. Dezember 2026",
-     "zeitstempel": "03.12.2026, 05:17",
+     "zeitstempel": "03.12.2026, 12:58",
      "tagesinfo": [],
      "lehrer": {
       "Bar": {
@@ -27789,7 +27789,7 @@
     },
     "20261210": {
      "datum": "Donnerstag, 10. Dezember 2026",
-     "zeitstempel": "03.12.2026, 05:17",
+     "zeitstempel": "03.12.2026, 12:58",
      "tagesinfo": [
       "2. Block (10.00 - 11.30 Uhr): Jahrgang 9, Webinar zum Thema \"Cybermobbing\"; Aula",
       "Pause Jahrgang 9: von 11.30 - 11.50 Uhr (in den Fachräumren: s. 3. Block)"
@@ -27938,7 +27938,7 @@
          "stunde": "1",
          "fach": "Ch",
          "klasse": "7B",
-         "raum": "K09",
+         "raum": "008",
          "info": "Ch 7B statt Mi (09.12.) St.3; ILZ 7B gehalten am Di (08.12.) St.3, Webinar \"Cybermobbing\"; Aula",
          "geaendert": true
         },
@@ -27954,7 +27954,7 @@
          "stunde": "2",
          "fach": "Ch",
          "klasse": "7B",
-         "raum": "K09",
+         "raum": "008",
          "info": "Ch 7B statt Mi (09.12.) St.4; ILZ 7B gehalten am Di (08.12.) St.4, Webinar \"Cybermobbing\"; Aula",
          "geaendert": true
         },
@@ -28520,17 +28520,17 @@
          "stunde": "1",
          "fach": "ILZ",
          "klasse": "8B",
-         "raum": "008",
-         "info": "",
-         "geaendert": false
+         "raum": "K09",
+         "info": "für ILZ Hofm, Raumänderung",
+         "geaendert": true
         },
         {
          "stunde": "2",
          "fach": "ILZ",
          "klasse": "8B",
-         "raum": "008",
-         "info": "",
-         "geaendert": false
+         "raum": "K09",
+         "info": "für ILZ Hofm, Raumänderung",
+         "geaendert": true
         },
         {
          "stunde": "3",
@@ -29974,7 +29974,7 @@
     },
     "20261211": {
      "datum": "Freitag, 11. Dezember 2026",
-     "zeitstempel": "03.12.2026, 05:17",
+     "zeitstempel": "03.12.2026, 12:58",
      "tagesinfo": [],
      "lehrer": {
       "Bar": {
