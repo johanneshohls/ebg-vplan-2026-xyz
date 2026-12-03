@@ -2064,5 +2064,56 @@
    "Std 2 (08:25): für ILZ Tuh, Raumänderung"
   ],
   "zeitstempel": "03.12.2026, 13:21"
+ },
+ {
+  "timestamp": "2026-12-03T14:20:29.813674",
+  "lehrer": "Her",
+  "datum": "Dienstag, 08. Dezember 2026",
+  "date_key": "20261208",
+  "changes": [
+   "Std 1 (07:40): für SpMä Her, Hospitation",
+   "Std 2 (08:25): für SpMä Her",
+   "Std 3 (09:40): BO 10B statt Do (10.12.) St.3",
+   "Std 4 (10:25): BO 10B statt Do (10.12.) St.4"
+  ],
+  "zeitstempel": "03.12.2026, 15:00"
+ },
+ {
+  "timestamp": "2026-12-03T14:20:29.813674",
+  "lehrer": "Pel",
+  "datum": "Dienstag, 08. Dezember 2026",
+  "date_key": "20261208",
+  "changes": [
+   "Std 1 (07:40): Hospitation"
+  ],
+  "zeitstempel": "03.12.2026, 15:00"
+ },
+ {
+  "timestamp": "2026-12-03T14:20:29.813674",
+  "lehrer": "Stu",
+  "datum": "Dienstag, 08. Dezember 2026",
+  "date_key": "20261208",
+  "changes": [
+   "Std 1 (07:40): SpMä 8C,8D Her, Hospitation",
+   "Std 1 (07:40): De 7D verlegt von St.3; SpMä 8C,8D Her, Hospitation",
+   "Std 2 (08:25): SpMä 8C,8D Her",
+   "Std 2 (08:25): De 7D verlegt von St.4; SpMä 8C,8D Her",
+   "Std 3 (09:40): De 7D verlegt nach St.1",
+   "Std 4 (10:25): De 7D verlegt nach St.2"
+  ],
+  "zeitstempel": "03.12.2026, 15:00"
+ },
+ {
+  "timestamp": "2026-12-03T14:20:29.813674",
+  "lehrer": "Bes",
+  "datum": "Mittwoch, 09. Dezember 2026",
+  "date_key": "20261209",
+  "changes": [
+   "Std 3 (09:40): für Ma Bes, Klausur; Aula",
+   "Std 4 (10:25): für Ma Bes, Klausur; Aula",
+   "Std 7 (13:40): GS07 7A-7D,8A-8E fällt aus",
+   "Std 8 (14:25): GS07 7A-7D,8A-8E fällt aus"
+  ],
+  "zeitstempel": "03.12.2026, 15:00"
  }
 ]

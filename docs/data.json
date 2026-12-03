@@ -1,7 +1,7 @@
 {
  "schule": "Ernst-Barlach-Gymnasium",
- "generiert": "03.12.2026, 13:55 Uhr",
- "last_changed": "2026-12-03T13:21:00",
+ "generiert": "03.12.2026, 14:20 Uhr",
+ "last_changed": "2026-12-03T15:00:00",
  "lehrer": [
   "Bar",
   "Bes",
@@ -17069,7 +17069,7 @@
     },
     "20261203": {
      "datum": "Donnerstag, 03. Dezember 2026",
-     "zeitstempel": "03.12.2026, 12:58",
+     "zeitstempel": "03.12.2026, 15:00",
      "tagesinfo": [
       "2. Block: Chorprobe in der Aula für MUE 11+12, Club 8",
       "3. Block: Chorprobe in der Palmberghalle für MUE 11+12, Club 8"
@@ -19189,7 +19189,7 @@
     },
     "20261204": {
      "datum": "Freitag, 04. Dezember 2026",
-     "zeitstempel": "03.12.2026, 12:58",
+     "zeitstempel": "03.12.2026, 15:00",
      "tagesinfo": [
       "3. Block: Chorprobe in der Pamberghalle für MUE 11+12, Club 8",
       "Studienbuchausgabe: Jahrgang 12: 07:30-07:40 Uhr",
@@ -21462,7 +21462,7 @@
    "tage": {
     "20261207": {
      "datum": "Montag, 07. Dezember 2026",
-     "zeitstempel": "03.12.2026, 12:58",
+     "zeitstempel": "03.12.2026, 15:00",
      "tagesinfo": [],
      "lehrer": {
       "Bar": {
@@ -23646,7 +23646,7 @@
     },
     "20261208": {
      "datum": "Dienstag, 08. Dezember 2026",
-     "zeitstempel": "03.12.2026, 12:58",
+     "zeitstempel": "03.12.2026, 15:00",
      "tagesinfo": [
       "2. Block (10.00 - 11.30 Uhr): Jahrgang 7, Webinar zum Thema \"Cybermobbing\"; Aula",
       "Pause Jahrgang 7: von 11.30 - 11.50 Uhr (in den Fachräumren: s. 3. Block)"
@@ -24246,7 +24246,7 @@
          "fach": "SpMä",
          "klasse": "8C,8D",
          "raum": "Tu2",
-         "info": "für SpMä Her",
+         "info": "für SpMä Her, Hospitation",
          "geaendert": false
         },
         {
@@ -25157,6 +25157,14 @@
       "Pel": {
        "entries": [
         {
+         "stunde": "1",
+         "fach": "Sp",
+         "klasse": "",
+         "raum": "",
+         "info": "Hospitation",
+         "geaendert": true
+        },
+        {
          "stunde": "3",
          "fach": "Ch",
          "klasse": "9C",
@@ -25541,7 +25549,7 @@
          "fach": "---",
          "klasse": "",
          "raum": "",
-         "info": "SpMä 8C,8D Her",
+         "info": "SpMä 8C,8D Her, Hospitation",
          "geaendert": true
         },
         {
@@ -25549,7 +25557,7 @@
          "fach": "De",
          "klasse": "7D",
          "raum": "005",
-         "info": "De 7D verlegt von St.3; SpMä 8C,8D Her",
+         "info": "De 7D verlegt von St.3; SpMä 8C,8D Her, Hospitation",
          "geaendert": true
         },
         {
@@ -25760,7 +25768,7 @@
     },
     "20261209": {
      "datum": "Mittwoch, 09. Dezember 2026",
-     "zeitstempel": "03.12.2026, 12:58",
+     "zeitstempel": "03.12.2026, 15:00",
      "tagesinfo": [],
      "lehrer": {
       "Bar": {
@@ -25820,19 +25828,19 @@
         },
         {
          "stunde": "7",
-         "fach": "GS07",
-         "klasse": "7A-7D,8A-8E",
-         "raum": "005",
-         "info": "",
-         "geaendert": false
+         "fach": "---",
+         "klasse": "",
+         "raum": "",
+         "info": "GS07 7A-7D,8A-8E fällt aus",
+         "geaendert": true
         },
         {
          "stunde": "8",
-         "fach": "GS07",
-         "klasse": "7A-7D,8A-8E",
-         "raum": "005",
-         "info": "",
-         "geaendert": false
+         "fach": "---",
+         "klasse": "",
+         "raum": "",
+         "info": "GS07 7A-7D,8A-8E fällt aus",
+         "geaendert": true
         }
        ],
        "aufsichten": [
@@ -27789,7 +27797,7 @@
     },
     "20261210": {
      "datum": "Donnerstag, 10. Dezember 2026",
-     "zeitstempel": "03.12.2026, 12:58",
+     "zeitstempel": "03.12.2026, 15:00",
      "tagesinfo": [
       "2. Block (10.00 - 11.30 Uhr): Jahrgang 9, Webinar zum Thema \"Cybermobbing\"; Aula",
       "Pause Jahrgang 9: von 11.30 - 11.50 Uhr (in den Fachräumren: s. 3. Block)"
@@ -29974,7 +29982,7 @@
     },
     "20261211": {
      "datum": "Freitag, 11. Dezember 2026",
-     "zeitstempel": "03.12.2026, 13:21",
+     "zeitstempel": "03.12.2026, 15:00",
      "tagesinfo": [],
      "lehrer": {
       "Bar": {
