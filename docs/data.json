@@ -1,7 +1,7 @@
 {
  "schule": "Ernst-Barlach-Gymnasium",
- "generiert": "03.12.2026, 05:25 Uhr",
- "last_changed": "2026-12-03T05:17:00",
+ "generiert": "03.12.2026, 05:30 Uhr",
+ "last_changed": "2026-12-03T06:28:00",
  "lehrer": [
   "Bar",
   "Bes",
@@ -17069,7 +17069,7 @@
     },
     "20261203": {
      "datum": "Donnerstag, 03. Dezember 2026",
-     "zeitstempel": "03.12.2026, 05:17",
+     "zeitstempel": "03.12.2026, 06:28",
      "tagesinfo": [
       "2. Block: Chorprobe in der Aula für MUE 11+12, Club 8",
       "3. Block: Chorprobe in der Palmberghalle für MUE 11+12, Club 8"
@@ -17350,35 +17350,35 @@
        "entries": [
         {
          "stunde": "1",
-         "fach": "MA1",
-         "klasse": "11D,11A-11C,11E",
-         "raum": "Co2",
-         "info": "",
-         "geaendert": false
+         "fach": "---",
+         "klasse": "",
+         "raum": "",
+         "info": "Ma 11D,11A-11C,11E selbst. (v), s. IServ: Aufgaben durch FL erteilt; kann zu Hause erledigt werden",
+         "geaendert": true
         },
         {
          "stunde": "2",
-         "fach": "MA1",
-         "klasse": "11D,11A-11C,11E",
-         "raum": "Co2",
-         "info": "",
-         "geaendert": false
+         "fach": "---",
+         "klasse": "",
+         "raum": "",
+         "info": "Ma 11D,11A-11C,11E selbst. (v), s. IServ: Aufgaben durch FL erteilt; kann zu Hause erledigt werden",
+         "geaendert": true
         },
         {
          "stunde": "3",
-         "fach": "MA2",
-         "klasse": "11D,11A-11C,11E",
-         "raum": "Co2",
-         "info": "",
-         "geaendert": false
+         "fach": "---",
+         "klasse": "",
+         "raum": "",
+         "info": "Ma 11D,11A-11C,11E selbst. (v), s. IServ: Aufgaben durch FL erteilt",
+         "geaendert": true
         },
         {
          "stunde": "4",
-         "fach": "MA2",
-         "klasse": "11D,11A-11C,11E",
-         "raum": "Co2",
-         "info": "",
-         "geaendert": false
+         "fach": "---",
+         "klasse": "",
+         "raum": "",
+         "info": "Ma 11D,11A-11C,11E selbst. (v), s. IServ: Aufgaben durch FL erteilt",
+         "geaendert": true
         }
        ],
        "aufsichten": []
