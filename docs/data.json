@@ -1,7 +1,7 @@
 {
  "schule": "Ernst-Barlach-Gymnasium",
- "generiert": "03.12.2026, 12:20 Uhr",
- "last_changed": "2026-12-03T12:58:00",
+ "generiert": "03.12.2026, 12:25 Uhr",
+ "last_changed": "2026-12-03T13:21:00",
  "lehrer": [
   "Bar",
   "Bes",
@@ -29974,7 +29974,7 @@
     },
     "20261211": {
      "datum": "Freitag, 11. Dezember 2026",
-     "zeitstempel": "03.12.2026, 12:58",
+     "zeitstempel": "03.12.2026, 13:21",
      "tagesinfo": [],
      "lehrer": {
       "Bar": {
@@ -30028,17 +30028,17 @@
          "stunde": "1",
          "fach": "Ma",
          "klasse": "10D",
-         "raum": "005",
-         "info": "",
-         "geaendert": false
+         "raum": "Aula",
+         "info": "für Ma Bes, Raumänderung",
+         "geaendert": true
         },
         {
          "stunde": "2",
          "fach": "Ma",
          "klasse": "10D",
-         "raum": "005",
-         "info": "",
-         "geaendert": false
+         "raum": "Aula",
+         "info": "für Ma Bes, Raumänderung",
+         "geaendert": true
         },
         {
          "stunde": "3",
@@ -31835,17 +31835,17 @@
          "stunde": "1",
          "fach": "ILZ",
          "klasse": "8D",
-         "raum": "Aula",
-         "info": "",
-         "geaendert": false
+         "raum": "005",
+         "info": "für ILZ Tuh, Raumänderung",
+         "geaendert": true
         },
         {
          "stunde": "2",
          "fach": "ILZ",
          "klasse": "8D",
-         "raum": "Aula",
-         "info": "",
-         "geaendert": false
+         "raum": "005",
+         "info": "für ILZ Tuh, Raumänderung",
+         "geaendert": true
         },
         {
          "stunde": "3",
