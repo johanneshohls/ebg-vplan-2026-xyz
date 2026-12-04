@@ -1,7 +1,7 @@
 {
  "schule": "Ernst-Barlach-Gymnasium",
- "generiert": "04.12.2026, 06:30 Uhr",
- "last_changed": "2026-12-04T06:56:00",
+ "generiert": "04.12.2026, 06:35 Uhr",
+ "last_changed": "2026-12-04T07:34:00",
  "lehrer": [
   "Bar",
   "Bes",
@@ -19189,7 +19189,7 @@
     },
     "20261204": {
      "datum": "Freitag, 04. Dezember 2026",
-     "zeitstempel": "03.12.2026, 15:00",
+     "zeitstempel": "04.12.2026, 07:34",
      "tagesinfo": [
       "3. Block: Chorprobe in der Pamberghalle für MUE 11+12, Club 8",
       "Studienbuchausgabe: Jahrgang 12: 07:30-07:40 Uhr",
@@ -21462,7 +21462,7 @@
    "tage": {
     "20261207": {
      "datum": "Montag, 07. Dezember 2026",
-     "zeitstempel": "04.12.2026, 06:56",
+     "zeitstempel": "04.12.2026, 07:34",
      "tagesinfo": [],
      "lehrer": {
       "Bar": {
@@ -23025,7 +23025,7 @@
          "fach": "Span",
          "klasse": "7C",
          "raum": "004",
-         "info": "",
+         "info": "für Span Puk, begleiteter Unrterricht: A,. Stolz",
          "geaendert": false
         },
         {
@@ -23415,7 +23415,24 @@
        "aufsichten": []
       },
       "Sto": {
-       "entries": [],
+       "entries": [
+        {
+         "stunde": "1",
+         "fach": "Span",
+         "klasse": "",
+         "raum": "",
+         "info": "Begleiteter Unterricht",
+         "geaendert": true
+        },
+        {
+         "stunde": "2",
+         "fach": "Span",
+         "klasse": "",
+         "raum": "",
+         "info": "Begleiteter Unterricht",
+         "geaendert": true
+        }
+       ],
        "aufsichten": []
       },
       "Stu": {
@@ -23646,7 +23663,7 @@
     },
     "20261208": {
      "datum": "Dienstag, 08. Dezember 2026",
-     "zeitstempel": "03.12.2026, 15:00",
+     "zeitstempel": "04.12.2026, 07:34",
      "tagesinfo": [
       "2. Block (10.00 - 11.30 Uhr): Jahrgang 7, Webinar zum Thema \"Cybermobbing\"; Aula",
       "Pause Jahrgang 7: von 11.30 - 11.50 Uhr (in den Fachräumren: s. 3. Block)"
@@ -25768,7 +25785,7 @@
     },
     "20261209": {
      "datum": "Mittwoch, 09. Dezember 2026",
-     "zeitstempel": "03.12.2026, 15:00",
+     "zeitstempel": "04.12.2026, 07:34",
      "tagesinfo": [],
      "lehrer": {
       "Bar": {
@@ -27797,7 +27814,7 @@
     },
     "20261210": {
      "datum": "Donnerstag, 10. Dezember 2026",
-     "zeitstempel": "03.12.2026, 15:00",
+     "zeitstempel": "04.12.2026, 07:34",
      "tagesinfo": [
       "2. Block (10.00 - 11.30 Uhr): Jahrgang 9, Webinar zum Thema \"Cybermobbing\"; Aula",
       "Pause Jahrgang 9: von 11.30 - 11.50 Uhr (in den Fachräumren: s. 3. Block)"
@@ -29982,7 +29999,7 @@
     },
     "20261211": {
      "datum": "Freitag, 11. Dezember 2026",
-     "zeitstempel": "03.12.2026, 15:00",
+     "zeitstempel": "04.12.2026, 07:34",
      "tagesinfo": [],
      "lehrer": {
       "Bar": {

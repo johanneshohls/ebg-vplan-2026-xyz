@@ -2028,5 +2028,28 @@
    "Std 8 (14:25): GS07 7A-7D,8A-8E fällt aus"
   ],
   "zeitstempel": "03.12.2026, 15:00"
+ },
+ {
+  "timestamp": "2026-12-04T06:35:10.639179",
+  "lehrer": "Puk",
+  "datum": "Montag, 07. Dezember 2026",
+  "date_key": "20261207",
+  "changes": [
+   "Std 1 (07:40): für Span Puk, begleiteter Unrterricht: A,. Stolz",
+   "Std 3 (09:40): für Geo Mue",
+   "Std 4 (10:25): für Geo Mue"
+  ],
+  "zeitstempel": "04.12.2026, 07:34"
+ },
+ {
+  "timestamp": "2026-12-04T06:35:10.639179",
+  "lehrer": "Sto",
+  "datum": "Montag, 07. Dezember 2026",
+  "date_key": "20261207",
+  "changes": [
+   "Std 1 (07:40): Begleiteter Unterricht",
+   "Std 2 (08:25): Begleiteter Unterricht"
+  ],
+  "zeitstempel": "04.12.2026, 07:34"
  }
 ]
