@@ -1,7 +1,7 @@
 {
  "schule": "Ernst-Barlach-Gymnasium",
- "generiert": "04.12.2026, 07:55 Uhr",
- "last_changed": "2026-12-04T07:34:00",
+ "generiert": "04.12.2026, 08:00 Uhr",
+ "last_changed": "2026-12-04T08:57:00",
  "lehrer": [
   "Bar",
   "Bes",
@@ -29999,7 +29999,7 @@
     },
     "20261211": {
      "datum": "Freitag, 11. Dezember 2026",
-     "zeitstempel": "04.12.2026, 07:34",
+     "zeitstempel": "04.12.2026, 08:57",
      "tagesinfo": [],
      "lehrer": {
       "Bar": {
@@ -30728,18 +30728,18 @@
         {
          "stunde": "5",
          "fach": "en3",
-         "klasse": "11D,11A-11C,11E",
-         "raum": "Co2",
-         "info": "",
-         "geaendert": false
+         "klasse": "11A-11E",
+         "raum": "201",
+         "info": "für En Hol, Raumänderung",
+         "geaendert": true
         },
         {
          "stunde": "6",
          "fach": "en3",
-         "klasse": "11D,11A-11C,11E",
-         "raum": "Co2",
-         "info": "",
-         "geaendert": false
+         "klasse": "11A-11E",
+         "raum": "201",
+         "info": "für En Hol, Raumänderung",
+         "geaendert": true
         }
        ],
        "aufsichten": []
@@ -30936,6 +30936,14 @@
          "raum": "101",
          "info": "",
          "geaendert": false
+        },
+        {
+         "stunde": "6",
+         "fach": "Fr",
+         "klasse": "10A",
+         "raum": "Co1",
+         "info": "für Fr Wag",
+         "geaendert": true
         }
        ],
        "aufsichten": []
@@ -31449,35 +31457,35 @@
        "entries": [
         {
          "stunde": "3",
-         "fach": "Bio",
+         "fach": "Ch",
          "klasse": "9A",
          "raum": "201",
-         "info": "",
-         "geaendert": false
+         "info": "für Bio Pel",
+         "geaendert": true
         },
         {
          "stunde": "4",
-         "fach": "Bio",
+         "fach": "Ch",
          "klasse": "9A",
          "raum": "201",
-         "info": "",
-         "geaendert": false
+         "info": "für Bio Pel",
+         "geaendert": true
         },
         {
          "stunde": "5",
          "fach": "Bio",
          "klasse": "9C",
-         "raum": "201",
-         "info": "",
-         "geaendert": false
+         "raum": "K12",
+         "info": "für Bio Pel, Raumänderung",
+         "geaendert": true
         },
         {
          "stunde": "6",
          "fach": "Bio",
          "klasse": "9C",
-         "raum": "201",
-         "info": "",
-         "geaendert": false
+         "raum": "K12",
+         "info": "für Bio Pel, Raumänderung",
+         "geaendert": true
         }
        ],
        "aufsichten": []
@@ -31784,16 +31792,24 @@
          "fach": "Fr",
          "klasse": "10A",
          "raum": "Co1",
-         "info": "",
+         "info": "für Fr Wag, Hositation: Herr Pohla",
          "geaendert": false
         },
         {
          "stunde": "6",
+         "fach": "---",
+         "klasse": "",
+         "raum": "",
+         "info": "Fr 10A Käc",
+         "geaendert": true
+        },
+        {
+         "stunde": "6",
          "fach": "Fr",
-         "klasse": "10A",
-         "raum": "Co1",
-         "info": "",
-         "geaendert": false
+         "klasse": "",
+         "raum": "Co2",
+         "info": "Auswertung; Fr 10A Käc",
+         "geaendert": true
         }
        ],
        "aufsichten": []
@@ -31914,16 +31930,24 @@
          "fach": "Fr",
          "klasse": "10A",
          "raum": "Co1",
-         "info": "",
+         "info": "für Fr Wag, Hositation: Herr Pohla",
          "geaendert": false
         },
         {
          "stunde": "6",
+         "fach": "---",
+         "klasse": "",
+         "raum": "",
+         "info": "Fr 10A Käc",
+         "geaendert": true
+        },
+        {
+         "stunde": "6",
          "fach": "Fr",
-         "klasse": "10A",
-         "raum": "Co1",
-         "info": "",
-         "geaendert": false
+         "klasse": "",
+         "raum": "Co2",
+         "info": "Auswertung; Fr 10A Käc",
+         "geaendert": true
         },
         {
          "stunde": "7",
