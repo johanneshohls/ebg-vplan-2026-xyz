@@ -2602,5 +2602,70 @@
    "Std 4 (10:25): für Span Puk"
   ],
   "zeitstempel": "04.12.2026, 07:34"
+ },
+ {
+  "timestamp": "2026-12-06T10:00:13.153814",
+  "lehrer": "Bod",
+  "datum": "Montag, 07. Dezember 2026",
+  "date_key": "20261207",
+  "changes": [
+   "Std 1 (07:40): SpMä 7A,7B Zec, Bitte J. Hinz unterstützen.",
+   "Std 2 (08:25): SpMä 7A,7B Zec, Bitte J. Hinz unterstützen.",
+   "Std 3 (09:40): Sp 11D,11A-11C,11E Her",
+   "Std 4 (10:25): Sp 11D,11A-11C,11E Her",
+   "Std 7 (13:40): SpJu 7C,7D fällt aus",
+   "Std 8 (14:25): SpJu 7C,7D fällt aus"
+  ],
+  "zeitstempel": "06.12.2026, 10:58"
+ },
+ {
+  "timestamp": "2026-12-06T10:00:13.153814",
+  "lehrer": "Her",
+  "datum": "Montag, 07. Dezember 2026",
+  "date_key": "20261207",
+  "changes": [
+   "Std 3 (09:40): für Sp Bod",
+   "Std 4 (10:25): für Sp Bod"
+  ],
+  "zeitstempel": "06.12.2026, 10:58"
+ },
+ {
+  "timestamp": "2026-12-06T10:00:13.153814",
+  "lehrer": "Hin",
+  "datum": "Montag, 07. Dezember 2026",
+  "date_key": "20261207",
+  "changes": [
+   "Std 1 (07:40): für SpJu Mue",
+   "Std 2 (08:25): für SpJu Mue",
+   "Std 3 (09:40): verlegt von St.1 (De Ost)",
+   "Std 4 (10:25): verlegt von St.2 (De Ost)"
+  ],
+  "zeitstempel": "06.12.2026, 10:58"
+ },
+ {
+  "timestamp": "2026-12-06T10:00:13.153814",
+  "lehrer": "Mue",
+  "datum": "Montag, 07. Dezember 2026",
+  "date_key": "20261207",
+  "changes": [
+   "Std 1 (07:40): SpJu 7A,7B Hin",
+   "Std 2 (08:25): SpJu 7A,7B Hin",
+   "Std 3 (09:40): Geo 8D Puk",
+   "Std 4 (10:25): Geo 8D Puk",
+   "Std 7 (13:40): SpMä 7C,7D fällt aus",
+   "Std 8 (14:25): SpMä 7C,7D fällt aus"
+  ],
+  "zeitstempel": "06.12.2026, 10:58"
+ },
+ {
+  "timestamp": "2026-12-06T10:00:13.153814",
+  "lehrer": "Zec",
+  "datum": "Montag, 07. Dezember 2026",
+  "date_key": "20261207",
+  "changes": [
+   "Std 1 (07:40): für SpMä Bod, Bitte J. Hinz unterstützen.",
+   "Std 2 (08:25): für SpMä Bod, Bitte J. Hinz unterstützen."
+  ],
+  "zeitstempel": "06.12.2026, 10:58"
  }
 ]

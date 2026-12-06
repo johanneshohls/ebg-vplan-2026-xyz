@@ -1,7 +1,7 @@
 {
  "schule": "Ernst-Barlach-Gymnasium",
- "generiert": "06.12.2026, 09:55 Uhr",
- "last_changed": "2026-12-04T08:57:00",
+ "generiert": "06.12.2026, 10:00 Uhr",
+ "last_changed": "2026-12-06T11:00:00",
  "lehrer": [
   "Bar",
   "Bes",
@@ -21462,7 +21462,7 @@
    "tage": {
     "20261207": {
      "datum": "Montag, 07. Dezember 2026",
-     "zeitstempel": "04.12.2026, 07:34",
+     "zeitstempel": "06.12.2026, 11:00",
      "tagesinfo": [],
      "lehrer": {
       "Bar": {
@@ -21644,51 +21644,51 @@
        "entries": [
         {
          "stunde": "1",
-         "fach": "SpMä",
-         "klasse": "7A,7B",
-         "raum": "Tu2",
-         "info": "für SpMä Bod, Bitte J. Hinz unterstützen.",
-         "geaendert": false
+         "fach": "---",
+         "klasse": "",
+         "raum": "",
+         "info": "SpMä 7A,7B Zec, Bitte J. Hinz unterstützen.",
+         "geaendert": true
         },
         {
          "stunde": "2",
-         "fach": "SpMä",
-         "klasse": "7A,7B",
-         "raum": "Tu2",
-         "info": "",
-         "geaendert": false
+         "fach": "---",
+         "klasse": "",
+         "raum": "",
+         "info": "SpMä 7A,7B Zec, Bitte J. Hinz unterstützen.",
+         "geaendert": true
         },
         {
          "stunde": "3",
-         "fach": "sp2",
-         "klasse": "11D,11A-11C,11E",
-         "raum": "Tu2",
-         "info": "",
-         "geaendert": false
+         "fach": "---",
+         "klasse": "",
+         "raum": "",
+         "info": "Sp 11D,11A-11C,11E Her",
+         "geaendert": true
         },
         {
          "stunde": "4",
-         "fach": "sp2",
-         "klasse": "11D,11A-11C,11E",
-         "raum": "Tu2",
-         "info": "",
-         "geaendert": false
+         "fach": "---",
+         "klasse": "",
+         "raum": "",
+         "info": "Sp 11D,11A-11C,11E Her",
+         "geaendert": true
         },
         {
          "stunde": "7",
-         "fach": "SpJu",
-         "klasse": "7C,7D",
-         "raum": "Tu1",
-         "info": "für SpJu Bod, Bitte J. Hinz unterstützen.",
-         "geaendert": false
+         "fach": "---",
+         "klasse": "",
+         "raum": "",
+         "info": "SpJu 7C,7D fällt aus",
+         "geaendert": true
         },
         {
          "stunde": "8",
-         "fach": "SpJu",
-         "klasse": "7C,7D",
-         "raum": "Tu1",
-         "info": "",
-         "geaendert": false
+         "fach": "---",
+         "klasse": "",
+         "raum": "",
+         "info": "SpJu 7C,7D fällt aus",
+         "geaendert": true
         }
        ],
        "aufsichten": []
@@ -22135,6 +22135,22 @@
          "geaendert": false
         },
         {
+         "stunde": "3",
+         "fach": "sp2",
+         "klasse": "11A-11E",
+         "raum": "Tu2",
+         "info": "für Sp Bod",
+         "geaendert": true
+        },
+        {
+         "stunde": "4",
+         "fach": "sp2",
+         "klasse": "11A-11E",
+         "raum": "Tu2",
+         "info": "für Sp Bod",
+         "geaendert": true
+        },
+        {
          "stunde": "5",
          "fach": "BO",
          "klasse": "10A",
@@ -22208,22 +22224,6 @@
          "klasse": "9B",
          "raum": "106",
          "info": "verlegt von St.2 (De Ost)",
-         "geaendert": true
-        },
-        {
-         "stunde": "7",
-         "fach": "SpMä",
-         "klasse": "7C,7D",
-         "raum": "Tu2",
-         "info": "für SpMä Mue",
-         "geaendert": true
-        },
-        {
-         "stunde": "8",
-         "fach": "SpMä",
-         "klasse": "7C,7D",
-         "raum": "Tu2",
-         "info": "für SpMä Mue",
          "geaendert": true
         }
        ],
@@ -22838,7 +22838,7 @@
          "fach": "---",
          "klasse": "",
          "raum": "",
-         "info": "SpMä 7C,7D Hin",
+         "info": "SpMä 7C,7D fällt aus",
          "geaendert": true
         },
         {
@@ -22846,7 +22846,7 @@
          "fach": "---",
          "klasse": "",
          "raum": "",
-         "info": "SpMä 7C,7D Hin",
+         "info": "SpMä 7C,7D fällt aus",
          "geaendert": true
         }
        ],
@@ -23640,6 +23640,22 @@
       },
       "Zec": {
        "entries": [
+        {
+         "stunde": "1",
+         "fach": "SpMä",
+         "klasse": "7A,7B",
+         "raum": "Tu2",
+         "info": "für SpMä Bod, Bitte J. Hinz unterstützen.",
+         "geaendert": true
+        },
+        {
+         "stunde": "2",
+         "fach": "SpMä",
+         "klasse": "7A,7B",
+         "raum": "Tu2",
+         "info": "für SpMä Bod, Bitte J. Hinz unterstützen.",
+         "geaendert": true
+        },
         {
          "stunde": "7",
          "fach": "De",
