@@ -2641,5 +2641,16 @@
    "Std 2 (08:25): für SpMä Bod, Bitte J. Hinz unterstützen."
   ],
   "zeitstempel": "06.12.2026, 10:58"
+ },
+ {
+  "timestamp": "2026-12-06T18:05:10.307396",
+  "lehrer": "Pri",
+  "datum": "Montag, 07. Dezember 2026",
+  "date_key": "20261207",
+  "changes": [
+   "Std 7 (13:40): Ge 8E fällt aus",
+   "Std 8 (14:25): Ge 8E fällt aus"
+  ],
+  "zeitstempel": "06.12.2026, 19:04"
  }
 ]

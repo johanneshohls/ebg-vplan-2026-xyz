@@ -1,7 +1,7 @@
 {
  "schule": "Ernst-Barlach-Gymnasium",
- "generiert": "06.12.2026, 18:00 Uhr",
- "last_changed": "2026-12-06T13:15:00",
+ "generiert": "06.12.2026, 18:05 Uhr",
+ "last_changed": "2026-12-06T19:04:00",
  "lehrer": [
   "Bar",
   "Bes",
@@ -21462,7 +21462,7 @@
    "tage": {
     "20261207": {
      "datum": "Montag, 07. Dezember 2026",
-     "zeitstempel": "06.12.2026, 13:15",
+     "zeitstempel": "06.12.2026, 19:04",
      "tagesinfo": [],
      "lehrer": {
       "Bar": {
@@ -23008,19 +23008,19 @@
        "entries": [
         {
          "stunde": "7",
-         "fach": "Ge",
-         "klasse": "8E",
-         "raum": "102",
-         "info": "",
-         "geaendert": false
+         "fach": "---",
+         "klasse": "",
+         "raum": "",
+         "info": "Ge 8E fällt aus",
+         "geaendert": true
         },
         {
          "stunde": "8",
-         "fach": "Ge",
-         "klasse": "8E",
-         "raum": "102",
-         "info": "",
-         "geaendert": false
+         "fach": "---",
+         "klasse": "",
+         "raum": "",
+         "info": "Ge 8E fällt aus",
+         "geaendert": true
         }
        ],
        "aufsichten": []
