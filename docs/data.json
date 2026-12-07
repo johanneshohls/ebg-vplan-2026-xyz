@@ -1,7 +1,7 @@
 {
  "schule": "Ernst-Barlach-Gymnasium",
- "generiert": "07.12.2026, 16:40 Uhr",
- "last_changed": "2026-12-07T17:32:00",
+ "generiert": "07.12.2026, 16:45 Uhr",
+ "last_changed": "2026-12-07T17:42:00",
  "lehrer": [
   "Bar",
   "Bes",
@@ -28090,7 +28090,7 @@
     },
     "20261217": {
      "datum": "Donnerstag, 17. Dezember 2026",
-     "zeitstempel": "07.12.2026, 17:31",
+     "zeitstempel": "07.12.2026, 17:42",
      "tagesinfo": [],
      "lehrer": {
       "Bar": {
@@ -29763,6 +29763,22 @@
          "klasse": "",
          "raum": "",
          "info": "Hausunterricht",
+         "geaendert": true
+        },
+        {
+         "stunde": "7",
+         "fach": "Span",
+         "klasse": "",
+         "raum": "Co1",
+         "info": "zentraler Nachreibeterrmin",
+         "geaendert": true
+        },
+        {
+         "stunde": "8",
+         "fach": "Span",
+         "klasse": "",
+         "raum": "Co1",
+         "info": "zentraler Nachreibeterrmin",
          "geaendert": true
         }
        ],

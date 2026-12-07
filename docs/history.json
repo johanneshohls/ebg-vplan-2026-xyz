@@ -2834,5 +2834,19 @@
    "Std 6 (12:25): für AWT Her"
   ],
   "zeitstempel": "07.12.2026, 17:31"
+ },
+ {
+  "timestamp": "2026-12-07T16:45:15.748205",
+  "lehrer": "Puk",
+  "datum": "Donnerstag, 17. Dezember 2026",
+  "date_key": "20261217",
+  "changes": [
+   "Std 3 (09:40): für Span Puk, begleiteter Unterricht: A. Stolzenberg",
+   "Std 5 (11:40): Hausunterricht",
+   "Std 6 (12:25): Hausunterricht",
+   "Std 7 (13:40): zentraler Nachreibeterrmin",
+   "Std 8 (14:25): zentraler Nachreibeterrmin"
+  ],
+  "zeitstempel": "07.12.2026, 17:42"
  }
 ]
