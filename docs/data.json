@@ -1,7 +1,7 @@
 {
  "schule": "Ernst-Barlach-Gymnasium",
- "generiert": "07.12.2026, 11:55 Uhr",
- "last_changed": "2026-12-07T12:13:00",
+ "generiert": "07.12.2026, 12:00 Uhr",
+ "last_changed": "2026-12-07T12:59:00",
  "lehrer": [
   "Bar",
   "Bes",
@@ -10827,7 +10827,7 @@
    "tage": {
     "20261207": {
      "datum": "Montag, 07. Dezember 2026",
-     "zeitstempel": "07.12.2026, 12:05",
+     "zeitstempel": "07.12.2026, 12:59",
      "tagesinfo": [],
      "lehrer": {
       "Bar": {
@@ -13051,7 +13051,7 @@
     },
     "20261208": {
      "datum": "Dienstag, 08. Dezember 2026",
-     "zeitstempel": "07.12.2026, 12:13",
+     "zeitstempel": "07.12.2026, 12:59",
      "tagesinfo": [
       "2. Block (10.00 - 11.30 Uhr): Jahrgang 7, Webinar zum Thema \"Cybermobbing\"; Aula",
       "Pause Jahrgang 7: von 11.30 - 11.50 Uhr (in den Fachräumren: s. 3. Block)"
@@ -15238,7 +15238,7 @@
     },
     "20261209": {
      "datum": "Mittwoch, 09. Dezember 2026",
-     "zeitstempel": "07.12.2026, 12:13",
+     "zeitstempel": "07.12.2026, 12:59",
      "tagesinfo": [],
      "lehrer": {
       "Bar": {
@@ -17322,7 +17322,7 @@
     },
     "20261210": {
      "datum": "Donnerstag, 10. Dezember 2026",
-     "zeitstempel": "07.12.2026, 12:13",
+     "zeitstempel": "07.12.2026, 12:59",
      "tagesinfo": [
       "2. Block (10.00 - 11.30 Uhr): Jahrgang 9, Webinar zum Thema \"Cybermobbing\"; Aula",
       "Pause Jahrgang 9: von 11.30 - 11.50 Uhr (in den Fachräumren: s. 3. Block)"
@@ -19539,7 +19539,7 @@
     },
     "20261211": {
      "datum": "Freitag, 11. Dezember 2026",
-     "zeitstempel": "07.12.2026, 12:13",
+     "zeitstempel": "07.12.2026, 12:59",
      "tagesinfo": [],
      "lehrer": {
       "Bar": {
@@ -21589,7 +21589,7 @@
    "tage": {
     "20261214": {
      "datum": "Montag, 14. Dezember 2026",
-     "zeitstempel": "07.12.2026, 12:13",
+     "zeitstempel": "07.12.2026, 12:59",
      "tagesinfo": [
       "Wandertag: 7c, 8c"
      ],
@@ -23593,19 +23593,19 @@
         },
         {
          "stunde": "7",
-         "fach": "dsp1",
-         "klasse": "12A-12D",
-         "raum": "Aula",
-         "info": "",
-         "geaendert": false
+         "fach": "---",
+         "klasse": "",
+         "raum": "",
+         "info": "dsp1 12A-12D fällt aus, Zeitausgleich: s. Teilnahme am Weihnachtskonzert",
+         "geaendert": true
         },
         {
          "stunde": "8",
-         "fach": "dsp1",
-         "klasse": "12A-12D",
-         "raum": "Aula",
-         "info": "",
-         "geaendert": false
+         "fach": "---",
+         "klasse": "",
+         "raum": "",
+         "info": "dsp1 12A-12D fällt aus, Zeitausgleich: s. Teilnahme am Weihnachtskonzert",
+         "geaendert": true
         }
        ],
        "aufsichten": [
@@ -23808,7 +23808,7 @@
     },
     "20261215": {
      "datum": "Dienstag, 15. Dezember 2026",
-     "zeitstempel": "07.12.2026, 12:13",
+     "zeitstempel": "07.12.2026, 12:59",
      "tagesinfo": [
       "Wandertag: 7a, 7b"
      ],
@@ -23914,19 +23914,19 @@
        "entries": [
         {
          "stunde": "1",
-         "fach": "mue1",
-         "klasse": "12A-12D",
-         "raum": "Aula",
-         "info": "",
-         "geaendert": false
+         "fach": "---",
+         "klasse": "",
+         "raum": "",
+         "info": "mue1 12A-12D fällt aus, Zeitausgleich: s. Teilnahme am Weihnachtskonzert",
+         "geaendert": true
         },
         {
          "stunde": "2",
-         "fach": "mue1",
-         "klasse": "12A-12D",
-         "raum": "Aula",
-         "info": "",
-         "geaendert": false
+         "fach": "---",
+         "klasse": "",
+         "raum": "",
+         "info": "mue1 12A-12D fällt aus, Zeitausgleich: s. Teilnahme am Weihnachtskonzert",
+         "geaendert": true
         },
         {
          "stunde": "3",
@@ -23946,19 +23946,19 @@
         },
         {
          "stunde": "7",
-         "fach": "Club8",
-         "klasse": "10A-10D,9A-9D",
-         "raum": "107",
-         "info": "",
-         "geaendert": false
+         "fach": "---",
+         "klasse": "",
+         "raum": "",
+         "info": "Club8 10A-10D,9A-9D fällt aus, Zeitausgleich: s. Teilnahme am Weihnachtskonzert",
+         "geaendert": true
         },
         {
          "stunde": "8",
-         "fach": "Club8",
-         "klasse": "10A-10D,9A-9D",
-         "raum": "107",
-         "info": "",
-         "geaendert": false
+         "fach": "---",
+         "klasse": "",
+         "raum": "",
+         "info": "Club8 10A-10D,9A-9D fällt aus, Zeitausgleich: s. Teilnahme am Weihnachtskonzert",
+         "geaendert": true
         }
        ],
        "aufsichten": [
@@ -26019,7 +26019,7 @@
     },
     "20261216": {
      "datum": "Mittwoch, 16. Dezember 2026",
-     "zeitstempel": "07.12.2026, 12:13",
+     "zeitstempel": "07.12.2026, 12:59",
      "tagesinfo": [
       "Wandertag: 9c"
      ],
@@ -26173,19 +26173,19 @@
         },
         {
          "stunde": "9",
-         "fach": "mue2",
-         "klasse": "12A-12D",
-         "raum": "Aula",
-         "info": "",
-         "geaendert": false
+         "fach": "---",
+         "klasse": "",
+         "raum": "",
+         "info": "mue2 12A-12D fällt aus, Zeitausgleich: s. Teilnahme am Weihnachtskonzert",
+         "geaendert": true
         },
         {
          "stunde": "10",
-         "fach": "mue2",
-         "klasse": "12A-12D",
-         "raum": "Aula",
-         "info": "",
-         "geaendert": false
+         "fach": "---",
+         "klasse": "",
+         "raum": "",
+         "info": "mue2 12A-12D fällt aus, Zeitausgleich: s. Teilnahme am Weihnachtskonzert",
+         "geaendert": true
         }
        ],
        "aufsichten": []
@@ -28046,7 +28046,7 @@
     },
     "20261217": {
      "datum": "Donnerstag, 17. Dezember 2026",
-     "zeitstempel": "07.12.2026, 12:13",
+     "zeitstempel": "07.12.2026, 12:59",
      "tagesinfo": [],
      "lehrer": {
       "Bar": {
@@ -28123,19 +28123,19 @@
        "entries": [
         {
          "stunde": "5",
-         "fach": "mue2",
-         "klasse": "11D,11A-11C,11E",
-         "raum": "107 106",
-         "info": "",
-         "geaendert": false
+         "fach": "---",
+         "klasse": "",
+         "raum": "",
+         "info": "mue2 11D,11A-11C,11E fällt aus, Zeitausgleich: s. Teilnahme am Weihnachtskonzert",
+         "geaendert": true
         },
         {
          "stunde": "6",
-         "fach": "mue2",
-         "klasse": "11D,11A-11C,11E",
-         "raum": "107 106",
-         "info": "",
-         "geaendert": false
+         "fach": "---",
+         "klasse": "",
+         "raum": "",
+         "info": "mue2 11D,11A-11C,11E fällt aus, Zeitausgleich: s. Teilnahme am Weihnachtskonzert",
+         "geaendert": true
         },
         {
          "stunde": "7",
@@ -28155,19 +28155,19 @@
         },
         {
          "stunde": "9",
-         "fach": "mue1",
-         "klasse": "11D,11A-11C,11E",
-         "raum": "Aula",
-         "info": "",
-         "geaendert": false
+         "fach": "---",
+         "klasse": "",
+         "raum": "",
+         "info": "mue1 11D,11A-11C,11E fällt aus, Zeitausgleich: s. Teilnahme am Weihnachtskonzert",
+         "geaendert": true
         },
         {
          "stunde": "10",
-         "fach": "mue1",
-         "klasse": "11D,11A-11C,11E",
-         "raum": "Aula",
-         "info": "",
-         "geaendert": false
+         "fach": "---",
+         "klasse": "",
+         "raum": "",
+         "info": "mue1 11D,11A-11C,11E fällt aus, Zeitausgleich: s. Teilnahme am Weihnachtskonzert",
+         "geaendert": true
         }
        ],
        "aufsichten": []
@@ -30240,7 +30240,7 @@
     },
     "20261218": {
      "datum": "Freitag, 18. Dezember 2026",
-     "zeitstempel": "07.12.2026, 12:13",
+     "zeitstempel": "07.12.2026, 12:59",
      "tagesinfo": [],
      "lehrer": {
       "Bar": {

@@ -3036,5 +3036,53 @@
    "Std 2 (08:25): Begleiteter Unterricht: Sp 12"
   ],
   "zeitstempel": "07.12.2026, 12:13"
+ },
+ {
+  "timestamp": "2026-12-07T12:00:10.768782",
+  "lehrer": "Ter",
+  "datum": "Montag, 14. Dezember 2026",
+  "date_key": "20261214",
+  "changes": [
+   "Std 7 (13:40): dsp1 12A-12D fällt aus, Zeitausgleich: s. Teilnahme am Weihnachtskonzert",
+   "Std 8 (14:25): dsp1 12A-12D fällt aus, Zeitausgleich: s. Teilnahme am Weihnachtskonzert"
+  ],
+  "zeitstempel": "07.12.2026, 12:59"
+ },
+ {
+  "timestamp": "2026-12-07T12:00:10.768782",
+  "lehrer": "Bir",
+  "datum": "Dienstag, 15. Dezember 2026",
+  "date_key": "20261215",
+  "changes": [
+   "Std 1 (07:40): mue1 12A-12D fällt aus, Zeitausgleich: s. Teilnahme am Weihnachtskonzert",
+   "Std 2 (08:25): mue1 12A-12D fällt aus, Zeitausgleich: s. Teilnahme am Weihnachtskonzert",
+   "Std 7 (13:40): Club8 10A-10D,9A-9D fällt aus, Zeitausgleich: s. Teilnahme am Weihnachtskonzert",
+   "Std 8 (14:25): Club8 10A-10D,9A-9D fällt aus, Zeitausgleich: s. Teilnahme am Weihnachtskonzert"
+  ],
+  "zeitstempel": "07.12.2026, 12:59"
+ },
+ {
+  "timestamp": "2026-12-07T12:00:10.768782",
+  "lehrer": "Bir",
+  "datum": "Mittwoch, 16. Dezember 2026",
+  "date_key": "20261216",
+  "changes": [
+   "Std 9 (15:40): mue2 12A-12D fällt aus, Zeitausgleich: s. Teilnahme am Weihnachtskonzert",
+   "Std 10 (16:25): mue2 12A-12D fällt aus, Zeitausgleich: s. Teilnahme am Weihnachtskonzert"
+  ],
+  "zeitstempel": "07.12.2026, 12:59"
+ },
+ {
+  "timestamp": "2026-12-07T12:00:10.768782",
+  "lehrer": "Bir",
+  "datum": "Donnerstag, 17. Dezember 2026",
+  "date_key": "20261217",
+  "changes": [
+   "Std 5 (11:40): mue2 11D,11A-11C,11E fällt aus, Zeitausgleich: s. Teilnahme am Weihnachtskonzert",
+   "Std 6 (12:25): mue2 11D,11A-11C,11E fällt aus, Zeitausgleich: s. Teilnahme am Weihnachtskonzert",
+   "Std 9 (15:40): mue1 11D,11A-11C,11E fällt aus, Zeitausgleich: s. Teilnahme am Weihnachtskonzert",
+   "Std 10 (16:25): mue1 11D,11A-11C,11E fällt aus, Zeitausgleich: s. Teilnahme am Weihnachtskonzert"
+  ],
+  "zeitstempel": "07.12.2026, 12:59"
  }
 ]
