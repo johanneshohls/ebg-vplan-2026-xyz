@@ -1,7 +1,7 @@
 {
  "schule": "Ernst-Barlach-Gymnasium",
- "generiert": "07.12.2026, 07:45 Uhr",
- "last_changed": "2026-12-06T19:04:00",
+ "generiert": "07.12.2026, 07:50 Uhr",
+ "last_changed": "2026-12-07T08:46:00",
  "lehrer": [
   "Bar",
   "Bes",
@@ -13051,7 +13051,7 @@
     },
     "20261208": {
      "datum": "Dienstag, 08. Dezember 2026",
-     "zeitstempel": "04.12.2026, 07:34",
+     "zeitstempel": "07.12.2026, 08:46",
      "tagesinfo": [
       "2. Block (10.00 - 11.30 Uhr): Jahrgang 7, Webinar zum Thema \"Cybermobbing\"; Aula",
       "Pause Jahrgang 7: von 11.30 - 11.50 Uhr (in den Fachräumren: s. 3. Block)"
@@ -14162,11 +14162,27 @@
          "geaendert": true
         },
         {
+         "stunde": "1",
+         "fach": "Span",
+         "klasse": "7C",
+         "raum": "003",
+         "info": "für Span Puk, s. IServ: Aufgaben durch FL erteilt; Anwesenheitspflicht",
+         "geaendert": true
+        },
+        {
          "stunde": "2",
          "fach": "---",
          "klasse": "",
          "raum": "",
          "info": "KILZ 7D verlegt nach St.4, Webinar \"Cybermobbing\"; Aula",
+         "geaendert": true
+        },
+        {
+         "stunde": "2",
+         "fach": "Span",
+         "klasse": "7C",
+         "raum": "003",
+         "info": "für Span Puk, s. IServ: Aufgaben durch FL erteilt; Anwesenheitspflicht",
          "geaendert": true
         },
         {
@@ -14645,50 +14661,50 @@
        "entries": [
         {
          "stunde": "1",
-         "fach": "Span",
-         "klasse": "7C",
-         "raum": "003",
-         "info": "",
-         "geaendert": false
+         "fach": "---",
+         "klasse": "",
+         "raum": "",
+         "info": "Span 7C Köh, s. IServ: Aufgaben durch FL erteilt; Anwesenheitspflicht",
+         "geaendert": true
         },
         {
          "stunde": "2",
-         "fach": "Span",
-         "klasse": "7C",
-         "raum": "003",
-         "info": "",
-         "geaendert": false
+         "fach": "---",
+         "klasse": "",
+         "raum": "",
+         "info": "Span 7C Köh, s. IServ: Aufgaben durch FL erteilt; Anwesenheitspflicht",
+         "geaendert": true
         },
         {
          "stunde": "5",
-         "fach": "Span",
-         "klasse": "10D",
-         "raum": "008",
-         "info": "",
-         "geaendert": false
+         "fach": "---",
+         "klasse": "",
+         "raum": "",
+         "info": "Span 10D selbst. (v), s. IServ: Aufgaben durch FL erteilt; Anwesenheitspflicht",
+         "geaendert": true
         },
         {
          "stunde": "6",
-         "fach": "Span",
-         "klasse": "10D",
-         "raum": "008",
-         "info": "",
-         "geaendert": false
+         "fach": "---",
+         "klasse": "",
+         "raum": "",
+         "info": "Span 10D selbst. (v), s. IServ: Aufgaben durch FL erteilt; Anwesenheitspflicht",
+         "geaendert": true
         },
         {
          "stunde": "7",
-         "fach": "ILZ",
-         "klasse": "10D",
-         "raum": "K09",
-         "info": "für ILZ Puk, Raumänderung",
+         "fach": "---",
+         "klasse": "",
+         "raum": "",
+         "info": "ILZ 10D fällt aus",
          "geaendert": true
         },
         {
          "stunde": "8",
-         "fach": "ILZ",
-         "klasse": "10D",
-         "raum": "K09",
-         "info": "für ILZ Puk, Raumänderung",
+         "fach": "---",
+         "klasse": "",
+         "raum": "",
+         "info": "ILZ 10D fällt aus",
          "geaendert": true
         }
        ],
