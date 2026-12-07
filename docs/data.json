@@ -1,7 +1,7 @@
 {
  "schule": "Ernst-Barlach-Gymnasium",
- "generiert": "07.12.2026, 16:45 Uhr",
- "last_changed": "2026-12-07T17:42:00",
+ "generiert": "07.12.2026, 16:50 Uhr",
+ "last_changed": "2026-12-07T17:49:00",
  "lehrer": [
   "Bar",
   "Bes",
@@ -28090,7 +28090,7 @@
     },
     "20261217": {
      "datum": "Donnerstag, 17. Dezember 2026",
-     "zeitstempel": "07.12.2026, 17:42",
+     "zeitstempel": "07.12.2026, 17:49",
      "tagesinfo": [],
      "lehrer": {
       "Bar": {
@@ -29787,7 +29787,7 @@
          "vor_stunde": "5",
          "uhrzeit": "11:10",
          "ort": "Essenraum und Keller",
-         "info": ""
+         "info": "entfällt, V: Sta"
         }
        ]
       },
@@ -30043,7 +30043,14 @@
          "geaendert": true
         }
        ],
-       "aufsichten": []
+       "aufsichten": [
+        {
+         "vor_stunde": "5",
+         "uhrzeit": "11:10",
+         "ort": "Essenraum und Keller",
+         "info": "für Puk"
+        }
+       ]
       },
       "Stä": {
        "entries": [],
