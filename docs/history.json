@@ -2780,5 +2780,59 @@
    "Std 8 (14:25): Club8 10A-10D,9A-9D fällt aus, Zeitausgleich: s. Teilnahme am Weihnachtskonzert"
   ],
   "zeitstempel": "07.12.2026, 17:27"
+ },
+ {
+  "timestamp": "2026-12-07T16:35:12.532350",
+  "lehrer": "Bir",
+  "datum": "Dienstag, 08. Dezember 2026",
+  "date_key": "20261208",
+  "changes": [
+   "Std 1 (07:40): mue1 12A-12D fällt aus, Zeitausgleich: s. Teilnahme am Weihnachtskonzert",
+   "Std 2 (08:25): mue1 12A-12D fällt aus, Zeitausgleich: s. Teilnahme am Weihnachtskonzert",
+   "Std 5 (11:40): En 7A Hol (für Mu)",
+   "Std 6 (12:25): En 7A Hol (für Mu)",
+   "Std 7 (13:40): Mu 8A fällt aus",
+   "Std 8 (14:25): Mu 8A fällt aus"
+  ],
+  "zeitstempel": "07.12.2026, 17:32"
+ },
+ {
+  "timestamp": "2026-12-07T16:35:12.532350",
+  "lehrer": "Hol",
+  "datum": "Dienstag, 08. Dezember 2026",
+  "date_key": "20261208",
+  "changes": [
+   "Std 5 (11:40): für Mu Bir",
+   "Std 6 (12:25): für Mu Bir"
+  ],
+  "zeitstempel": "07.12.2026, 17:32"
+ },
+ {
+  "timestamp": "2026-12-07T16:35:12.532350",
+  "lehrer": "Her",
+  "datum": "Mittwoch, 16. Dezember 2026",
+  "date_key": "20261216",
+  "changes": [
+   "Std 3 (09:40): ILZ 8A Rat",
+   "Std 4 (10:25): ILZ 8A Rat",
+   "Std 5 (11:40): Ge 8A Tie (für AWT)",
+   "Std 6 (12:25): Ge 8A Tie (für AWT)",
+   "Std 7 (13:40): BO 11D,11A-11C,11E Bes, Frau Witt von der IHK ist da. Bitte bei der Technik unterstützen.",
+   "Std 8 (14:25): BO 11D,11A-11C,11E Bes, Frau Witt von der IHK ist da. Bitte bei der Technik unterstützen."
+  ],
+  "zeitstempel": "07.12.2026, 17:31"
+ },
+ {
+  "timestamp": "2026-12-07T16:35:12.532350",
+  "lehrer": "Tie",
+  "datum": "Mittwoch, 16. Dezember 2026",
+  "date_key": "20261216",
+  "changes": [
+   "Std 5 (11:40): De 10A fällt aus",
+   "Std 5 (11:40): für AWT Her",
+   "Std 6 (12:25): De 10A fällt aus",
+   "Std 6 (12:25): für AWT Her"
+  ],
+  "zeitstempel": "07.12.2026, 17:31"
  }
 ]

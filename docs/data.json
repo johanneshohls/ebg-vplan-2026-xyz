@@ -1,7 +1,7 @@
 {
  "schule": "Ernst-Barlach-Gymnasium",
- "generiert": "07.12.2026, 16:30 Uhr",
- "last_changed": "2026-12-07T17:27:00",
+ "generiert": "07.12.2026, 16:35 Uhr",
+ "last_changed": "2026-12-07T17:32:00",
  "lehrer": [
   "Bar",
   "Bes",
@@ -10827,7 +10827,7 @@
    "tage": {
     "20261207": {
      "datum": "Montag, 07. Dezember 2026",
-     "zeitstempel": "07.12.2026, 12:59",
+     "zeitstempel": "07.12.2026, 17:31",
      "tagesinfo": [],
      "lehrer": {
       "Bar": {
@@ -13051,7 +13051,7 @@
     },
     "20261208": {
      "datum": "Dienstag, 08. Dezember 2026",
-     "zeitstempel": "07.12.2026, 15:47",
+     "zeitstempel": "07.12.2026, 17:32",
      "tagesinfo": [
       "2. Block (10.00 - 11.30 Uhr): Jahrgang 7, Webinar zum Thema \"Cybermobbing\""
      ],
@@ -13118,51 +13118,51 @@
        "entries": [
         {
          "stunde": "1",
-         "fach": "mue1",
-         "klasse": "12A-12D",
-         "raum": "107",
-         "info": "für MUE Bir, Raumänderung",
+         "fach": "---",
+         "klasse": "",
+         "raum": "",
+         "info": "mue1 12A-12D fällt aus, Zeitausgleich: s. Teilnahme am Weihnachtskonzert",
          "geaendert": true
         },
         {
          "stunde": "2",
-         "fach": "mue1",
-         "klasse": "12A-12D",
-         "raum": "107",
-         "info": "für MUE Bir, Raumänderung",
+         "fach": "---",
+         "klasse": "",
+         "raum": "",
+         "info": "mue1 12A-12D fällt aus, Zeitausgleich: s. Teilnahme am Weihnachtskonzert",
          "geaendert": true
         },
         {
          "stunde": "5",
-         "fach": "Mu",
-         "klasse": "7A",
-         "raum": "107",
-         "info": "",
-         "geaendert": false
+         "fach": "---",
+         "klasse": "",
+         "raum": "",
+         "info": "En 7A Hol (für Mu)",
+         "geaendert": true
         },
         {
          "stunde": "6",
-         "fach": "Mu",
-         "klasse": "7A",
-         "raum": "107",
-         "info": "",
-         "geaendert": false
+         "fach": "---",
+         "klasse": "",
+         "raum": "",
+         "info": "En 7A Hol (für Mu)",
+         "geaendert": true
         },
         {
          "stunde": "7",
-         "fach": "Mu",
-         "klasse": "8A",
-         "raum": "107",
-         "info": "",
-         "geaendert": false
+         "fach": "---",
+         "klasse": "",
+         "raum": "",
+         "info": "Mu 8A fällt aus",
+         "geaendert": true
         },
         {
          "stunde": "8",
-         "fach": "Mu",
-         "klasse": "8A",
-         "raum": "107",
-         "info": "",
-         "geaendert": false
+         "fach": "---",
+         "klasse": "",
+         "raum": "",
+         "info": "Mu 8A fällt aus",
+         "geaendert": true
         }
        ],
        "aufsichten": [
@@ -13170,7 +13170,7 @@
          "vor_stunde": "3",
          "uhrzeit": "09:10",
          "ort": "Essenraum und Keller",
-         "info": ""
+         "info": "entfällt, V: Isb"
         }
        ]
       },
@@ -13855,6 +13855,22 @@
          "raum": "001",
          "info": "",
          "geaendert": false
+        },
+        {
+         "stunde": "5",
+         "fach": "En",
+         "klasse": "7A",
+         "raum": "107",
+         "info": "für Mu Bir",
+         "geaendert": true
+        },
+        {
+         "stunde": "6",
+         "fach": "En",
+         "klasse": "7A",
+         "raum": "107",
+         "info": "für Mu Bir",
+         "geaendert": true
         }
        ],
        "aufsichten": [
@@ -14014,7 +14030,14 @@
          "geaendert": true
         }
        ],
-       "aufsichten": []
+       "aufsichten": [
+        {
+         "vor_stunde": "3",
+         "uhrzeit": "09:10",
+         "ort": "Essenraum und Keller",
+         "info": "für Bir"
+        }
+       ]
       },
       "Jac": {
        "entries": [],
@@ -15260,7 +15283,7 @@
     },
     "20261209": {
      "datum": "Mittwoch, 09. Dezember 2026",
-     "zeitstempel": "07.12.2026, 12:59",
+     "zeitstempel": "07.12.2026, 17:31",
      "tagesinfo": [],
      "lehrer": {
       "Bar": {
@@ -17344,7 +17367,7 @@
     },
     "20261210": {
      "datum": "Donnerstag, 10. Dezember 2026",
-     "zeitstempel": "07.12.2026, 14:18",
+     "zeitstempel": "07.12.2026, 17:31",
      "tagesinfo": [
       "2. Block (10.00 - 11.30 Uhr): Jahrgang 9, Webinar zum Thema \"Cybermobbing\""
      ],
@@ -19560,7 +19583,7 @@
     },
     "20261211": {
      "datum": "Freitag, 11. Dezember 2026",
-     "zeitstempel": "07.12.2026, 12:59",
+     "zeitstempel": "07.12.2026, 17:31",
      "tagesinfo": [],
      "lehrer": {
       "Bar": {
@@ -21610,7 +21633,7 @@
    "tage": {
     "20261214": {
      "datum": "Montag, 14. Dezember 2026",
-     "zeitstempel": "07.12.2026, 12:59",
+     "zeitstempel": "07.12.2026, 17:31",
      "tagesinfo": [
       "Wandertag: 7c, 8c"
      ],
@@ -23829,7 +23852,7 @@
     },
     "20261215": {
      "datum": "Dienstag, 15. Dezember 2026",
-     "zeitstempel": "07.12.2026, 17:27",
+     "zeitstempel": "07.12.2026, 17:31",
      "tagesinfo": [
       "Wandertag: 7a, 7b"
      ],
@@ -26040,7 +26063,7 @@
     },
     "20261216": {
      "datum": "Mittwoch, 16. Dezember 2026",
-     "zeitstempel": "07.12.2026, 12:59",
+     "zeitstempel": "07.12.2026, 17:31",
      "tagesinfo": [
       "Wandertag: 9c"
      ],
@@ -26676,7 +26699,7 @@
          "fach": "---",
          "klasse": "",
          "raum": "",
-         "info": "Ge 8A Tie (für AWT), Bitte mit F. Priesemuth abstimmen.",
+         "info": "Ge 8A Tie (für AWT)",
          "geaendert": true
         },
         {
@@ -27901,7 +27924,7 @@
          "fach": "Ge",
          "klasse": "8A",
          "raum": "001",
-         "info": "für AWT Her, Bitte mit F. Priesemuth abstimmen.",
+         "info": "für AWT Her",
          "geaendert": true
         },
         {
@@ -28067,7 +28090,7 @@
     },
     "20261217": {
      "datum": "Donnerstag, 17. Dezember 2026",
-     "zeitstempel": "07.12.2026, 12:59",
+     "zeitstempel": "07.12.2026, 17:31",
      "tagesinfo": [],
      "lehrer": {
       "Bar": {
@@ -30261,7 +30284,7 @@
     },
     "20261218": {
      "datum": "Freitag, 18. Dezember 2026",
-     "zeitstempel": "07.12.2026, 13:47",
+     "zeitstempel": "07.12.2026, 17:31",
      "tagesinfo": [],
      "lehrer": {
       "Bar": {
