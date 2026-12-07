@@ -2650,5 +2650,307 @@
    "Std 8 (14:25): ILZ 10D fällt aus"
   ],
   "zeitstempel": "07.12.2026, 08:46"
+ },
+ {
+  "timestamp": "2026-12-07T11:10:14.075561",
+  "lehrer": "Puk",
+  "datum": "Montag, 07. Dezember 2026",
+  "date_key": "20261207",
+  "changes": [
+   "Std 3 (09:40): für Geo Mue",
+   "Std 4 (10:25): für Geo Mue"
+  ],
+  "zeitstempel": "07.12.2026, 12:05"
+ },
+ {
+  "timestamp": "2026-12-07T11:10:14.075561",
+  "lehrer": "Bod",
+  "datum": "Dienstag, 08. Dezember 2026",
+  "date_key": "20261208",
+  "changes": [
+   "Std 1 (07:40): SpJu 8C-8E Zec",
+   "Std 2 (08:25): SpJu 8C-8E Zec",
+   "Std 3 (09:40): Sk 11D,11A-11C,11E selbst. (v), Selbststudium",
+   "Std 4 (10:25): Sk 11D,11A-11C,11E selbst. (v), Selbststudium",
+   "Std 5 (11:40): Sp 12A-12D Mue",
+   "Std 6 (12:25): Sp 12A-12D Mue"
+  ],
+  "zeitstempel": "07.12.2026, 12:05"
+ },
+ {
+  "timestamp": "2026-12-07T11:10:14.075561",
+  "lehrer": "Isb",
+  "datum": "Dienstag, 08. Dezember 2026",
+  "date_key": "20261208",
+  "changes": [
+   "Std 5 (11:40): für En Pri",
+   "Std 6 (12:25): für En Pri"
+  ],
+  "zeitstempel": "07.12.2026, 12:05"
+ },
+ {
+  "timestamp": "2026-12-07T11:10:14.075561",
+  "lehrer": "Mue",
+  "datum": "Dienstag, 08. Dezember 2026",
+  "date_key": "20261208",
+  "changes": [
+   "Std 3 (09:40): für ILZ Mue, Webinar \"Cybermobbing\"; Aula",
+   "Std 4 (10:25): für ILZ Mue, Webinar \"Cybermobbing\"; Aula",
+   "Std 5 (11:40): für Sp Bod",
+   "Std 6 (12:25): für Sp Bod"
+  ],
+  "zeitstempel": "07.12.2026, 12:05"
+ },
+ {
+  "timestamp": "2026-12-07T11:10:14.075561",
+  "lehrer": "Pri",
+  "datum": "Dienstag, 08. Dezember 2026",
+  "date_key": "20261208",
+  "changes": [
+   "Std 1 (07:40): En 11D,11A-11C,11E selbst. (v), Selbststudium, kann zu",
+   "Std 2 (08:25): En 11D,11A-11C,11E selbst. (v), Selbststudium, kann zu",
+   "Std 5 (11:40): En 7D Isb",
+   "Std 6 (12:25): En 7D Isb"
+  ],
+  "zeitstempel": "07.12.2026, 12:05"
+ },
+ {
+  "timestamp": "2026-12-07T11:10:14.075561",
+  "lehrer": "Zec",
+  "datum": "Dienstag, 08. Dezember 2026",
+  "date_key": "20261208",
+  "changes": [
+   "Std 1 (07:40): für SpJu Bod",
+   "Std 2 (08:25): für SpJu Bod"
+  ],
+  "zeitstempel": "07.12.2026, 12:05"
+ },
+ {
+  "timestamp": "2026-12-07T11:10:14.075561",
+  "lehrer": "Bod",
+  "datum": "Mittwoch, 09. Dezember 2026",
+  "date_key": "20261209",
+  "changes": [
+   "Std 1 (07:40): Ch 10A,10D Hun (für SpJu), Ju-Gruppe 10a,d",
+   "Std 2 (08:25): Ch 10A,10D Hun (für SpJu), Ju-Gruppe 10a,d",
+   "Std 3 (09:40): Ch 10B,10C Kno (für SpJu), Ju-Gruppe 10b,c",
+   "Std 4 (10:25): Ch 10B,10C Kno (für SpJu), Ju-Gruppe 10b,c",
+   "Std 7 (13:40): Sp 11D,11A-11C,11E selbst. (v), Selbststudium, Sporttheorie; kann zu Hause erledigt werden",
+   "Std 8 (14:25): Sp 11D,11A-11C,11E selbst. (v), Selbststudium, Sporttheorie; kann zu Hause erledigt werden"
+  ],
+  "zeitstempel": "07.12.2026, 12:05"
+ },
+ {
+  "timestamp": "2026-12-07T11:10:14.075561",
+  "lehrer": "Gol",
+  "datum": "Mittwoch, 09. Dezember 2026",
+  "date_key": "20261209",
+  "changes": [
+   "Std 1 (07:40): Ge 11D,11A-11C,11E selbst. (v), s. IServ: Aufgaben durch FL erteilt; kann zu Hause erledigt werden",
+   "Std 2 (08:25): Ge 11D,11A-11C,11E selbst. (v), s. IServ: Aufgaben durch FL erteilt; kann zu Hause erledigt werden",
+   "Std 5 (11:40): Ma 8D Hoh (für Ge)",
+   "Std 6 (12:25): Ma 8D Hoh (für Ge)"
+  ],
+  "zeitstempel": "07.12.2026, 12:05"
+ },
+ {
+  "timestamp": "2026-12-07T11:10:14.075561",
+  "lehrer": "Hoh",
+  "datum": "Mittwoch, 09. Dezember 2026",
+  "date_key": "20261209",
+  "changes": [
+   "Std 5 (11:40): für Ge Gol",
+   "Std 6 (12:25): für Ge Gol"
+  ],
+  "zeitstempel": "07.12.2026, 12:05"
+ },
+ {
+  "timestamp": "2026-12-07T11:10:14.075561",
+  "lehrer": "Hun",
+  "datum": "Mittwoch, 09. Dezember 2026",
+  "date_key": "20261209",
+  "changes": [
+   "Std 1 (07:40): für SpJu Bod, Ju-Gruppe 10a,d",
+   "Std 2 (08:25): für SpJu Bod, Ju-Gruppe 10a,d",
+   "Std 5 (11:40): für Ph Hun, Raumänderung",
+   "Std 6 (12:25): für Ph Hun, Raumänderung"
+  ],
+  "zeitstempel": "07.12.2026, 12:05"
+ },
+ {
+  "timestamp": "2026-12-07T11:10:14.075561",
+  "lehrer": "Kno",
+  "datum": "Mittwoch, 09. Dezember 2026",
+  "date_key": "20261209",
+  "changes": [
+   "Std 3 (09:40): für SpJu Bod, Ju-Gruppe 10b,c",
+   "Std 4 (10:25): für SpJu Bod, Ju-Gruppe 10b,c",
+   "Std 5 (11:40): für AWT Kno, Raumänderung",
+   "Std 6 (12:25): für AWT Kno, Raumänderung"
+  ],
+  "zeitstempel": "07.12.2026, 12:05"
+ },
+ {
+  "timestamp": "2026-12-07T11:10:14.075561",
+  "lehrer": "Gol",
+  "datum": "Donnerstag, 10. Dezember 2026",
+  "date_key": "20261210",
+  "changes": [
+   "Std 1 (07:40): Phi 10A selbst. (v), s. IServ: Aufgaben durch FL erteilt; kann zu Hause erledigt werden",
+   "Std 2 (08:25): Phi 10A selbst. (v), s. IServ: Aufgaben durch FL erteilt; kann zu Hause erledigt werden",
+   "Std 3 (09:40): Ge 7C Isb",
+   "Std 4 (10:25): Ge 7C Isb",
+   "Std 5 (11:40): Bio 10D Ter (für Ge)",
+   "Std 6 (12:25): Bio 10D Ter (für Ge)"
+  ],
+  "zeitstempel": "07.12.2026, 12:05"
+ },
+ {
+  "timestamp": "2026-12-07T11:10:14.075561",
+  "lehrer": "Isb",
+  "datum": "Donnerstag, 10. Dezember 2026",
+  "date_key": "20261210",
+  "changes": [
+   "Std 1 (07:40): En 7A verlegt von St.7",
+   "Std 2 (08:25): En 7A verlegt von St.8",
+   "Std 3 (09:40): für Ge Gol",
+   "Std 4 (10:25): für Ge Gol",
+   "Std 7 (13:40): En 7A verlegt nach St.1",
+   "Std 8 (14:25): En 7A verlegt nach St.2"
+  ],
+  "zeitstempel": "07.12.2026, 12:05"
+ },
+ {
+  "timestamp": "2026-12-07T11:10:14.075561",
+  "lehrer": "Pel",
+  "datum": "Donnerstag, 10. Dezember 2026",
+  "date_key": "20261210",
+  "changes": [
+   "Std 1 (07:40): Hospitation",
+   "Std 5 (11:40): für Ch Pel",
+   "Std 6 (12:25): für Ch Pel",
+   "Std 7 (13:40): Gespräch"
+  ],
+  "zeitstempel": "07.12.2026, 12:05"
+ },
+ {
+  "timestamp": "2026-12-07T11:10:14.075561",
+  "lehrer": "Ter",
+  "datum": "Donnerstag, 10. Dezember 2026",
+  "date_key": "20261210",
+  "changes": [
+   "Std 5 (11:40): für Ge Gol",
+   "Std 6 (12:25): für Ge Gol"
+  ],
+  "zeitstempel": "07.12.2026, 12:05"
+ },
+ {
+  "timestamp": "2026-12-07T11:10:14.075561",
+  "lehrer": "Gol",
+  "datum": "Freitag, 11. Dezember 2026",
+  "date_key": "20261211",
+  "changes": [
+   "Std 1 (07:40): Ge 10A selbst. (v), s. IServ: Aufgaben durch FL erteilt; kann im 4. Block zu Hause erledigt werden",
+   "Std 2 (08:25): Ge 10A selbst. (v), s. IServ: Aufgaben durch FL erteilt; kann im 4. Block zu Hause erledigt werden",
+   "Std 3 (09:40): Ma 8C Käc (für Ge)",
+   "Std 4 (10:25): Ma 8C Käc (für Ge)",
+   "Std 7 (13:40): Ge 12A-12D selbst. (v), s. IServ: Aufgaben durch FL erteilt; kann zu Hause erledigt werden",
+   "Std 8 (14:25): Ge 12A-12D selbst. (v), s. IServ: Aufgaben durch FL erteilt; kann zu Hause erledigt werden"
+  ],
+  "zeitstempel": "07.12.2026, 12:05"
+ },
+ {
+  "timestamp": "2026-12-07T11:10:14.075561",
+  "lehrer": "Her",
+  "datum": "Freitag, 11. Dezember 2026",
+  "date_key": "20261211",
+  "changes": [
+   "Std 1 (07:40): für Sp Her, begleiteter Unterricht: O. Stutzky"
+  ],
+  "zeitstempel": "07.12.2026, 12:05"
+ },
+ {
+  "timestamp": "2026-12-07T11:10:14.075561",
+  "lehrer": "Käc",
+  "datum": "Freitag, 11. Dezember 2026",
+  "date_key": "20261211",
+  "changes": [
+   "Std 3 (09:40): für Ge Gol",
+   "Std 4 (10:25): für Ge Gol",
+   "Std 6 (12:25): für Fr Wag"
+  ],
+  "zeitstempel": "07.12.2026, 12:05"
+ },
+ {
+  "timestamp": "2026-12-07T11:10:14.075561",
+  "lehrer": "Ost",
+  "datum": "Freitag, 11. Dezember 2026",
+  "date_key": "20261211",
+  "changes": [
+   "Std 3 (09:40): für De Ost, Raumänderung",
+   "Std 4 (10:25): für De Ost, Raumänderung"
+  ],
+  "zeitstempel": "07.12.2026, 12:05"
+ },
+ {
+  "timestamp": "2026-12-07T11:10:14.075561",
+  "lehrer": "Stu",
+  "datum": "Freitag, 11. Dezember 2026",
+  "date_key": "20261211",
+  "changes": [
+   "Std 1 (07:40): Begleiteter Unterricht: Sp 12",
+   "Std 2 (08:25): Begleiteter Unterricht: Sp 12"
+  ],
+  "zeitstempel": "07.12.2026, 12:05"
+ },
+ {
+  "timestamp": "2026-12-07T11:10:14.075561",
+  "lehrer": "Wag",
+  "datum": "Freitag, 11. Dezember 2026",
+  "date_key": "20261211",
+  "changes": [
+   "Std 1 (07:40): ILZ 10A verlegt von St.7",
+   "Std 2 (08:25): ILZ 10A verlegt von St.8",
+   "Std 5 (11:40): für Fr Wag, Hositation: Herr Pohla",
+   "Std 6 (12:25): Fr 10A Käc",
+   "Std 6 (12:25): Auswertung; Fr 10A Käc",
+   "Std 7 (13:40): ILZ 10A verlegt nach St.1",
+   "Std 8 (14:25): ILZ 10A verlegt nach St.2"
+  ],
+  "zeitstempel": "07.12.2026, 12:05"
+ },
+ {
+  "timestamp": "2026-12-07T11:10:14.075561",
+  "lehrer": "Fel",
+  "datum": "Dienstag, 15. Dezember 2026",
+  "date_key": "20261215",
+  "changes": [
+   "Std 5 (11:40): für En Mar",
+   "Std 6 (12:25): für En Mar"
+  ],
+  "zeitstempel": "07.12.2026, 12:07"
+ },
+ {
+  "timestamp": "2026-12-07T11:10:14.075561",
+  "lehrer": "Hol",
+  "datum": "Dienstag, 15. Dezember 2026",
+  "date_key": "20261215",
+  "changes": [
+   "Planänderung (Details nicht spezifiziert)"
+  ],
+  "zeitstempel": "07.12.2026, 12:07"
+ },
+ {
+  "timestamp": "2026-12-07T11:10:14.075561",
+  "lehrer": "Mar",
+  "datum": "Dienstag, 15. Dezember 2026",
+  "date_key": "20261215",
+  "changes": [
+   "Std 5 (11:40): En 9A Fel",
+   "Std 6 (12:25): En 9A Fel",
+   "Std 7 (13:40): En 7B fällt aus",
+   "Std 8 (14:25): En 7B fällt aus"
+  ],
+  "zeitstempel": "07.12.2026, 12:07"
  }
 ]

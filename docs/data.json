@@ -1,7 +1,7 @@
 {
  "schule": "Ernst-Barlach-Gymnasium",
- "generiert": "07.12.2026, 11:05 Uhr",
- "last_changed": "2026-12-07T08:46:00",
+ "generiert": "07.12.2026, 11:10 Uhr",
+ "last_changed": "2026-12-07T12:07:00",
  "lehrer": [
   "Bar",
   "Bes",
@@ -10827,7 +10827,7 @@
    "tage": {
     "20261207": {
      "datum": "Montag, 07. Dezember 2026",
-     "zeitstempel": "06.12.2026, 19:04",
+     "zeitstempel": "07.12.2026, 12:05",
      "tagesinfo": [],
      "lehrer": {
       "Bar": {
@@ -12397,7 +12397,7 @@
          "fach": "Span",
          "klasse": "7C",
          "raum": "004",
-         "info": "für Span Puk, begleiteter Unrterricht: A,. Stolz",
+         "info": "",
          "geaendert": false
         },
         {
@@ -13051,7 +13051,7 @@
     },
     "20261208": {
      "datum": "Dienstag, 08. Dezember 2026",
-     "zeitstempel": "07.12.2026, 08:46",
+     "zeitstempel": "07.12.2026, 12:05",
      "tagesinfo": [
       "2. Block (10.00 - 11.30 Uhr): Jahrgang 7, Webinar zum Thema \"Cybermobbing\"; Aula",
       "Pause Jahrgang 7: von 11.30 - 11.50 Uhr (in den Fachräumren: s. 3. Block)"
@@ -13220,51 +13220,51 @@
        "entries": [
         {
          "stunde": "1",
-         "fach": "SpJu",
-         "klasse": "8C-8E",
-         "raum": "Tu1",
-         "info": "",
-         "geaendert": false
+         "fach": "---",
+         "klasse": "",
+         "raum": "",
+         "info": "SpJu 8C-8E Zec",
+         "geaendert": true
         },
         {
          "stunde": "2",
-         "fach": "SpJu",
-         "klasse": "8C-8E",
-         "raum": "Tu1",
-         "info": "",
-         "geaendert": false
+         "fach": "---",
+         "klasse": "",
+         "raum": "",
+         "info": "SpJu 8C-8E Zec",
+         "geaendert": true
         },
         {
          "stunde": "3",
-         "fach": "sk4",
-         "klasse": "11D,11A-11C,11E",
-         "raum": "105",
-         "info": "",
-         "geaendert": false
+         "fach": "---",
+         "klasse": "",
+         "raum": "",
+         "info": "Sk 11D,11A-11C,11E selbst. (v), Selbststudium",
+         "geaendert": true
         },
         {
          "stunde": "4",
-         "fach": "sk4",
-         "klasse": "11D,11A-11C,11E",
-         "raum": "105",
-         "info": "",
-         "geaendert": false
+         "fach": "---",
+         "klasse": "",
+         "raum": "",
+         "info": "Sk 11D,11A-11C,11E selbst. (v), Selbststudium",
+         "geaendert": true
         },
         {
          "stunde": "5",
-         "fach": "sp1",
-         "klasse": "12A-12D",
-         "raum": "Tu1",
-         "info": "",
-         "geaendert": false
+         "fach": "---",
+         "klasse": "",
+         "raum": "",
+         "info": "Sp 12A-12D Mue",
+         "geaendert": true
         },
         {
          "stunde": "6",
-         "fach": "sp1",
-         "klasse": "12A-12D",
-         "raum": "Tu1",
-         "info": "",
-         "geaendert": false
+         "fach": "---",
+         "klasse": "",
+         "raum": "",
+         "info": "Sp 12A-12D Mue",
+         "geaendert": true
         }
        ],
        "aufsichten": []
@@ -13981,6 +13981,22 @@
          "raum": "006",
          "info": "",
          "geaendert": false
+        },
+        {
+         "stunde": "5",
+         "fach": "En",
+         "klasse": "7D",
+         "raum": "K07",
+         "info": "für En Pri",
+         "geaendert": true
+        },
+        {
+         "stunde": "6",
+         "fach": "En",
+         "klasse": "7D",
+         "raum": "K07",
+         "info": "für En Pri",
+         "geaendert": true
         }
        ],
        "aufsichten": []
@@ -14445,6 +14461,22 @@
          "raum": "007",
          "info": "für ILZ Mue, Webinar \"Cybermobbing\"; Aula",
          "geaendert": true
+        },
+        {
+         "stunde": "5",
+         "fach": "sp1",
+         "klasse": "12A-12D",
+         "raum": "Tu1",
+         "info": "für Sp Bod",
+         "geaendert": true
+        },
+        {
+         "stunde": "6",
+         "fach": "sp1",
+         "klasse": "12A-12D",
+         "raum": "Tu1",
+         "info": "für Sp Bod",
+         "geaendert": true
         }
        ],
        "aufsichten": []
@@ -14624,35 +14656,35 @@
        "entries": [
         {
          "stunde": "1",
-         "fach": "EN2",
-         "klasse": "11A-11E",
-         "raum": "201",
-         "info": "für En Pri, Raumänderung",
+         "fach": "---",
+         "klasse": "",
+         "raum": "",
+         "info": "En 11D,11A-11C,11E selbst. (v), Selbststudium, kann zu ",
          "geaendert": true
         },
         {
          "stunde": "2",
-         "fach": "EN2",
-         "klasse": "11A-11E",
-         "raum": "201",
-         "info": "für En Pri, Raumänderung",
+         "fach": "---",
+         "klasse": "",
+         "raum": "",
+         "info": "En 11D,11A-11C,11E selbst. (v), Selbststudium, kann zu ",
          "geaendert": true
         },
         {
          "stunde": "5",
-         "fach": "En",
-         "klasse": "7D",
-         "raum": "K07",
-         "info": "",
-         "geaendert": false
+         "fach": "---",
+         "klasse": "",
+         "raum": "",
+         "info": "En 7D Isb",
+         "geaendert": true
         },
         {
          "stunde": "6",
-         "fach": "En",
-         "klasse": "7D",
-         "raum": "K07",
-         "info": "",
-         "geaendert": false
+         "fach": "---",
+         "klasse": "",
+         "raum": "",
+         "info": "En 7D Isb",
+         "geaendert": true
         }
        ],
        "aufsichten": []
@@ -15182,14 +15214,31 @@
        ]
       },
       "Zec": {
-       "entries": [],
+       "entries": [
+        {
+         "stunde": "1",
+         "fach": "SpJu",
+         "klasse": "8C-8E",
+         "raum": "Tu1",
+         "info": "für SpJu Bod",
+         "geaendert": true
+        },
+        {
+         "stunde": "2",
+         "fach": "SpJu",
+         "klasse": "8C-8E",
+         "raum": "Tu1",
+         "info": "für SpJu Bod",
+         "geaendert": true
+        }
+       ],
        "aufsichten": []
       }
      }
     },
     "20261209": {
      "datum": "Mittwoch, 09. Dezember 2026",
-     "zeitstempel": "04.12.2026, 07:34",
+     "zeitstempel": "07.12.2026, 12:05",
      "tagesinfo": [],
      "lehrer": {
       "Bar": {
@@ -15371,51 +15420,51 @@
        "entries": [
         {
          "stunde": "1",
-         "fach": "SpJu",
-         "klasse": "10A,10D",
-         "raum": "Tu1",
-         "info": "",
-         "geaendert": false
+         "fach": "---",
+         "klasse": "",
+         "raum": "",
+         "info": "Ch 10A,10D Hun (für SpJu), Ju-Gruppe 10a,d",
+         "geaendert": true
         },
         {
          "stunde": "2",
-         "fach": "SpJu",
-         "klasse": "10A,10D",
-         "raum": "Tu1",
-         "info": "",
-         "geaendert": false
+         "fach": "---",
+         "klasse": "",
+         "raum": "",
+         "info": "Ch 10A,10D Hun (für SpJu), Ju-Gruppe 10a,d",
+         "geaendert": true
         },
         {
          "stunde": "3",
-         "fach": "SpJu",
-         "klasse": "10B,10C",
-         "raum": "Tu1",
-         "info": "",
-         "geaendert": false
+         "fach": "---",
+         "klasse": "",
+         "raum": "",
+         "info": "Ch 10B,10C Kno (für SpJu), Ju-Gruppe 10b,c",
+         "geaendert": true
         },
         {
          "stunde": "4",
-         "fach": "SpJu",
-         "klasse": "10B,10C",
-         "raum": "Tu1",
-         "info": "",
-         "geaendert": false
+         "fach": "---",
+         "klasse": "",
+         "raum": "",
+         "info": "Ch 10B,10C Kno (für SpJu), Ju-Gruppe 10b,c",
+         "geaendert": true
         },
         {
          "stunde": "7",
-         "fach": "sp1",
-         "klasse": "11D,11A-11C,11E",
-         "raum": "Tu1",
-         "info": "",
-         "geaendert": false
+         "fach": "---",
+         "klasse": "",
+         "raum": "",
+         "info": "Sp 11D,11A-11C,11E selbst. (v), Selbststudium, Sporttheorie; kann zu Hause erledigt werden",
+         "geaendert": true
         },
         {
          "stunde": "8",
-         "fach": "sp1",
-         "klasse": "11D,11A-11C,11E",
-         "raum": "Tu1",
-         "info": "",
-         "geaendert": false
+         "fach": "---",
+         "klasse": "",
+         "raum": "",
+         "info": "Sp 11D,11A-11C,11E selbst. (v), Selbststudium, Sporttheorie; kann zu Hause erledigt werden",
+         "geaendert": true
         }
        ],
        "aufsichten": []
@@ -15545,7 +15594,14 @@
          "geaendert": true
         }
        ],
-       "aufsichten": []
+       "aufsichten": [
+        {
+         "vor_stunde": "1",
+         "uhrzeit": "07:10",
+         "ort": "Haus, WCs, Caféteria",
+         "info": "für Gol"
+        }
+       ]
       },
       "Epp": {
        "entries": [],
@@ -15665,35 +15721,35 @@
        "entries": [
         {
          "stunde": "1",
-         "fach": "ge2",
-         "klasse": "11D,11A-11C,11E",
-         "raum": "K07",
-         "info": "",
-         "geaendert": false
+         "fach": "---",
+         "klasse": "",
+         "raum": "",
+         "info": "Ge 11D,11A-11C,11E selbst. (v), s. IServ: Aufgaben durch FL erteilt; kann zu Hause erledigt werden",
+         "geaendert": true
         },
         {
          "stunde": "2",
-         "fach": "ge2",
-         "klasse": "11D,11A-11C,11E",
-         "raum": "K07",
-         "info": "",
-         "geaendert": false
+         "fach": "---",
+         "klasse": "",
+         "raum": "",
+         "info": "Ge 11D,11A-11C,11E selbst. (v), s. IServ: Aufgaben durch FL erteilt; kann zu Hause erledigt werden",
+         "geaendert": true
         },
         {
          "stunde": "5",
-         "fach": "Ge",
-         "klasse": "8D",
-         "raum": "K07",
-         "info": "",
-         "geaendert": false
+         "fach": "---",
+         "klasse": "",
+         "raum": "",
+         "info": "Ma 8D Hoh (für Ge)",
+         "geaendert": true
         },
         {
          "stunde": "6",
-         "fach": "Ge",
-         "klasse": "8D",
-         "raum": "K07",
-         "info": "",
-         "geaendert": false
+         "fach": "---",
+         "klasse": "",
+         "raum": "",
+         "info": "Ma 8D Hoh (für Ge)",
+         "geaendert": true
         }
        ],
        "aufsichten": [
@@ -15701,7 +15757,7 @@
          "vor_stunde": "1",
          "uhrzeit": "07:10",
          "ort": "Haus, WCs, Caféteria",
-         "info": ""
+         "info": "entfällt, V: Con"
         }
        ]
       },
@@ -15945,6 +16001,22 @@
          "raum": "103",
          "info": "",
          "geaendert": false
+        },
+        {
+         "stunde": "5",
+         "fach": "Ma",
+         "klasse": "8D",
+         "raum": "103",
+         "info": "für Ge Gol",
+         "geaendert": true
+        },
+        {
+         "stunde": "6",
+         "fach": "Ma",
+         "klasse": "8D",
+         "raum": "103",
+         "info": "für Ge Gol",
+         "geaendert": true
         }
        ],
        "aufsichten": [
@@ -16064,6 +16136,22 @@
       },
       "Hun": {
        "entries": [
+        {
+         "stunde": "1",
+         "fach": "Ch",
+         "klasse": "10A,10D",
+         "raum": "K12",
+         "info": "für SpJu Bod, Ju-Gruppe 10a,d",
+         "geaendert": true
+        },
+        {
+         "stunde": "2",
+         "fach": "Ch",
+         "klasse": "10A,10D",
+         "raum": "K12",
+         "info": "für SpJu Bod, Ju-Gruppe 10a,d",
+         "geaendert": true
+        },
         {
          "stunde": "3",
          "fach": "Ph",
@@ -16187,20 +16275,36 @@
       "Kno": {
        "entries": [
         {
+         "stunde": "3",
+         "fach": "Ch",
+         "klasse": "10B,10C",
+         "raum": "K12",
+         "info": "für SpJu Bod, Ju-Gruppe 10b,c",
+         "geaendert": true
+        },
+        {
+         "stunde": "4",
+         "fach": "Ch",
+         "klasse": "10B,10C",
+         "raum": "K12",
+         "info": "für SpJu Bod, Ju-Gruppe 10b,c",
+         "geaendert": true
+        },
+        {
          "stunde": "5",
          "fach": "AWT",
          "klasse": "8E",
-         "raum": "103",
-         "info": "",
-         "geaendert": false
+         "raum": "K07",
+         "info": "für AWT Kno, Raumänderung",
+         "geaendert": true
         },
         {
          "stunde": "6",
          "fach": "AWT",
          "klasse": "8E",
-         "raum": "103",
-         "info": "",
-         "geaendert": false
+         "raum": "K07",
+         "info": "für AWT Kno, Raumänderung",
+         "geaendert": true
         },
         {
          "stunde": "7",
@@ -17218,7 +17322,7 @@
     },
     "20261210": {
      "datum": "Donnerstag, 10. Dezember 2026",
-     "zeitstempel": "04.12.2026, 07:34",
+     "zeitstempel": "07.12.2026, 12:05",
      "tagesinfo": [
       "2. Block (10.00 - 11.30 Uhr): Jahrgang 9, Webinar zum Thema \"Cybermobbing\"; Aula",
       "Pause Jahrgang 9: von 11.30 - 11.50 Uhr (in den Fachräumren: s. 3. Block)"
@@ -17701,51 +17805,51 @@
        "entries": [
         {
          "stunde": "1",
-         "fach": "Phi",
-         "klasse": "10A",
-         "raum": "K07",
-         "info": "",
-         "geaendert": false
+         "fach": "---",
+         "klasse": "",
+         "raum": "",
+         "info": "Phi 10A selbst. (v), s. IServ: Aufgaben durch FL erteilt; kann zu Hause erledigt werden",
+         "geaendert": true
         },
         {
          "stunde": "2",
-         "fach": "Phi",
-         "klasse": "10A",
-         "raum": "K07",
-         "info": "",
-         "geaendert": false
+         "fach": "---",
+         "klasse": "",
+         "raum": "",
+         "info": "Phi 10A selbst. (v), s. IServ: Aufgaben durch FL erteilt; kann zu Hause erledigt werden",
+         "geaendert": true
         },
         {
          "stunde": "3",
-         "fach": "Ge",
-         "klasse": "7C",
-         "raum": "K07",
-         "info": "",
-         "geaendert": false
+         "fach": "---",
+         "klasse": "",
+         "raum": "",
+         "info": "Ge 7C Isb",
+         "geaendert": true
         },
         {
          "stunde": "4",
-         "fach": "Ge",
-         "klasse": "7C",
-         "raum": "K07",
-         "info": "",
-         "geaendert": false
+         "fach": "---",
+         "klasse": "",
+         "raum": "",
+         "info": "Ge 7C Isb",
+         "geaendert": true
         },
         {
          "stunde": "5",
-         "fach": "Ge",
-         "klasse": "10D",
-         "raum": "K07",
-         "info": "",
-         "geaendert": false
+         "fach": "---",
+         "klasse": "",
+         "raum": "",
+         "info": "Bio 10D Ter (für Ge)",
+         "geaendert": true
         },
         {
          "stunde": "6",
-         "fach": "Ge",
-         "klasse": "10D",
-         "raum": "K07",
-         "info": "",
-         "geaendert": false
+         "fach": "---",
+         "klasse": "",
+         "raum": "",
+         "info": "Bio 10D Ter (für Ge)",
+         "geaendert": true
         }
        ],
        "aufsichten": []
@@ -18245,6 +18349,22 @@
          "klasse": "7A",
          "raum": "K04",
          "info": "En 7A verlegt von St.8",
+         "geaendert": true
+        },
+        {
+         "stunde": "3",
+         "fach": "Ge",
+         "klasse": "7C",
+         "raum": "K07",
+         "info": "für Ge Gol",
+         "geaendert": true
+        },
+        {
+         "stunde": "4",
+         "fach": "Ge",
+         "klasse": "7C",
+         "raum": "K07",
+         "info": "für Ge Gol",
          "geaendert": true
         },
         {
@@ -18772,19 +18892,19 @@
         },
         {
          "stunde": "5",
-         "fach": "Ch",
+         "fach": "Bio",
          "klasse": "9A",
          "raum": "K12",
-         "info": "",
-         "geaendert": false
+         "info": "für Ch Pel",
+         "geaendert": true
         },
         {
          "stunde": "6",
-         "fach": "Ch",
+         "fach": "Bio",
          "klasse": "9A",
          "raum": "K12",
-         "info": "",
-         "geaendert": false
+         "info": "für Ch Pel",
+         "geaendert": true
         },
         {
          "stunde": "7",
@@ -19263,6 +19383,22 @@
          "raum": "201",
          "info": "",
          "geaendert": false
+        },
+        {
+         "stunde": "5",
+         "fach": "Bio",
+         "klasse": "10D",
+         "raum": "K07",
+         "info": "für Ge Gol",
+         "geaendert": true
+        },
+        {
+         "stunde": "6",
+         "fach": "Bio",
+         "klasse": "10D",
+         "raum": "K07",
+         "info": "für Ge Gol",
+         "geaendert": true
         }
        ],
        "aufsichten": []
@@ -19403,7 +19539,7 @@
     },
     "20261211": {
      "datum": "Freitag, 11. Dezember 2026",
-     "zeitstempel": "04.12.2026, 08:57",
+     "zeitstempel": "07.12.2026, 12:05",
      "tagesinfo": [],
      "lehrer": {
       "Bar": {
@@ -19851,51 +19987,51 @@
        "entries": [
         {
          "stunde": "1",
-         "fach": "Ge",
-         "klasse": "10A",
-         "raum": "K07",
-         "info": "",
-         "geaendert": false
+         "fach": "---",
+         "klasse": "",
+         "raum": "",
+         "info": "Ge 10A selbst. (v), s. IServ: Aufgaben durch FL erteilt; kann im 4. Block zu Hause erledigt werden",
+         "geaendert": true
         },
         {
          "stunde": "2",
-         "fach": "Ge",
-         "klasse": "10A",
-         "raum": "K07",
-         "info": "",
-         "geaendert": false
+         "fach": "---",
+         "klasse": "",
+         "raum": "",
+         "info": "Ge 10A selbst. (v), s. IServ: Aufgaben durch FL erteilt; kann im 4. Block zu Hause erledigt werden",
+         "geaendert": true
         },
         {
          "stunde": "3",
-         "fach": "Ge",
-         "klasse": "8C",
-         "raum": "K07",
-         "info": "",
-         "geaendert": false
+         "fach": "---",
+         "klasse": "",
+         "raum": "",
+         "info": "Ma 8C Käc (für Ge)",
+         "geaendert": true
         },
         {
          "stunde": "4",
-         "fach": "Ge",
-         "klasse": "8C",
-         "raum": "K07",
-         "info": "",
-         "geaendert": false
+         "fach": "---",
+         "klasse": "",
+         "raum": "",
+         "info": "Ma 8C Käc (für Ge)",
+         "geaendert": true
         },
         {
          "stunde": "7",
-         "fach": "ge1",
-         "klasse": "12A-12D",
-         "raum": "K07",
-         "info": "",
-         "geaendert": false
+         "fach": "---",
+         "klasse": "",
+         "raum": "",
+         "info": "Ge 12A-12D selbst. (v), s. IServ: Aufgaben durch FL erteilt; kann zu Hause erledigt werden",
+         "geaendert": true
         },
         {
          "stunde": "8",
-         "fach": "ge1",
-         "klasse": "12A-12D",
-         "raum": "K07",
-         "info": "",
-         "geaendert": false
+         "fach": "---",
+         "klasse": "",
+         "raum": "",
+         "info": "Ge 12A-12D selbst. (v), s. IServ: Aufgaben durch FL erteilt; kann zu Hause erledigt werden",
+         "geaendert": true
         }
        ],
        "aufsichten": []
@@ -20013,7 +20149,7 @@
          "fach": "sp3",
          "klasse": "12A-12D",
          "raum": "Tu2",
-         "info": "",
+         "info": "für Sp Her, begleiteter Unterricht: O. Stutzky",
          "geaendert": false
         },
         {
@@ -20340,6 +20476,22 @@
          "raum": "101",
          "info": "",
          "geaendert": false
+        },
+        {
+         "stunde": "3",
+         "fach": "Ma",
+         "klasse": "8C",
+         "raum": "101",
+         "info": "für Ge Gol",
+         "geaendert": true
+        },
+        {
+         "stunde": "4",
+         "fach": "Ma",
+         "klasse": "8C",
+         "raum": "101",
+         "info": "für Ge Gol",
+         "geaendert": true
         },
         {
          "stunde": "6",
@@ -20825,18 +20977,18 @@
         {
          "stunde": "3",
          "fach": "de1",
-         "klasse": "11D,11A-11C,11E",
-         "raum": "101",
-         "info": "",
-         "geaendert": false
+         "klasse": "11A-11E",
+         "raum": "Co1",
+         "info": "für De Ost, Raumänderung",
+         "geaendert": true
         },
         {
          "stunde": "4",
          "fach": "de1",
-         "klasse": "11D,11A-11C,11E",
-         "raum": "101",
-         "info": "",
-         "geaendert": false
+         "klasse": "11A-11E",
+         "raum": "Co1",
+         "info": "für De Ost, Raumänderung",
+         "geaendert": true
         },
         {
          "stunde": "5",
@@ -21219,7 +21371,24 @@
        "aufsichten": []
       },
       "Stu": {
-       "entries": [],
+       "entries": [
+        {
+         "stunde": "1",
+         "fach": "Sp",
+         "klasse": "",
+         "raum": "",
+         "info": "Begleiteter Unterricht: Sp 12",
+         "geaendert": true
+        },
+        {
+         "stunde": "2",
+         "fach": "Sp",
+         "klasse": "",
+         "raum": "",
+         "info": "Begleiteter Unterricht: Sp 12",
+         "geaendert": true
+        }
+       ],
        "aufsichten": []
       },
       "Ten": {
@@ -21330,6 +21499,22 @@
       "Wag": {
        "entries": [
         {
+         "stunde": "1",
+         "fach": "ILZ",
+         "klasse": "10A",
+         "raum": "K07",
+         "info": "ILZ 10A verlegt von St.7",
+         "geaendert": true
+        },
+        {
+         "stunde": "2",
+         "fach": "ILZ",
+         "klasse": "10A",
+         "raum": "K07",
+         "info": "ILZ 10A verlegt von St.8",
+         "geaendert": true
+        },
+        {
          "stunde": "5",
          "fach": "Fr",
          "klasse": "10A",
@@ -21355,19 +21540,19 @@
         },
         {
          "stunde": "7",
-         "fach": "ILZ",
-         "klasse": "10A",
-         "raum": "003",
-         "info": "",
-         "geaendert": false
+         "fach": "---",
+         "klasse": "",
+         "raum": "",
+         "info": "ILZ 10A verlegt nach St.1",
+         "geaendert": true
         },
         {
          "stunde": "8",
-         "fach": "ILZ",
-         "klasse": "10A",
-         "raum": "003",
-         "info": "",
-         "geaendert": false
+         "fach": "---",
+         "klasse": "",
+         "raum": "",
+         "info": "ILZ 10A verlegt nach St.2",
+         "geaendert": true
         }
        ],
        "aufsichten": []
@@ -23623,7 +23808,7 @@
     },
     "20261215": {
      "datum": "Dienstag, 15. Dezember 2026",
-     "zeitstempel": "04.12.2026, 07:34",
+     "zeitstempel": "07.12.2026, 12:07",
      "tagesinfo": [
       "Wandertag: 7a, 7b"
      ],
@@ -24093,6 +24278,22 @@
          "geaendert": false
         },
         {
+         "stunde": "5",
+         "fach": "En",
+         "klasse": "9A",
+         "raum": "006",
+         "info": "für En Mar",
+         "geaendert": true
+        },
+        {
+         "stunde": "6",
+         "fach": "En",
+         "klasse": "9A",
+         "raum": "006",
+         "info": "für En Mar",
+         "geaendert": true
+        },
+        {
          "stunde": "7",
          "fach": "Club6",
          "klasse": "10A-10D,9A-9D",
@@ -24447,22 +24648,6 @@
          "raum": "001",
          "info": "",
          "geaendert": false
-        },
-        {
-         "stunde": "5",
-         "fach": "En",
-         "klasse": "9A",
-         "raum": "006",
-         "info": "für En Mar",
-         "geaendert": true
-        },
-        {
-         "stunde": "6",
-         "fach": "En",
-         "klasse": "9A",
-         "raum": "006",
-         "info": "für En Mar",
-         "geaendert": true
         }
        ],
        "aufsichten": [
@@ -24994,7 +25179,7 @@
          "fach": "---",
          "klasse": "",
          "raum": "",
-         "info": "En 9A Hol",
+         "info": "En 9A Fel",
          "geaendert": true
         },
         {
@@ -25002,7 +25187,7 @@
          "fach": "---",
          "klasse": "",
          "raum": "",
-         "info": "En 9A Hol",
+         "info": "En 9A Fel",
          "geaendert": true
         },
         {
