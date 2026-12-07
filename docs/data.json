@@ -1,7 +1,7 @@
 {
  "schule": "Ernst-Barlach-Gymnasium",
- "generiert": "07.12.2026, 11:10 Uhr",
- "last_changed": "2026-12-07T12:07:00",
+ "generiert": "07.12.2026, 11:15 Uhr",
+ "last_changed": "2026-12-07T12:13:00",
  "lehrer": [
   "Bar",
   "Bes",
@@ -13051,7 +13051,7 @@
     },
     "20261208": {
      "datum": "Dienstag, 08. Dezember 2026",
-     "zeitstempel": "07.12.2026, 12:05",
+     "zeitstempel": "07.12.2026, 12:13",
      "tagesinfo": [
       "2. Block (10.00 - 11.30 Uhr): Jahrgang 7, Webinar zum Thema \"Cybermobbing\"; Aula",
       "Pause Jahrgang 7: von 11.30 - 11.50 Uhr (in den Fachräumren: s. 3. Block)"
@@ -14712,7 +14712,7 @@
          "fach": "---",
          "klasse": "",
          "raum": "",
-         "info": "Span 10D selbst. (v), s. IServ: Aufgaben durch FL erteilt; Anwesenheitspflicht",
+         "info": "Span 10D selbst. (v), s. IServ: Aufgaben durch FL erteilt; kann zu Hause erledigt werden",
          "geaendert": true
         },
         {
@@ -14720,7 +14720,7 @@
          "fach": "---",
          "klasse": "",
          "raum": "",
-         "info": "Span 10D selbst. (v), s. IServ: Aufgaben durch FL erteilt; Anwesenheitspflicht",
+         "info": "Span 10D selbst. (v), s. IServ: Aufgaben durch FL erteilt; kann zu Hause erledigt werden",
          "geaendert": true
         },
         {
@@ -15238,7 +15238,7 @@
     },
     "20261209": {
      "datum": "Mittwoch, 09. Dezember 2026",
-     "zeitstempel": "07.12.2026, 12:05",
+     "zeitstempel": "07.12.2026, 12:13",
      "tagesinfo": [],
      "lehrer": {
       "Bar": {
@@ -17322,7 +17322,7 @@
     },
     "20261210": {
      "datum": "Donnerstag, 10. Dezember 2026",
-     "zeitstempel": "07.12.2026, 12:05",
+     "zeitstempel": "07.12.2026, 12:13",
      "tagesinfo": [
       "2. Block (10.00 - 11.30 Uhr): Jahrgang 9, Webinar zum Thema \"Cybermobbing\"; Aula",
       "Pause Jahrgang 9: von 11.30 - 11.50 Uhr (in den Fachräumren: s. 3. Block)"
@@ -19539,7 +19539,7 @@
     },
     "20261211": {
      "datum": "Freitag, 11. Dezember 2026",
-     "zeitstempel": "07.12.2026, 12:05",
+     "zeitstempel": "07.12.2026, 12:13",
      "tagesinfo": [],
      "lehrer": {
       "Bar": {
@@ -21589,7 +21589,7 @@
    "tage": {
     "20261214": {
      "datum": "Montag, 14. Dezember 2026",
-     "zeitstempel": "04.12.2026, 07:34",
+     "zeitstempel": "07.12.2026, 12:13",
      "tagesinfo": [
       "Wandertag: 7c, 8c"
      ],
@@ -23808,7 +23808,7 @@
     },
     "20261215": {
      "datum": "Dienstag, 15. Dezember 2026",
-     "zeitstempel": "07.12.2026, 12:07",
+     "zeitstempel": "07.12.2026, 12:13",
      "tagesinfo": [
       "Wandertag: 7a, 7b"
      ],
@@ -24537,19 +24537,19 @@
         },
         {
          "stunde": "3",
-         "fach": "BO",
-         "klasse": "10A",
-         "raum": "Co3",
-         "info": "",
-         "geaendert": false
+         "fach": "---",
+         "klasse": "",
+         "raum": "",
+         "info": "Bio 10A See (für BO)",
+         "geaendert": true
         },
         {
          "stunde": "4",
-         "fach": "BO",
-         "klasse": "10A",
-         "raum": "Co3",
-         "info": "",
-         "geaendert": false
+         "fach": "---",
+         "klasse": "",
+         "raum": "",
+         "info": "Bio 10A See (für BO)",
+         "geaendert": true
         },
         {
          "stunde": "7",
@@ -25710,6 +25710,22 @@
          "raum": "105",
          "info": "",
          "geaendert": false
+        },
+        {
+         "stunde": "3",
+         "fach": "Bio",
+         "klasse": "10A",
+         "raum": "Co3",
+         "info": "für BO Her",
+         "geaendert": true
+        },
+        {
+         "stunde": "4",
+         "fach": "Bio",
+         "klasse": "10A",
+         "raum": "Co3",
+         "info": "für BO Her",
+         "geaendert": true
         }
        ],
        "aufsichten": []
@@ -26003,7 +26019,7 @@
     },
     "20261216": {
      "datum": "Mittwoch, 16. Dezember 2026",
-     "zeitstempel": "04.12.2026, 07:34",
+     "zeitstempel": "07.12.2026, 12:13",
      "tagesinfo": [
       "Wandertag: 9c"
      ],
@@ -26220,17 +26236,17 @@
         {
          "stunde": "1",
          "fach": "SpJu",
-         "klasse": "10A,10D",
+         "klasse": "10D",
          "raum": "Tu1",
-         "info": "",
+         "info": "ohne 10A",
          "geaendert": false
         },
         {
          "stunde": "2",
          "fach": "SpJu",
-         "klasse": "10A,10D",
+         "klasse": "10D",
          "raum": "Tu1",
-         "info": "",
+         "info": "ohne 10A",
          "geaendert": false
         },
         {
@@ -27302,17 +27318,17 @@
         {
          "stunde": "1",
          "fach": "SpMä",
-         "klasse": "10A,10D",
+         "klasse": "10D",
          "raum": "Tu2",
-         "info": "",
+         "info": "gesamte Klasse 10D",
          "geaendert": false
         },
         {
          "stunde": "2",
          "fach": "SpMä",
-         "klasse": "10A,10D",
+         "klasse": "10D",
          "raum": "Tu2",
-         "info": "",
+         "info": "gesamte Klasse 10D",
          "geaendert": false
         },
         {
@@ -28030,7 +28046,7 @@
     },
     "20261217": {
      "datum": "Donnerstag, 17. Dezember 2026",
-     "zeitstempel": "04.12.2026, 07:34",
+     "zeitstempel": "07.12.2026, 12:13",
      "tagesinfo": [],
      "lehrer": {
       "Bar": {
@@ -30224,7 +30240,7 @@
     },
     "20261218": {
      "datum": "Freitag, 18. Dezember 2026",
-     "zeitstempel": "04.12.2026, 07:34",
+     "zeitstempel": "07.12.2026, 12:13",
      "tagesinfo": [],
      "lehrer": {
       "Bar": {
@@ -30931,7 +30947,7 @@
          "fach": "sp3",
          "klasse": "12A-12D",
          "raum": "Tu2",
-         "info": "",
+         "info": "für Sp Her, begleiteter Unterricht: O. Stutzky",
          "geaendert": false
         },
         {
@@ -32226,6 +32242,22 @@
       },
       "Stu": {
        "entries": [
+        {
+         "stunde": "1",
+         "fach": "Sp",
+         "klasse": "",
+         "raum": "",
+         "info": "Begleiteter Unterricht: Sp 12",
+         "geaendert": true
+        },
+        {
+         "stunde": "2",
+         "fach": "Sp",
+         "klasse": "",
+         "raum": "",
+         "info": "Begleiteter Unterricht: Sp 12",
+         "geaendert": true
+        },
         {
          "stunde": "5",
          "fach": "De",
