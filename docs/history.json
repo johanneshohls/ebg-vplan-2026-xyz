@@ -2565,5 +2565,138 @@
    "Std 10 (16:25): mue1 11D,11A-11C,11E fällt aus, Zeitausgleich: s. Teilnahme am Weihnachtskonzert"
   ],
   "zeitstempel": "07.12.2026, 12:59"
+ },
+ {
+  "timestamp": "2026-12-07T12:50:13.560446",
+  "lehrer": "Bar",
+  "datum": "Freitag, 18. Dezember 2026",
+  "date_key": "20261218",
+  "changes": [
+   "Std 1 (07:40): Auswertung: WK",
+   "Std 2 (08:25): Auswertung: WK"
+  ],
+  "zeitstempel": "07.12.2026, 13:47"
+ },
+ {
+  "timestamp": "2026-12-07T12:50:13.560446",
+  "lehrer": "Bes",
+  "datum": "Freitag, 18. Dezember 2026",
+  "date_key": "20261218",
+  "changes": [
+   "Std 1 (07:40): Auswertung: WK",
+   "Std 2 (08:25): Auswertung: WK",
+   "Std 3 (09:40): für Ma Mar, in Abstimmung mit H. Marski",
+   "Std 4 (10:25): für Ma Mar"
+  ],
+  "zeitstempel": "07.12.2026, 13:47"
+ },
+ {
+  "timestamp": "2026-12-07T12:50:13.560446",
+  "lehrer": "Bir",
+  "datum": "Freitag, 18. Dezember 2026",
+  "date_key": "20261218",
+  "changes": [
+   "Std 1 (07:40): B VK fällt aus",
+   "Std 1 (07:40): Auswertung: WK; B VK fällt aus",
+   "Std 2 (08:25): B VK fällt aus",
+   "Std 2 (08:25): Auswertung: WK; B VK fällt aus",
+   "Std 5 (11:40): Mu 9B fällt aus",
+   "Std 6 (12:25): Mu 9B fällt aus"
+  ],
+  "zeitstempel": "07.12.2026, 13:47"
+ },
+ {
+  "timestamp": "2026-12-07T12:50:13.560446",
+  "lehrer": "Bod",
+  "datum": "Freitag, 18. Dezember 2026",
+  "date_key": "20261218",
+  "changes": [
+   "Std 1 (07:40): Auswertung: WK",
+   "Std 2 (08:25): Auswertung: WK"
+  ],
+  "zeitstempel": "07.12.2026, 13:47"
+ },
+ {
+  "timestamp": "2026-12-07T12:50:13.560446",
+  "lehrer": "Hoh",
+  "datum": "Freitag, 18. Dezember 2026",
+  "date_key": "20261218",
+  "changes": [
+   "Std 1 (07:40): Ma 9A verlegt von St.5",
+   "Std 2 (08:25): Ma 9A verlegt von St.6",
+   "Std 5 (11:40): Ma 9A verlegt nach St.1",
+   "Std 6 (12:25): Ma 9A verlegt nach St.2"
+  ],
+  "zeitstempel": "07.12.2026, 13:47"
+ },
+ {
+  "timestamp": "2026-12-07T12:50:13.560446",
+  "lehrer": "Kar",
+  "datum": "Freitag, 18. Dezember 2026",
+  "date_key": "20261218",
+  "changes": [
+   "Std 1 (07:40): Auswertung: WK",
+   "Std 2 (08:25): Auswertung: WK"
+  ],
+  "zeitstempel": "07.12.2026, 13:47"
+ },
+ {
+  "timestamp": "2026-12-07T12:50:13.560446",
+  "lehrer": "Leu",
+  "datum": "Freitag, 18. Dezember 2026",
+  "date_key": "20261218",
+  "changes": [
+   "Std 5 (11:40): für Ma Leu, Raumänderung",
+   "Std 6 (12:25): für Ma Leu, Raumänderung"
+  ],
+  "zeitstempel": "07.12.2026, 13:47"
+ },
+ {
+  "timestamp": "2026-12-07T12:50:13.560446",
+  "lehrer": "Pel",
+  "datum": "Freitag, 18. Dezember 2026",
+  "date_key": "20261218",
+  "changes": [
+   "Std 1 (07:40): Auswertung: WK",
+   "Std 2 (08:25): Auswertung: WK"
+  ],
+  "zeitstempel": "07.12.2026, 13:47"
+ },
+ {
+  "timestamp": "2026-12-07T12:50:13.560446",
+  "lehrer": "Schud",
+  "datum": "Freitag, 18. Dezember 2026",
+  "date_key": "20261218",
+  "changes": [
+   "Std 1 (07:40): Ku 9A verlegt nach St.5",
+   "Std 1 (07:40): Auswertung: WK; Ku 9A verlegt nach St.5 (Schud)",
+   "Std 2 (08:25): Ku 9A verlegt nach St.6",
+   "Std 2 (08:25): Auswertung: WK; Ku 9A verlegt nach St.6 (Schud)",
+   "Std 5 (11:40): Ku 9A verlegt von St.1",
+   "Std 6 (12:25): Ku 9A verlegt von St.2"
+  ],
+  "zeitstempel": "07.12.2026, 13:47"
+ },
+ {
+  "timestamp": "2026-12-07T12:50:13.560446",
+  "lehrer": "See",
+  "datum": "Freitag, 18. Dezember 2026",
+  "date_key": "20261218",
+  "changes": [
+   "Std 1 (07:40): Auswertung: WK",
+   "Std 2 (08:25): Auswertung: WK"
+  ],
+  "zeitstempel": "07.12.2026, 13:47"
+ },
+ {
+  "timestamp": "2026-12-07T12:50:13.560446",
+  "lehrer": "Ter",
+  "datum": "Freitag, 18. Dezember 2026",
+  "date_key": "20261218",
+  "changes": [
+   "Std 1 (07:40): Auswertung: WK",
+   "Std 2 (08:25): Auswertung: WK"
+  ],
+  "zeitstempel": "07.12.2026, 13:47"
  }
 ]
