@@ -2698,5 +2698,51 @@
    "Std 2 (08:25): Auswertung: WK"
   ],
   "zeitstempel": "07.12.2026, 13:47"
+ },
+ {
+  "timestamp": "2026-12-07T13:20:11.698473",
+  "lehrer": "*",
+  "datum": "Dienstag, 08. Dezember 2026",
+  "date_key": "20261208",
+  "changes": [
+   "Hinweis: 2. Block (10.00 - 11.30 Uhr): Jahrgang 7, Webinar zum Thema \"Cybermobbing\"; Aula"
+  ],
+  "zeitstempel": "07.12.2026, 14:18"
+ },
+ {
+  "timestamp": "2026-12-07T13:20:11.698473",
+  "lehrer": "Bob",
+  "datum": "Dienstag, 08. Dezember 2026",
+  "date_key": "20261208",
+  "changes": [
+   "Std 1 (07:40): für IMB Kar",
+   "Std 2 (08:25): für IMB Kar",
+   "Std 3 (09:40): ILZ 7B statt Do (10.12.) St.1, Webinar \"Cybermobbing\"; Aula",
+   "Std 4 (10:25): ILZ 7B statt Do (10.12.) St.2, Webinar \"Cybermobbing\"; Aula"
+  ],
+  "zeitstempel": "07.12.2026, 14:18"
+ },
+ {
+  "timestamp": "2026-12-07T13:20:11.698473",
+  "lehrer": "Kar",
+  "datum": "Dienstag, 08. Dezember 2026",
+  "date_key": "20261208",
+  "changes": [
+   "Std 1 (07:40): Ph 7B Bob (für IMB)",
+   "Std 2 (08:25): Ph 7B Bob (für IMB)",
+   "Std 5 (11:40): Mu 12A-12D selbst. (v), s. IServ: Aufgaben durch FL erteilt; Anwesenheitspflicht",
+   "Std 6 (12:25): Mu 12A-12D selbst. (v), s. IServ: Aufgaben durch FL erteilt; Anwesenheitspflicht"
+  ],
+  "zeitstempel": "07.12.2026, 14:18"
+ },
+ {
+  "timestamp": "2026-12-07T13:20:11.698473",
+  "lehrer": "*",
+  "datum": "Donnerstag, 10. Dezember 2026",
+  "date_key": "20261210",
+  "changes": [
+   "Hinweis: 2. Block (10.00 - 11.30 Uhr): Jahrgang 9, Webinar zum Thema \"Cybermobbing\""
+  ],
+  "zeitstempel": "07.12.2026, 14:18"
  }
 ]
