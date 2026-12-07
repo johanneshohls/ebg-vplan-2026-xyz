@@ -1,16 +1,5 @@
 [
  {
-  "timestamp": "2026-11-30T08:50:10.538002",
-  "lehrer": "Hön",
-  "datum": "Montag, 30. November 2026",
-  "date_key": "20261130",
-  "changes": [
-   "Std 7 (13:40): für De Jur, Klausur; Aula",
-   "Std 8 (14:25): für De Jur, Klausur; Aula"
-  ],
-  "zeitstempel": "30.11.2026, 09:49"
- },
- {
   "timestamp": "2026-11-30T12:10:10.248124",
   "lehrer": "*",
   "datum": "Dienstag, 01. Dezember 2026",
