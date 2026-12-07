@@ -1,7 +1,7 @@
 {
  "schule": "Ernst-Barlach-Gymnasium",
- "generiert": "07.12.2026, 14:45 Uhr",
- "last_changed": "2026-12-07T14:18:00",
+ "generiert": "07.12.2026, 14:50 Uhr",
+ "last_changed": "2026-12-07T15:47:00",
  "lehrer": [
   "Bar",
   "Bes",
@@ -13051,9 +13051,9 @@
     },
     "20261208": {
      "datum": "Dienstag, 08. Dezember 2026",
-     "zeitstempel": "07.12.2026, 14:18",
+     "zeitstempel": "07.12.2026, 15:47",
      "tagesinfo": [
-      "2. Block (10.00 - 11.30 Uhr): Jahrgang 7, Webinar zum Thema \"Cybermobbing\"; Aula"
+      "2. Block (10.00 - 11.30 Uhr): Jahrgang 7, Webinar zum Thema \"Cybermobbing\""
      ],
      "lehrer": {
       "Bar": {
@@ -13696,18 +13696,18 @@
         {
          "stunde": "5",
          "fach": "bo2",
-         "klasse": "11D,11A-11C,11E",
-         "raum": "K09",
-         "info": "",
-         "geaendert": false
+         "klasse": "11A-11E",
+         "raum": "001 008",
+         "info": "für BO Her, Raumänderung",
+         "geaendert": true
         },
         {
          "stunde": "6",
          "fach": "bo2",
-         "klasse": "11D,11A-11C,11E",
-         "raum": "K09",
-         "info": "",
-         "geaendert": false
+         "klasse": "11A-11E",
+         "raum": "001 008",
+         "info": "für BO Her, Raumänderung",
+         "geaendert": true
         },
         {
          "stunde": "7",
