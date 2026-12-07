@@ -1,7 +1,7 @@
 {
  "schule": "Ernst-Barlach-Gymnasium",
- "generiert": "07.12.2026, 16:25 Uhr",
- "last_changed": "2026-12-07T15:47:00",
+ "generiert": "07.12.2026, 16:30 Uhr",
+ "last_changed": "2026-12-07T17:27:00",
  "lehrer": [
   "Bar",
   "Bes",
@@ -23829,7 +23829,7 @@
     },
     "20261215": {
      "datum": "Dienstag, 15. Dezember 2026",
-     "zeitstempel": "07.12.2026, 12:59",
+     "zeitstempel": "07.12.2026, 17:27",
      "tagesinfo": [
       "Wandertag: 7a, 7b"
      ],
@@ -23935,19 +23935,19 @@
        "entries": [
         {
          "stunde": "1",
-         "fach": "---",
-         "klasse": "",
-         "raum": "",
-         "info": "mue1 12A-12D fällt aus, Zeitausgleich: s. Teilnahme am Weihnachtskonzert",
-         "geaendert": true
+         "fach": "mue1",
+         "klasse": "12A-12D",
+         "raum": "Aula",
+         "info": "",
+         "geaendert": false
         },
         {
          "stunde": "2",
-         "fach": "---",
-         "klasse": "",
-         "raum": "",
-         "info": "mue1 12A-12D fällt aus, Zeitausgleich: s. Teilnahme am Weihnachtskonzert",
-         "geaendert": true
+         "fach": "mue1",
+         "klasse": "12A-12D",
+         "raum": "Aula",
+         "info": "",
+         "geaendert": false
         },
         {
          "stunde": "3",
