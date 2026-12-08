@@ -3076,5 +3076,41 @@
    "Std 10 (16:25): KL 9B fällt aus"
   ],
   "zeitstempel": "08.12.2026, 11:41"
+ },
+ {
+  "timestamp": "2026-12-08T15:55:10.203162",
+  "lehrer": "Gol",
+  "datum": "Freitag, 11. Dezember 2026",
+  "date_key": "20261211",
+  "changes": [
+   "Std 1 (07:40): Ge 10A selbst. (v), s. IServ: Aufgaben durch FL erteilt; kann im 4. Block zu Hause erledigt werden",
+   "Std 2 (08:25): Ge 10A selbst. (v), s. IServ: Aufgaben durch FL erteilt; kann im 4. Block zu Hause erledigt werden",
+   "Std 3 (09:40): En 8C Hofm (für Ge)",
+   "Std 4 (10:25): En 8C Hofm (für Ge)",
+   "Std 7 (13:40): Ge 12A-12D selbst. (v), s. IServ: Aufgaben durch FL erteilt; kann zu Hause erledigt werden",
+   "Std 8 (14:25): Ge 12A-12D selbst. (v), s. IServ: Aufgaben durch FL erteilt; kann zu Hause erledigt werden"
+  ],
+  "zeitstempel": "08.12.2026, 16:52"
+ },
+ {
+  "timestamp": "2026-12-08T15:55:10.203162",
+  "lehrer": "Hofm",
+  "datum": "Freitag, 11. Dezember 2026",
+  "date_key": "20261211",
+  "changes": [
+   "Std 3 (09:40): für Ge Gol",
+   "Std 4 (10:25): für Ge Gol"
+  ],
+  "zeitstempel": "08.12.2026, 16:52"
+ },
+ {
+  "timestamp": "2026-12-08T15:55:10.203162",
+  "lehrer": "Käc",
+  "datum": "Freitag, 11. Dezember 2026",
+  "date_key": "20261211",
+  "changes": [
+   "Std 6 (12:25): für Fr Wag"
+  ],
+  "zeitstempel": "08.12.2026, 16:52"
  }
 ]

@@ -1,7 +1,7 @@
 {
  "schule": "Ernst-Barlach-Gymnasium",
- "generiert": "08.12.2026, 15:50 Uhr",
- "last_changed": "2026-12-08T11:41:00",
+ "generiert": "08.12.2026, 15:55 Uhr",
+ "last_changed": "2026-12-08T16:52:00",
  "lehrer": [
   "Bar",
   "Bes",
@@ -19686,7 +19686,7 @@
     },
     "20261211": {
      "datum": "Freitag, 11. Dezember 2026",
-     "zeitstempel": "08.12.2026, 11:21",
+     "zeitstempel": "08.12.2026, 16:52",
      "tagesinfo": [],
      "lehrer": {
       "Bar": {
@@ -20185,7 +20185,7 @@
          "fach": "---",
          "klasse": "",
          "raum": "",
-         "info": "Ma 8C Käc (für Ge)",
+         "info": "En 8C Hofm (für Ge)",
          "geaendert": true
         },
         {
@@ -20193,7 +20193,7 @@
          "fach": "---",
          "klasse": "",
          "raum": "",
-         "info": "Ma 8C Käc (für Ge)",
+         "info": "En 8C Hofm (für Ge)",
          "geaendert": true
         },
         {
@@ -20395,6 +20395,22 @@
          "raum": "006",
          "info": "",
          "geaendert": false
+        },
+        {
+         "stunde": "3",
+         "fach": "En",
+         "klasse": "8C",
+         "raum": "101",
+         "info": "für Ge Gol",
+         "geaendert": true
+        },
+        {
+         "stunde": "4",
+         "fach": "En",
+         "klasse": "8C",
+         "raum": "101",
+         "info": "für Ge Gol",
+         "geaendert": true
         },
         {
          "stunde": "5",
@@ -20672,22 +20688,6 @@
          "raum": "101",
          "info": "",
          "geaendert": false
-        },
-        {
-         "stunde": "3",
-         "fach": "Ma",
-         "klasse": "8C",
-         "raum": "101",
-         "info": "für Ge Gol",
-         "geaendert": true
-        },
-        {
-         "stunde": "4",
-         "fach": "Ma",
-         "klasse": "8C",
-         "raum": "101",
-         "info": "für Ge Gol",
-         "geaendert": true
         },
         {
          "stunde": "6",
