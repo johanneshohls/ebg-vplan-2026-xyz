@@ -1,19 +1,5 @@
 [
  {
-  "timestamp": "2026-12-01T19:40:16.883950",
-  "lehrer": "*",
-  "datum": "Freitag, 04. Dezember 2026",
-  "date_key": "20261204",
-  "changes": [
-   "Hinweis: 3. Block: Chorprobe in der Pamberghalle für MUE 11+12, Club 8",
-   "Hinweis: Studienbuchausgabe: Jahrgang 12: 07:30-07:40 Uhr",
-   "Hinweis: 12A (Gor): R 104",
-   "Hinweis: 12B, 12C (Bod): R 204",
-   "Hinweis: 12D (Con): R 201"
-  ],
-  "zeitstempel": "01.12.2026, 20:36"
- },
- {
   "timestamp": "2026-12-02T06:00:14.061857",
   "lehrer": "Hoh",
   "datum": "Mittwoch, 02. Dezember 2026",
