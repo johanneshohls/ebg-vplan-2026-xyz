@@ -1,7 +1,7 @@
 {
  "schule": "Ernst-Barlach-Gymnasium",
- "generiert": "08.12.2026, 08:35 Uhr",
- "last_changed": "2026-12-08T04:23:00",
+ "generiert": "08.12.2026, 08:40 Uhr",
+ "last_changed": "2026-12-08T09:36:00",
  "lehrer": [
   "Bar",
   "Bes",
@@ -13051,7 +13051,7 @@
     },
     "20261208": {
      "datum": "Dienstag, 08. Dezember 2026",
-     "zeitstempel": "08.12.2026, 04:23",
+     "zeitstempel": "08.12.2026, 09:36",
      "tagesinfo": [
       "2. Block (10.00 - 11.30 Uhr): Jahrgang 7, Webinar zum Thema \"Cybermobbing\""
      ],
@@ -13137,7 +13137,7 @@
          "fach": "---",
          "klasse": "",
          "raum": "",
-         "info": "En 7A Hol (für Mu)",
+         "info": "En 7A Isb (für Mu)",
          "geaendert": true
         },
         {
@@ -13145,7 +13145,7 @@
          "fach": "---",
          "klasse": "",
          "raum": "",
-         "info": "En 7A Hol (für Mu)",
+         "info": "En 7A Isb (für Mu)",
          "geaendert": true
         },
         {
@@ -13859,17 +13859,17 @@
         {
          "stunde": "5",
          "fach": "En",
-         "klasse": "7A",
-         "raum": "107",
-         "info": "für Mu Bir",
+         "klasse": "7D",
+         "raum": "K07",
+         "info": "für En Pri",
          "geaendert": true
         },
         {
          "stunde": "6",
          "fach": "En",
-         "klasse": "7A",
-         "raum": "107",
-         "info": "für Mu Bir",
+         "klasse": "7D",
+         "raum": "K07",
+         "info": "für En Pri",
          "geaendert": true
         }
        ],
@@ -14016,17 +14016,17 @@
         {
          "stunde": "5",
          "fach": "En",
-         "klasse": "7D",
-         "raum": "K07",
-         "info": "für En Pri",
+         "klasse": "7A",
+         "raum": "107",
+         "info": "für Mu Bir",
          "geaendert": true
         },
         {
          "stunde": "6",
          "fach": "En",
-         "klasse": "7D",
-         "raum": "K07",
-         "info": "für En Pri",
+         "klasse": "7A",
+         "raum": "107",
+         "info": "für Mu Bir",
          "geaendert": true
         }
        ],
@@ -14720,7 +14720,7 @@
          "fach": "---",
          "klasse": "",
          "raum": "",
-         "info": "En 7D Isb",
+         "info": "En 7D Hol",
          "geaendert": true
         },
         {
@@ -14728,7 +14728,7 @@
          "fach": "---",
          "klasse": "",
          "raum": "",
-         "info": "En 7D Isb",
+         "info": "En 7D Hol",
          "geaendert": true
         }
        ],

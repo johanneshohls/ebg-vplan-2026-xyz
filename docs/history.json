@@ -2876,5 +2876,55 @@
    "Std 8 (14:25): Sk 11D,11A-11C,11E selbst. (v), Selbststudium; kann zu Hause erledigt werden"
   ],
   "zeitstempel": "08.12.2026, 04:23"
+ },
+ {
+  "timestamp": "2026-12-08T08:40:11.268132",
+  "lehrer": "Bir",
+  "datum": "Dienstag, 08. Dezember 2026",
+  "date_key": "20261208",
+  "changes": [
+   "Std 1 (07:40): mue1 12A-12D fällt aus, Zeitausgleich: s. Teilnahme am Weihnachtskonzert",
+   "Std 2 (08:25): mue1 12A-12D fällt aus, Zeitausgleich: s. Teilnahme am Weihnachtskonzert",
+   "Std 5 (11:40): En 7A Isb (für Mu)",
+   "Std 6 (12:25): En 7A Isb (für Mu)",
+   "Std 7 (13:40): Mu 8A fällt aus",
+   "Std 8 (14:25): Mu 8A fällt aus"
+  ],
+  "zeitstempel": "08.12.2026, 09:36"
+ },
+ {
+  "timestamp": "2026-12-08T08:40:11.268132",
+  "lehrer": "Hol",
+  "datum": "Dienstag, 08. Dezember 2026",
+  "date_key": "20261208",
+  "changes": [
+   "Std 5 (11:40): für En Pri",
+   "Std 6 (12:25): für En Pri"
+  ],
+  "zeitstempel": "08.12.2026, 09:36"
+ },
+ {
+  "timestamp": "2026-12-08T08:40:11.268132",
+  "lehrer": "Isb",
+  "datum": "Dienstag, 08. Dezember 2026",
+  "date_key": "20261208",
+  "changes": [
+   "Std 5 (11:40): für Mu Bir",
+   "Std 6 (12:25): für Mu Bir"
+  ],
+  "zeitstempel": "08.12.2026, 09:36"
+ },
+ {
+  "timestamp": "2026-12-08T08:40:11.268132",
+  "lehrer": "Pri",
+  "datum": "Dienstag, 08. Dezember 2026",
+  "date_key": "20261208",
+  "changes": [
+   "Std 1 (07:40): En 11D,11A-11C,11E selbst. (v), Selbststudium, kann zu",
+   "Std 2 (08:25): En 11D,11A-11C,11E selbst. (v), Selbststudium, kann zu",
+   "Std 5 (11:40): En 7D Hol",
+   "Std 6 (12:25): En 7D Hol"
+  ],
+  "zeitstempel": "08.12.2026, 09:36"
  }
 ]
