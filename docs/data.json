@@ -1,7 +1,7 @@
 {
  "schule": "Ernst-Barlach-Gymnasium",
- "generiert": "07.12.2026, 19:55 Uhr",
- "last_changed": "2026-12-07T17:49:00",
+ "generiert": "08.12.2026, 04:00 Uhr",
+ "last_changed": "2026-12-08T04:23:00",
  "lehrer": [
   "Bar",
   "Bes",
@@ -13051,7 +13051,7 @@
     },
     "20261208": {
      "datum": "Dienstag, 08. Dezember 2026",
-     "zeitstempel": "07.12.2026, 17:32",
+     "zeitstempel": "08.12.2026, 04:23",
      "tagesinfo": [
       "2. Block (10.00 - 11.30 Uhr): Jahrgang 7, Webinar zum Thema \"Cybermobbing\""
      ],
@@ -13550,51 +13550,51 @@
        "entries": [
         {
          "stunde": "1",
-         "fach": "GE2",
-         "klasse": "11A-11E",
-         "raum": "102",
-         "info": "",
-         "geaendert": false
+         "fach": "---",
+         "klasse": "",
+         "raum": "",
+         "info": "Ge 11A-11E selbst. (v), Selbststudium, kann zu Hause erledigt werden",
+         "geaendert": true
         },
         {
          "stunde": "2",
-         "fach": "GE2",
-         "klasse": "11A-11E",
-         "raum": "102",
-         "info": "",
-         "geaendert": false
+         "fach": "---",
+         "klasse": "",
+         "raum": "",
+         "info": "Ge 11A-11E selbst. (v), Selbststudium, kann zu Hause erledigt werden",
+         "geaendert": true
         },
         {
          "stunde": "5",
-         "fach": "sk2",
-         "klasse": "12A-12D",
-         "raum": "104",
-         "info": "",
-         "geaendert": false
+         "fach": "---",
+         "klasse": "",
+         "raum": "",
+         "info": "Sk 12A-12D selbst. (v), Selbststudium",
+         "geaendert": true
         },
         {
          "stunde": "6",
-         "fach": "sk2",
-         "klasse": "12A-12D",
-         "raum": "104",
-         "info": "",
-         "geaendert": false
+         "fach": "---",
+         "klasse": "",
+         "raum": "",
+         "info": "Sk 12A-12D selbst. (v), Selbststudium",
+         "geaendert": true
         },
         {
          "stunde": "7",
-         "fach": "w2",
-         "klasse": "11D,11A-11C,11E",
-         "raum": "104",
-         "info": "",
-         "geaendert": false
+         "fach": "---",
+         "klasse": "",
+         "raum": "",
+         "info": "W 11D,11A-11C,11E selbst. (v), Selbststudium; kann zu Hause erledigt werden",
+         "geaendert": true
         },
         {
          "stunde": "8",
-         "fach": "w2",
-         "klasse": "11D,11A-11C,11E",
-         "raum": "104",
-         "info": "",
-         "geaendert": false
+         "fach": "---",
+         "klasse": "",
+         "raum": "",
+         "info": "W 11D,11A-11C,11E selbst. (v), Selbststudium; kann zu Hause erledigt werden",
+         "geaendert": true
         }
        ],
        "aufsichten": [
@@ -13602,7 +13602,7 @@
          "vor_stunde": "3",
          "uhrzeit": "09:10",
          "ort": "Hof, WCs, Grünes Klassenzimmer",
-         "info": ""
+         "info": "entfällt, V: Schuc"
         }
        ]
       },
@@ -14903,7 +14903,14 @@
          "geaendert": false
         }
        ],
-       "aufsichten": []
+       "aufsichten": [
+        {
+         "vor_stunde": "3",
+         "uhrzeit": "09:10",
+         "ort": "Hof, WCs, Grünes Klassenzimmer",
+         "info": "für Gor"
+        }
+       ]
       },
       "Schud": {
        "entries": [
@@ -15283,7 +15290,7 @@
     },
     "20261209": {
      "datum": "Mittwoch, 09. Dezember 2026",
-     "zeitstempel": "07.12.2026, 17:31",
+     "zeitstempel": "08.12.2026, 04:23",
      "tagesinfo": [],
      "lehrer": {
       "Bar": {
@@ -15810,35 +15817,35 @@
        "entries": [
         {
          "stunde": "5",
-         "fach": "GE2",
-         "klasse": "12A-12D",
-         "raum": "104",
-         "info": "",
-         "geaendert": false
+         "fach": "---",
+         "klasse": "",
+         "raum": "",
+         "info": "Ge 12A-12D selbst. (v), Selbststudium",
+         "geaendert": true
         },
         {
          "stunde": "6",
-         "fach": "GE2",
-         "klasse": "12A-12D",
-         "raum": "104",
-         "info": "",
-         "geaendert": false
+         "fach": "---",
+         "klasse": "",
+         "raum": "",
+         "info": "Ge 12A-12D selbst. (v), Selbststudium",
+         "geaendert": true
         },
         {
          "stunde": "7",
-         "fach": "sk2",
-         "klasse": "11D,11A-11C,11E",
-         "raum": "102",
-         "info": "",
-         "geaendert": false
+         "fach": "---",
+         "klasse": "",
+         "raum": "",
+         "info": "Sk 11D,11A-11C,11E selbst. (v), Selbststudium; kann zu Hause erledigt werden",
+         "geaendert": true
         },
         {
          "stunde": "8",
-         "fach": "sk2",
-         "klasse": "11D,11A-11C,11E",
-         "raum": "102",
-         "info": "",
-         "geaendert": false
+         "fach": "---",
+         "klasse": "",
+         "raum": "",
+         "info": "Sk 11D,11A-11C,11E selbst. (v), Selbststudium; kann zu Hause erledigt werden",
+         "geaendert": true
         }
        ],
        "aufsichten": []

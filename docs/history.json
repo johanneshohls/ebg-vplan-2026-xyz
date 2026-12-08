@@ -2848,5 +2848,33 @@
    "Std 8 (14:25): zentraler Nachreibeterrmin"
   ],
   "zeitstempel": "07.12.2026, 17:42"
+ },
+ {
+  "timestamp": "2026-12-08T04:00:11.944656",
+  "lehrer": "Gor",
+  "datum": "Dienstag, 08. Dezember 2026",
+  "date_key": "20261208",
+  "changes": [
+   "Std 1 (07:40): Ge 11A-11E selbst. (v), Selbststudium, kann zu Hause erledigt werden",
+   "Std 2 (08:25): Ge 11A-11E selbst. (v), Selbststudium, kann zu Hause erledigt werden",
+   "Std 5 (11:40): Sk 12A-12D selbst. (v), Selbststudium",
+   "Std 6 (12:25): Sk 12A-12D selbst. (v), Selbststudium",
+   "Std 7 (13:40): W 11D,11A-11C,11E selbst. (v), Selbststudium; kann zu Hause erledigt werden",
+   "Std 8 (14:25): W 11D,11A-11C,11E selbst. (v), Selbststudium; kann zu Hause erledigt werden"
+  ],
+  "zeitstempel": "08.12.2026, 04:23"
+ },
+ {
+  "timestamp": "2026-12-08T04:00:11.944656",
+  "lehrer": "Gor",
+  "datum": "Mittwoch, 09. Dezember 2026",
+  "date_key": "20261209",
+  "changes": [
+   "Std 5 (11:40): Ge 12A-12D selbst. (v), Selbststudium",
+   "Std 6 (12:25): Ge 12A-12D selbst. (v), Selbststudium",
+   "Std 7 (13:40): Sk 11D,11A-11C,11E selbst. (v), Selbststudium; kann zu Hause erledigt werden",
+   "Std 8 (14:25): Sk 11D,11A-11C,11E selbst. (v), Selbststudium; kann zu Hause erledigt werden"
+  ],
+  "zeitstempel": "08.12.2026, 04:23"
  }
 ]
