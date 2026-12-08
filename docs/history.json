@@ -3107,5 +3107,63 @@
    "Hinweis: 4. Block: zentraler Nachschreibetermin, Co1"
   ],
   "zeitstempel": "08.12.2026, 11:21"
+ },
+ {
+  "timestamp": "2026-12-08T10:45:09.717012",
+  "lehrer": "Köh",
+  "datum": "Dienstag, 08. Dezember 2026",
+  "date_key": "20261208",
+  "changes": [
+   "Std 1 (07:40): KILZ 7D verlegt nach St.3, Webinar \"Cybermobbing\"; Aula",
+   "Std 1 (07:40): für Span Puk, s. IServ: Aufgaben durch FL erteilt; Anwesenheitspflicht",
+   "Std 2 (08:25): KILZ 7D verlegt nach St.4, Webinar \"Cybermobbing\"; Aula",
+   "Std 2 (08:25): für Span Puk, s. IServ: Aufgaben durch FL erteilt; Anwesenheitspflicht",
+   "Std 3 (09:40): Span 7B verlegt nach Fr (11.12.) St.3",
+   "Std 3 (09:40): KILZ 7D verlegt von St.1, Webinar \"Cybermobbing\"; Aula; Span 7B verlegt nach Fr (11.12.) St.3",
+   "Std 4 (10:25): Span 7B verlegt nach Fr (11.12.) St.4",
+   "Std 4 (10:25): KILZ 7D verlegt von St.2, Webinar \"Cybermobbing\"; Aula; Span 7B verlegt nach Fr (11.12.) St.4",
+   "Std 5 (11:40): Ma 8C Schil (für Span)",
+   "Std 6 (12:25): Ma 8C Schil (für Span)"
+  ],
+  "zeitstempel": "08.12.2026, 11:41"
+ },
+ {
+  "timestamp": "2026-12-08T10:45:09.717012",
+  "lehrer": "Schil",
+  "datum": "Dienstag, 08. Dezember 2026",
+  "date_key": "20261208",
+  "changes": [
+   "Std 3 (09:40): De 7D verlegt nach St.1 (Stu)",
+   "Std 4 (10:25): De 7D verlegt nach St.2 (Stu)",
+   "Std 5 (11:40): für Span Köh",
+   "Std 6 (12:25): für Span Köh"
+  ],
+  "zeitstempel": "08.12.2026, 11:41"
+ },
+ {
+  "timestamp": "2026-12-08T10:45:09.717012",
+  "lehrer": "Fech",
+  "datum": "Freitag, 18. Dezember 2026",
+  "date_key": "20261218",
+  "changes": [
+   "Std 1 (07:40): De 8E fällt aus",
+   "Std 2 (08:25): De 8E fällt aus"
+  ],
+  "zeitstempel": "08.12.2026, 11:41"
+ },
+ {
+  "timestamp": "2026-12-08T10:45:09.717012",
+  "lehrer": "Ost",
+  "datum": "Freitag, 18. Dezember 2026",
+  "date_key": "20261218",
+  "changes": [
+   "Std 3 (09:40): Bio 9B fällt aus",
+   "Std 4 (10:25): Bio 9B fällt aus",
+   "Std 7 (13:40): De 11D,11A-11C,11E selbst. (v), s. IServ: Aufgaben durch FL erteilt; kann zu Hause erledigt werden",
+   "Std 8 (14:25): De 11D,11A-11C,11E selbst. (v), s. IServ: Aufgaben durch FL erteilt; kann zu Hause erledigt werden",
+   "Std 9 (15:40): KL 9B fällt aus",
+   "Std 10 (16:25): KL 9B fällt aus"
+  ],
+  "zeitstempel": "08.12.2026, 11:41"
  }
 ]

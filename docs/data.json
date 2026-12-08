@@ -1,7 +1,7 @@
 {
  "schule": "Ernst-Barlach-Gymnasium",
- "generiert": "08.12.2026, 10:40 Uhr",
- "last_changed": "2026-12-08T11:21:00",
+ "generiert": "08.12.2026, 10:45 Uhr",
+ "last_changed": "2026-12-08T11:41:00",
  "lehrer": [
   "Bar",
   "Bes",
@@ -13051,7 +13051,7 @@
     },
     "20261208": {
      "datum": "Dienstag, 08. Dezember 2026",
-     "zeitstempel": "08.12.2026, 11:21",
+     "zeitstempel": "08.12.2026, 11:41",
      "tagesinfo": [
       "2. Block (10.00 - 11.30 Uhr): Jahrgang 7, Webinar zum Thema \"Cybermobbing\""
      ],
@@ -14280,19 +14280,19 @@
         },
         {
          "stunde": "5",
-         "fach": "Span",
-         "klasse": "8C",
-         "raum": "101",
-         "info": "",
-         "geaendert": false
+         "fach": "---",
+         "klasse": "",
+         "raum": "",
+         "info": "Ma 8C Schil (für Span)",
+         "geaendert": true
         },
         {
          "stunde": "6",
-         "fach": "Span",
-         "klasse": "8C",
-         "raum": "101",
-         "info": "",
-         "geaendert": false
+         "fach": "---",
+         "klasse": "",
+         "raum": "",
+         "info": "Ma 8C Schil (für Span)",
+         "geaendert": true
         }
        ],
        "aufsichten": []
@@ -14847,6 +14847,22 @@
          "klasse": "",
          "raum": "",
          "info": "De 7D verlegt nach St.2 (Stu)",
+         "geaendert": true
+        },
+        {
+         "stunde": "5",
+         "fach": "Ma",
+         "klasse": "8C",
+         "raum": "101",
+         "info": "für Span Köh",
+         "geaendert": true
+        },
+        {
+         "stunde": "6",
+         "fach": "Ma",
+         "klasse": "8C",
+         "raum": "101",
+         "info": "für Span Köh",
          "geaendert": true
         }
        ],
@@ -30429,7 +30445,7 @@
     },
     "20261218": {
      "datum": "Freitag, 18. Dezember 2026",
-     "zeitstempel": "08.12.2026, 11:21",
+     "zeitstempel": "08.12.2026, 11:41",
      "tagesinfo": [],
      "lehrer": {
       "Bar": {
@@ -30912,22 +30928,6 @@
          "klasse": "",
          "raum": "",
          "info": "De 8E fällt aus",
-         "geaendert": true
-        },
-        {
-         "stunde": "5",
-         "fach": "De",
-         "klasse": "8A",
-         "raum": "001",
-         "info": "für De Ost",
-         "geaendert": true
-        },
-        {
-         "stunde": "6",
-         "fach": "De",
-         "klasse": "8A",
-         "raum": "001",
-         "info": "für De Ost",
          "geaendert": true
         }
        ],
@@ -32139,19 +32139,19 @@
         },
         {
          "stunde": "5",
-         "fach": "---",
-         "klasse": "",
-         "raum": "",
-         "info": "De 8A Fech",
-         "geaendert": true
+         "fach": "De",
+         "klasse": "8A",
+         "raum": "001",
+         "info": "",
+         "geaendert": false
         },
         {
          "stunde": "6",
-         "fach": "---",
-         "klasse": "",
-         "raum": "",
-         "info": "De 8A Fech",
-         "geaendert": true
+         "fach": "De",
+         "klasse": "8A",
+         "raum": "001",
+         "info": "",
+         "geaendert": false
         },
         {
          "stunde": "7",
