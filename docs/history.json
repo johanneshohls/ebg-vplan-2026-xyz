@@ -2926,5 +2926,186 @@
    "Std 6 (12:25): En 7D Hol"
   ],
   "zeitstempel": "08.12.2026, 09:36"
+ },
+ {
+  "timestamp": "2026-12-08T10:25:12.918871",
+  "lehrer": "Bes",
+  "datum": "Mittwoch, 09. Dezember 2026",
+  "date_key": "20261209",
+  "changes": [
+   "Std 1 (07:40): für Ge Lie, s. IServ: Aufgaben durch FL erteilt",
+   "Std 2 (08:25): für Ge Lie, s. IServ: Aufgaben durch FL erteilt",
+   "Std 3 (09:40): für Ma Bes, Klausur; Aula",
+   "Std 4 (10:25): für Ma Bes, Klausur; Aula",
+   "Std 7 (13:40): GS07 7A-7D,8A-8E fällt aus",
+   "Std 8 (14:25): GS07 7A-7D,8A-8E fällt aus"
+  ],
+  "zeitstempel": "08.12.2026, 11:21"
+ },
+ {
+  "timestamp": "2026-12-08T10:25:12.918871",
+  "lehrer": "Fech",
+  "datum": "Mittwoch, 09. Dezember 2026",
+  "date_key": "20261209",
+  "changes": [
+   "Std 3 (09:40): für Sk Lie",
+   "Std 4 (10:25): für Sk Lie",
+   "Std 7 (13:40): GS09 7A-7D,8A-8E Ost",
+   "Std 8 (14:25): GS09 7A-7D,8A-8E Ost"
+  ],
+  "zeitstempel": "08.12.2026, 11:21"
+ },
+ {
+  "timestamp": "2026-12-08T10:25:12.918871",
+  "lehrer": "Kno",
+  "datum": "Mittwoch, 09. Dezember 2026",
+  "date_key": "20261209",
+  "changes": [
+   "Std 1 (07:40): für En Pri",
+   "Std 2 (08:25): für En Pri",
+   "Std 3 (09:40): für SpJu Bod, Ju-Gruppe 10b,c",
+   "Std 4 (10:25): für SpJu Bod, Ju-Gruppe 10b,c",
+   "Std 5 (11:40): für AWT Kno, Raumänderung",
+   "Std 6 (12:25): für AWT Kno, Raumänderung"
+  ],
+  "zeitstempel": "08.12.2026, 11:21"
+ },
+ {
+  "timestamp": "2026-12-08T10:25:12.918871",
+  "lehrer": "Leu",
+  "datum": "Mittwoch, 09. Dezember 2026",
+  "date_key": "20261209",
+  "changes": [
+   "Std 3 (09:40): für Ma Leu, Klausur",
+   "Std 4 (10:25): für Ma Leu, Klausur",
+   "Std 5 (11:40): für Sk Lie",
+   "Std 6 (12:25): für Sk Lie",
+   "Std 7 (13:40): GS10 7A-7D,8A-8E fällt aus",
+   "Std 8 (14:25): GS10 7A-7D,8A-8E fällt aus"
+  ],
+  "zeitstempel": "08.12.2026, 11:21"
+ },
+ {
+  "timestamp": "2026-12-08T10:25:12.918871",
+  "lehrer": "Lie",
+  "datum": "Mittwoch, 09. Dezember 2026",
+  "date_key": "20261209",
+  "changes": [
+   "Std 1 (07:40): Ge 7D Bes, s. IServ: Aufgaben durch FL erteilt",
+   "Std 2 (08:25): Ge 7D Bes, s. IServ: Aufgaben durch FL erteilt",
+   "Std 3 (09:40): De 8B Fech (für Sk)",
+   "Std 4 (10:25): De 8B Fech (für Sk)",
+   "Std 5 (11:40): Ma 7D Leu (für Sk)",
+   "Std 6 (12:25): Ma 7D Leu (für Sk)",
+   "Std 7 (13:40): Sk 9A selbst. (v), s. IServ: Aufgaben durch FL erteilt; kann zu Hause erledigt werden",
+   "Std 8 (14:25): Sk 9A selbst. (v), s. IServ: Aufgaben durch FL erteilt; kann zu Hause erledigt werden"
+  ],
+  "zeitstempel": "08.12.2026, 11:21"
+ },
+ {
+  "timestamp": "2026-12-08T10:25:12.918871",
+  "lehrer": "Ost",
+  "datum": "Mittwoch, 09. Dezember 2026",
+  "date_key": "20261209",
+  "changes": [
+   "Std 7 (13:40): für GS09 Fech",
+   "Std 8 (14:25): für GS09 Fech"
+  ],
+  "zeitstempel": "08.12.2026, 11:21"
+ },
+ {
+  "timestamp": "2026-12-08T10:25:12.918871",
+  "lehrer": "Pri",
+  "datum": "Mittwoch, 09. Dezember 2026",
+  "date_key": "20261209",
+  "changes": [
+   "Std 1 (07:40): Ch 9B Kno (für En)",
+   "Std 2 (08:25): Ch 9B Kno (für En)",
+   "Std 5 (11:40): Ma 10B verlegt nach Fr (11.12.) St.1 (Hoh)",
+   "Std 6 (12:25): Ma 10B verlegt nach Fr (11.12.) St.2 (Hoh)",
+   "Std 7 (13:40): GS11 7A-7D,8A-8E fällt aus",
+   "Std 8 (14:25): GS11 7A-7D,8A-8E fällt aus"
+  ],
+  "zeitstempel": "08.12.2026, 11:21"
+ },
+ {
+  "timestamp": "2026-12-08T10:25:12.918871",
+  "lehrer": "Pri",
+  "datum": "Donnerstag, 10. Dezember 2026",
+  "date_key": "20261210",
+  "changes": [
+   "Std 3 (09:40): En 11D,11A-11C,11E selbst. (v), Selbststudium",
+   "Std 4 (10:25): En 11D,11A-11C,11E selbst. (v), Selbststudium",
+   "Std 5 (11:40): En 10B Wag",
+   "Std 6 (12:25): En 10B Wag"
+  ],
+  "zeitstempel": "08.12.2026, 11:21"
+ },
+ {
+  "timestamp": "2026-12-08T10:25:12.918871",
+  "lehrer": "Wag",
+  "datum": "Donnerstag, 10. Dezember 2026",
+  "date_key": "20261210",
+  "changes": [
+   "Std 5 (11:40): für En Pri",
+   "Std 6 (12:25): für En Pri"
+  ],
+  "zeitstempel": "08.12.2026, 11:21"
+ },
+ {
+  "timestamp": "2026-12-08T10:25:12.918871",
+  "lehrer": "Bri",
+  "datum": "Freitag, 11. Dezember 2026",
+  "date_key": "20261211",
+  "changes": [
+   "Std 3 (09:40): für Ge Pri",
+   "Std 4 (10:25): für Ge Pri"
+  ],
+  "zeitstempel": "08.12.2026, 11:21"
+ },
+ {
+  "timestamp": "2026-12-08T10:25:12.918871",
+  "lehrer": "Con",
+  "datum": "Freitag, 11. Dezember 2026",
+  "date_key": "20261211",
+  "changes": [
+   "Std 5 (11:40): für En Pri",
+   "Std 6 (12:25): für En Pri"
+  ],
+  "zeitstempel": "08.12.2026, 11:21"
+ },
+ {
+  "timestamp": "2026-12-08T10:25:12.918871",
+  "lehrer": "Hoh",
+  "datum": "Freitag, 11. Dezember 2026",
+  "date_key": "20261211",
+  "changes": [
+   "Std 1 (07:40): statt Mi (09.12.) St.5 (En Pri)",
+   "Std 2 (08:25): statt Mi (09.12.) St.6 (En Pri)"
+  ],
+  "zeitstempel": "08.12.2026, 11:21"
+ },
+ {
+  "timestamp": "2026-12-08T10:25:12.918871",
+  "lehrer": "Pri",
+  "datum": "Freitag, 11. Dezember 2026",
+  "date_key": "20261211",
+  "changes": [
+   "Std 3 (09:40): Ma 8A Bri (für Ge)",
+   "Std 4 (10:25): Ma 8A Bri (für Ge)",
+   "Std 5 (11:40): IMB 7D Con (für En)",
+   "Std 6 (12:25): IMB 7D Con (für En)"
+  ],
+  "zeitstempel": "08.12.2026, 11:21"
+ },
+ {
+  "timestamp": "2026-12-08T10:25:12.918871",
+  "lehrer": "*",
+  "datum": "Donnerstag, 17. Dezember 2026",
+  "date_key": "20261217",
+  "changes": [
+   "Hinweis: 4. Block: zentraler Nachschreibetermin, Co1"
+  ],
+  "zeitstempel": "08.12.2026, 11:21"
  }
 ]

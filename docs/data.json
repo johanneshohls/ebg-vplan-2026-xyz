@@ -1,7 +1,7 @@
 {
  "schule": "Ernst-Barlach-Gymnasium",
- "generiert": "08.12.2026, 10:20 Uhr",
- "last_changed": "2026-12-08T09:36:00",
+ "generiert": "08.12.2026, 10:25 Uhr",
+ "last_changed": "2026-12-08T11:21:00",
  "lehrer": [
   "Bar",
   "Bes",
@@ -13051,7 +13051,7 @@
     },
     "20261208": {
      "datum": "Dienstag, 08. Dezember 2026",
-     "zeitstempel": "08.12.2026, 09:36",
+     "zeitstempel": "08.12.2026, 11:21",
      "tagesinfo": [
       "2. Block (10.00 - 11.30 Uhr): Jahrgang 7, Webinar zum Thema \"Cybermobbing\""
      ],
@@ -15290,7 +15290,7 @@
     },
     "20261209": {
      "datum": "Mittwoch, 09. Dezember 2026",
-     "zeitstempel": "08.12.2026, 04:23",
+     "zeitstempel": "08.12.2026, 11:21",
      "tagesinfo": [],
      "lehrer": {
       "Bar": {
@@ -15316,6 +15316,22 @@
       },
       "Bes": {
        "entries": [
+        {
+         "stunde": "1",
+         "fach": "Ge",
+         "klasse": "7D",
+         "raum": "005",
+         "info": "für Ge Lie, s. IServ: Aufgaben durch FL erteilt",
+         "geaendert": true
+        },
+        {
+         "stunde": "2",
+         "fach": "Ge",
+         "klasse": "7D",
+         "raum": "005",
+         "info": "für Ge Lie, s. IServ: Aufgaben durch FL erteilt",
+         "geaendert": true
+        },
         {
          "stunde": "3",
          "fach": "ma3",
@@ -15666,6 +15682,22 @@
       "Fech": {
        "entries": [
         {
+         "stunde": "3",
+         "fach": "De",
+         "klasse": "8B",
+         "raum": "008",
+         "info": "für Sk Lie",
+         "geaendert": true
+        },
+        {
+         "stunde": "4",
+         "fach": "De",
+         "klasse": "8B",
+         "raum": "008",
+         "info": "für Sk Lie",
+         "geaendert": true
+        },
+        {
          "stunde": "5",
          "fach": "De",
          "klasse": "9A",
@@ -15683,19 +15715,19 @@
         },
         {
          "stunde": "7",
-         "fach": "GS09",
-         "klasse": "7A-7D,8A-8E",
-         "raum": "001",
-         "info": "",
-         "geaendert": false
+         "fach": "---",
+         "klasse": "",
+         "raum": "",
+         "info": "GS09 7A-7D,8A-8E Ost",
+         "geaendert": true
         },
         {
          "stunde": "8",
-         "fach": "GS09",
-         "klasse": "7A-7D,8A-8E",
-         "raum": "001",
-         "info": "",
-         "geaendert": false
+         "fach": "---",
+         "klasse": "",
+         "raum": "",
+         "info": "GS09 7A-7D,8A-8E Ost",
+         "geaendert": true
         }
        ],
        "aufsichten": [
@@ -16327,6 +16359,22 @@
       "Kno": {
        "entries": [
         {
+         "stunde": "1",
+         "fach": "Ch",
+         "klasse": "9B",
+         "raum": "106",
+         "info": "für En Pri",
+         "geaendert": true
+        },
+        {
+         "stunde": "2",
+         "fach": "Ch",
+         "klasse": "9B",
+         "raum": "106",
+         "info": "für En Pri",
+         "geaendert": true
+        },
+        {
          "stunde": "3",
          "fach": "Ch",
          "klasse": "10B,10C",
@@ -16518,20 +16566,36 @@
          "geaendert": true
         },
         {
+         "stunde": "5",
+         "fach": "Ma",
+         "klasse": "7D",
+         "raum": "005",
+         "info": "für Sk Lie",
+         "geaendert": true
+        },
+        {
+         "stunde": "6",
+         "fach": "Ma",
+         "klasse": "7D",
+         "raum": "005",
+         "info": "für Sk Lie",
+         "geaendert": true
+        },
+        {
          "stunde": "7",
-         "fach": "GS10",
-         "klasse": "7A-7D,8A-8E",
-         "raum": "008",
-         "info": "",
-         "geaendert": false
+         "fach": "---",
+         "klasse": "",
+         "raum": "",
+         "info": "GS10 7A-7D,8A-8E fällt aus",
+         "geaendert": true
         },
         {
          "stunde": "8",
-         "fach": "GS10",
-         "klasse": "7A-7D,8A-8E",
-         "raum": "008",
-         "info": "",
-         "geaendert": false
+         "fach": "---",
+         "klasse": "",
+         "raum": "",
+         "info": "GS10 7A-7D,8A-8E fällt aus",
+         "geaendert": true
         }
        ],
        "aufsichten": [
@@ -16547,67 +16611,67 @@
        "entries": [
         {
          "stunde": "1",
-         "fach": "Ge",
-         "klasse": "7D",
-         "raum": "005",
-         "info": "",
-         "geaendert": false
+         "fach": "---",
+         "klasse": "",
+         "raum": "",
+         "info": "Ge 7D Bes, s. IServ: Aufgaben durch FL erteilt",
+         "geaendert": true
         },
         {
          "stunde": "2",
-         "fach": "Ge",
-         "klasse": "7D",
-         "raum": "005",
-         "info": "",
-         "geaendert": false
+         "fach": "---",
+         "klasse": "",
+         "raum": "",
+         "info": "Ge 7D Bes, s. IServ: Aufgaben durch FL erteilt",
+         "geaendert": true
         },
         {
          "stunde": "3",
-         "fach": "Sk",
-         "klasse": "8B",
-         "raum": "008",
-         "info": "",
-         "geaendert": false
+         "fach": "---",
+         "klasse": "",
+         "raum": "",
+         "info": "De 8B Fech (für Sk)",
+         "geaendert": true
         },
         {
          "stunde": "4",
-         "fach": "Sk",
-         "klasse": "8B",
-         "raum": "008",
-         "info": "",
-         "geaendert": false
+         "fach": "---",
+         "klasse": "",
+         "raum": "",
+         "info": "De 8B Fech (für Sk)",
+         "geaendert": true
         },
         {
          "stunde": "5",
-         "fach": "Sk",
-         "klasse": "7D",
-         "raum": "005",
-         "info": "",
-         "geaendert": false
+         "fach": "---",
+         "klasse": "",
+         "raum": "",
+         "info": "Ma 7D Leu (für Sk)",
+         "geaendert": true
         },
         {
          "stunde": "6",
-         "fach": "Sk",
-         "klasse": "7D",
-         "raum": "005",
-         "info": "",
-         "geaendert": false
+         "fach": "---",
+         "klasse": "",
+         "raum": "",
+         "info": "Ma 7D Leu (für Sk)",
+         "geaendert": true
         },
         {
          "stunde": "7",
-         "fach": "Sk",
-         "klasse": "9A",
-         "raum": "104",
-         "info": "",
-         "geaendert": false
+         "fach": "---",
+         "klasse": "",
+         "raum": "",
+         "info": "Sk 9A selbst. (v), s. IServ: Aufgaben durch FL erteilt; kann zu Hause erledigt werden",
+         "geaendert": true
         },
         {
          "stunde": "8",
-         "fach": "Sk",
-         "klasse": "9A",
-         "raum": "104",
-         "info": "",
-         "geaendert": false
+         "fach": "---",
+         "klasse": "",
+         "raum": "",
+         "info": "Sk 9A selbst. (v), s. IServ: Aufgaben durch FL erteilt; kann zu Hause erledigt werden",
+         "geaendert": true
         }
        ],
        "aufsichten": []
@@ -16781,16 +16845,16 @@
          "fach": "GS09",
          "klasse": "7A-7D,8A-8E",
          "raum": "001",
-         "info": "",
-         "geaendert": false
+         "info": "für GS09 Fech",
+         "geaendert": true
         },
         {
          "stunde": "8",
          "fach": "GS09",
          "klasse": "7A-7D,8A-8E",
          "raum": "001",
-         "info": "",
-         "geaendert": false
+         "info": "für GS09 Fech",
+         "geaendert": true
         }
        ],
        "aufsichten": [
@@ -16810,26 +16874,26 @@
        "entries": [
         {
          "stunde": "1",
-         "fach": "En",
-         "klasse": "9B",
-         "raum": "106",
-         "info": "",
-         "geaendert": false
+         "fach": "---",
+         "klasse": "",
+         "raum": "",
+         "info": "Ch 9B Kno (für En)",
+         "geaendert": true
         },
         {
          "stunde": "2",
-         "fach": "En",
-         "klasse": "9B",
-         "raum": "106",
-         "info": "",
-         "geaendert": false
+         "fach": "---",
+         "klasse": "",
+         "raum": "",
+         "info": "Ch 9B Kno (für En)",
+         "geaendert": true
         },
         {
          "stunde": "5",
          "fach": "---",
          "klasse": "",
          "raum": "",
-         "info": "En 10B verlegt nach Fr (11.12.) St.1",
+         "info": "Ma 10B verlegt nach Fr (11.12.) St.1 (Hoh)",
          "geaendert": true
         },
         {
@@ -16837,24 +16901,24 @@
          "fach": "---",
          "klasse": "",
          "raum": "",
-         "info": "En 10B verlegt nach Fr (11.12.) St.2",
+         "info": "Ma 10B verlegt nach Fr (11.12.) St.2 (Hoh)",
          "geaendert": true
         },
         {
          "stunde": "7",
-         "fach": "GS11",
-         "klasse": "7A-7D,8A-8E",
-         "raum": "002",
-         "info": "",
-         "geaendert": false
+         "fach": "---",
+         "klasse": "",
+         "raum": "",
+         "info": "GS11 7A-7D,8A-8E fällt aus",
+         "geaendert": true
         },
         {
          "stunde": "8",
-         "fach": "GS11",
-         "klasse": "7A-7D,8A-8E",
-         "raum": "002",
-         "info": "",
-         "geaendert": false
+         "fach": "---",
+         "klasse": "",
+         "raum": "",
+         "info": "GS11 7A-7D,8A-8E fällt aus",
+         "geaendert": true
         }
        ],
        "aufsichten": []
@@ -17374,7 +17438,7 @@
     },
     "20261210": {
      "datum": "Donnerstag, 10. Dezember 2026",
-     "zeitstempel": "07.12.2026, 17:31",
+     "zeitstempel": "08.12.2026, 11:21",
      "tagesinfo": [
       "2. Block (10.00 - 11.30 Uhr): Jahrgang 9, Webinar zum Thema \"Cybermobbing\""
      ],
@@ -18972,35 +19036,35 @@
        "entries": [
         {
          "stunde": "3",
-         "fach": "EN2",
-         "klasse": "11D,11A-11C,11E",
-         "raum": "Co3",
-         "info": "",
-         "geaendert": false
+         "fach": "---",
+         "klasse": "",
+         "raum": "",
+         "info": "En 11D,11A-11C,11E selbst. (v), Selbststudium",
+         "geaendert": true
         },
         {
          "stunde": "4",
-         "fach": "EN2",
-         "klasse": "11D,11A-11C,11E",
-         "raum": "Co3",
-         "info": "",
-         "geaendert": false
+         "fach": "---",
+         "klasse": "",
+         "raum": "",
+         "info": "En 11D,11A-11C,11E selbst. (v), Selbststudium",
+         "geaendert": true
         },
         {
          "stunde": "5",
-         "fach": "En",
-         "klasse": "10B",
-         "raum": "006",
-         "info": "",
-         "geaendert": false
+         "fach": "---",
+         "klasse": "",
+         "raum": "",
+         "info": "En 10B Wag",
+         "geaendert": true
         },
         {
          "stunde": "6",
-         "fach": "En",
-         "klasse": "10B",
-         "raum": "006",
-         "info": "",
-         "geaendert": false
+         "fach": "---",
+         "klasse": "",
+         "raum": "",
+         "info": "En 10B Wag",
+         "geaendert": true
         }
        ],
        "aufsichten": []
@@ -19561,6 +19625,22 @@
          "raum": "K09",
          "info": "",
          "geaendert": false
+        },
+        {
+         "stunde": "5",
+         "fach": "En",
+         "klasse": "10B",
+         "raum": "006",
+         "info": "für En Pri",
+         "geaendert": true
+        },
+        {
+         "stunde": "6",
+         "fach": "En",
+         "klasse": "10B",
+         "raum": "006",
+         "info": "für En Pri",
+         "geaendert": true
         }
        ],
        "aufsichten": []
@@ -19590,7 +19670,7 @@
     },
     "20261211": {
      "datum": "Freitag, 11. Dezember 2026",
-     "zeitstempel": "07.12.2026, 17:31",
+     "zeitstempel": "08.12.2026, 11:21",
      "tagesinfo": [],
      "lehrer": {
       "Bar": {
@@ -19873,6 +19953,22 @@
          "raum": "101",
          "info": "",
          "geaendert": false
+        },
+        {
+         "stunde": "3",
+         "fach": "Ma",
+         "klasse": "8A",
+         "raum": "001",
+         "info": "für Ge Pri",
+         "geaendert": true
+        },
+        {
+         "stunde": "4",
+         "fach": "Ma",
+         "klasse": "8A",
+         "raum": "001",
+         "info": "für Ge Pri",
+         "geaendert": true
         }
        ],
        "aufsichten": []
@@ -19894,6 +19990,22 @@
          "raum": "K09",
          "info": "",
          "geaendert": false
+        },
+        {
+         "stunde": "5",
+         "fach": "IMB",
+         "klasse": "7D",
+         "raum": "K10",
+         "info": "für En Pri",
+         "geaendert": true
+        },
+        {
+         "stunde": "6",
+         "fach": "IMB",
+         "klasse": "7D",
+         "raum": "K10",
+         "info": "für En Pri",
+         "geaendert": true
         },
         {
          "stunde": "7",
@@ -20295,7 +20407,24 @@
        ]
       },
       "Hoh": {
-       "entries": [],
+       "entries": [
+        {
+         "stunde": "1",
+         "fach": "Ma",
+         "klasse": "10B",
+         "raum": "K04",
+         "info": "statt Mi (09.12.) St.5 (En Pri)",
+         "geaendert": true
+        },
+        {
+         "stunde": "2",
+         "fach": "Ma",
+         "klasse": "10B",
+         "raum": "K04",
+         "info": "statt Mi (09.12.) St.6 (En Pri)",
+         "geaendert": true
+        }
+       ],
        "aufsichten": []
       },
       "Hol": {
@@ -21100,52 +21229,36 @@
       "Pri": {
        "entries": [
         {
-         "stunde": "1",
-         "fach": "En",
-         "klasse": "10B",
-         "raum": "K04",
-         "info": "En 10B statt Mi (09.12.) St.5",
-         "geaendert": true
-        },
-        {
-         "stunde": "2",
-         "fach": "En",
-         "klasse": "10B",
-         "raum": "K04",
-         "info": "En 10B statt Mi (09.12.) St.6",
-         "geaendert": true
-        },
-        {
          "stunde": "3",
-         "fach": "Ge",
-         "klasse": "8A",
-         "raum": "001",
-         "info": "",
-         "geaendert": false
+         "fach": "---",
+         "klasse": "",
+         "raum": "",
+         "info": "Ma 8A Bri (für Ge)",
+         "geaendert": true
         },
         {
          "stunde": "4",
-         "fach": "Ge",
-         "klasse": "8A",
-         "raum": "001",
-         "info": "",
-         "geaendert": false
+         "fach": "---",
+         "klasse": "",
+         "raum": "",
+         "info": "Ma 8A Bri (für Ge)",
+         "geaendert": true
         },
         {
          "stunde": "5",
-         "fach": "En",
-         "klasse": "7D",
-         "raum": "K07",
-         "info": "",
-         "geaendert": false
+         "fach": "---",
+         "klasse": "",
+         "raum": "",
+         "info": "IMB 7D Con (für En)",
+         "geaendert": true
         },
         {
          "stunde": "6",
-         "fach": "En",
-         "klasse": "7D",
-         "raum": "K07",
-         "info": "",
-         "geaendert": false
+         "fach": "---",
+         "klasse": "",
+         "raum": "",
+         "info": "IMB 7D Con (für En)",
+         "geaendert": true
         }
        ],
        "aufsichten": []
@@ -21640,7 +21753,7 @@
    "tage": {
     "20261214": {
      "datum": "Montag, 14. Dezember 2026",
-     "zeitstempel": "07.12.2026, 17:31",
+     "zeitstempel": "08.12.2026, 11:21",
      "tagesinfo": [
       "Wandertag: 7c, 8c"
      ],
@@ -23859,7 +23972,7 @@
     },
     "20261215": {
      "datum": "Dienstag, 15. Dezember 2026",
-     "zeitstempel": "07.12.2026, 17:31",
+     "zeitstempel": "08.12.2026, 11:21",
      "tagesinfo": [
       "Wandertag: 7a, 7b"
      ],
@@ -26070,7 +26183,7 @@
     },
     "20261216": {
      "datum": "Mittwoch, 16. Dezember 2026",
-     "zeitstempel": "07.12.2026, 17:31",
+     "zeitstempel": "08.12.2026, 11:21",
      "tagesinfo": [
       "Wandertag: 9c"
      ],
@@ -28097,8 +28210,10 @@
     },
     "20261217": {
      "datum": "Donnerstag, 17. Dezember 2026",
-     "zeitstempel": "07.12.2026, 17:49",
-     "tagesinfo": [],
+     "zeitstempel": "08.12.2026, 11:21",
+     "tagesinfo": [
+      "4. Block: zentraler Nachschreibetermin, Co1"
+     ],
      "lehrer": {
       "Bar": {
        "entries": [],
@@ -30314,7 +30429,7 @@
     },
     "20261218": {
      "datum": "Freitag, 18. Dezember 2026",
-     "zeitstempel": "07.12.2026, 17:31",
+     "zeitstempel": "08.12.2026, 11:21",
      "tagesinfo": [],
      "lehrer": {
       "Bar": {
