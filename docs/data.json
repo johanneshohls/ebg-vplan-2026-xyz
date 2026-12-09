@@ -1,6 +1,6 @@
 {
  "schule": "Ernst-Barlach-Gymnasium",
- "generiert": "09.12.2026, 11:00 Uhr",
+ "generiert": "09.12.2026, 11:05 Uhr",
  "last_changed": "2026-12-09T12:00:00",
  "lehrer": [
   "Bar",
@@ -21857,7 +21857,7 @@
    "tage": {
     "20261214": {
      "datum": "Montag, 14. Dezember 2026",
-     "zeitstempel": "09.12.2026, 05:42",
+     "zeitstempel": "09.12.2026, 12:00",
      "tagesinfo": [
       "Wandertag: 7c, 8c"
      ],
@@ -24075,7 +24075,7 @@
     },
     "20261215": {
      "datum": "Dienstag, 15. Dezember 2026",
-     "zeitstempel": "08.12.2026, 11:21",
+     "zeitstempel": "09.12.2026, 12:00",
      "tagesinfo": [
       "Wandertag: 7a, 7b"
      ],
@@ -26286,7 +26286,7 @@
     },
     "20261216": {
      "datum": "Mittwoch, 16. Dezember 2026",
-     "zeitstempel": "08.12.2026, 11:21",
+     "zeitstempel": "09.12.2026, 12:00",
      "tagesinfo": [
       "Wandertag: 9c"
      ],
