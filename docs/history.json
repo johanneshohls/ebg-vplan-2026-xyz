@@ -1,20 +1,5 @@
 [
  {
-  "timestamp": "2026-12-02T10:00:14.880315",
-  "lehrer": "Schil",
-  "datum": "Donnerstag, 03. Dezember 2026",
-  "date_key": "20261203",
-  "changes": [
-   "Std 1 (07:40): De 12A-12D selbst. (v), s. IServ: Aufgaben durch FL erteilt; kann zu Hause erledigt werden",
-   "Std 2 (08:25): De 12A-12D selbst. (v), s. IServ: Aufgaben durch FL erteilt; kann zu Hause erledigt werden",
-   "Std 3 (09:40): De 11A-11E selbst. (v), s. IServ: Aufgaben durch FL erteilt",
-   "Std 4 (10:25): De 11A-11E selbst. (v), s. IServ: Aufgaben durch FL erteilt",
-   "Std 5 (11:40): thea2 11D,11A-11C,11E fällt aus",
-   "Std 6 (12:25): thea2 11D,11A-11C,11E fällt aus"
-  ],
-  "zeitstempel": "02.12.2026, 10:55"
- },
- {
   "timestamp": "2026-12-02T14:00:13.682065",
   "lehrer": "Hun",
   "datum": "Donnerstag, 03. Dezember 2026",
