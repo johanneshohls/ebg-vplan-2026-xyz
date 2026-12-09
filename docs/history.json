@@ -3110,5 +3110,37 @@
    "Planänderung (Details nicht spezifiziert)"
   ],
   "zeitstempel": "09.12.2026, 05:42"
+ },
+ {
+  "timestamp": "2026-12-09T05:55:10.297029",
+  "lehrer": "*",
+  "datum": "Freitag, 11. Dezember 2026",
+  "date_key": "20261211",
+  "changes": [
+   "Hinweis: 3. Block: zentraler Nachschreibetermin, K 07"
+  ],
+  "zeitstempel": "09.12.2026, 06:51"
+ },
+ {
+  "timestamp": "2026-12-09T05:55:10.297029",
+  "lehrer": "Fel",
+  "datum": "Freitag, 11. Dezember 2026",
+  "date_key": "20261211",
+  "changes": [
+   "Std 5 (11:40): Nachschreibetermin",
+   "Std 6 (12:25): Nachschreibetermin"
+  ],
+  "zeitstempel": "09.12.2026, 06:51"
+ },
+ {
+  "timestamp": "2026-12-09T05:55:10.297029",
+  "lehrer": "Kar",
+  "datum": "Freitag, 11. Dezember 2026",
+  "date_key": "20261211",
+  "changes": [
+   "Std 5 (11:40): für Mu Kar, Klassenkonzert",
+   "Std 6 (12:25): für Mu Kar, Klassenkonzert"
+  ],
+  "zeitstempel": "09.12.2026, 06:51"
  }
 ]

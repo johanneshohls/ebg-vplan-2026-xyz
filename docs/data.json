@@ -1,7 +1,7 @@
 {
  "schule": "Ernst-Barlach-Gymnasium",
- "generiert": "09.12.2026, 05:50 Uhr",
- "last_changed": "2026-12-09T05:42:00",
+ "generiert": "09.12.2026, 05:55 Uhr",
+ "last_changed": "2026-12-09T06:51:00",
  "lehrer": [
   "Bar",
   "Bes",
@@ -19686,8 +19686,10 @@
     },
     "20261211": {
      "datum": "Freitag, 11. Dezember 2026",
-     "zeitstempel": "08.12.2026, 16:52",
-     "tagesinfo": [],
+     "zeitstempel": "09.12.2026, 06:51",
+     "tagesinfo": [
+      "3. Block: zentraler Nachschreibetermin, K 07"
+     ],
      "lehrer": {
       "Bar": {
        "entries": [
@@ -20116,7 +20118,7 @@
          "stunde": "5",
          "fach": "En",
          "klasse": "",
-         "raum": "Aula",
+         "raum": "K07",
          "info": "Nachschreibetermin",
          "geaendert": true
         },
@@ -20124,7 +20126,7 @@
          "stunde": "6",
          "fach": "En",
          "klasse": "",
-         "raum": "Aula",
+         "raum": "K07",
          "info": "Nachschreibetermin",
          "geaendert": true
         },
@@ -20738,17 +20740,17 @@
          "stunde": "5",
          "fach": "Mu",
          "klasse": "10C",
-         "raum": "107",
-         "info": "",
-         "geaendert": false
+         "raum": "Aula",
+         "info": "für Mu Kar, Klassenkonzert",
+         "geaendert": true
         },
         {
          "stunde": "6",
          "fach": "Mu",
          "klasse": "10C",
-         "raum": "107",
-         "info": "",
-         "geaendert": false
+         "raum": "Aula",
+         "info": "für Mu Kar, Klassenkonzert",
+         "geaendert": true
         }
        ],
        "aufsichten": []
