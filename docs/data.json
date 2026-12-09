@@ -1,7 +1,7 @@
 {
  "schule": "Ernst-Barlach-Gymnasium",
- "generiert": "09.12.2026, 15:35 Uhr",
- "last_changed": "2026-12-09T12:00:00",
+ "generiert": "09.12.2026, 15:40 Uhr",
+ "last_changed": "2026-12-09T16:39:00",
  "lehrer": [
   "Bar",
   "Bes",
@@ -17454,7 +17454,7 @@
     },
     "20261210": {
      "datum": "Donnerstag, 10. Dezember 2026",
-     "zeitstempel": "09.12.2026, 12:00",
+     "zeitstempel": "09.12.2026, 16:39",
      "tagesinfo": [
       "2. Block (10.00 - 11.30 Uhr): Jahrgang 9, Webinar zum Thema \"Cybermobbing\""
      ],
@@ -17619,7 +17619,7 @@
          "stunde": "1",
          "fach": "Ch",
          "klasse": "7B",
-         "raum": "008",
+         "raum": "K12",
          "info": "Ch 7B statt Mi (09.12.) St.3; ILZ 7B gehalten am Di (08.12.) St.3, Webinar \"Cybermobbing\"; Aula",
          "geaendert": true
         },
@@ -17635,7 +17635,7 @@
          "stunde": "2",
          "fach": "Ch",
          "klasse": "7B",
-         "raum": "008",
+         "raum": "K12",
          "info": "Ch 7B statt Mi (09.12.) St.4; ILZ 7B gehalten am Di (08.12.) St.4, Webinar \"Cybermobbing\"; Aula",
          "geaendert": true
         },
@@ -18636,17 +18636,17 @@
          "stunde": "1",
          "fach": "ILZ",
          "klasse": "8E",
-         "raum": "K12",
-         "info": "",
-         "geaendert": false
+         "raum": "008",
+         "info": "für ILZ Kno, Raumänderung",
+         "geaendert": true
         },
         {
          "stunde": "2",
          "fach": "ILZ",
          "klasse": "8E",
-         "raum": "K12",
-         "info": "",
-         "geaendert": false
+         "raum": "008",
+         "info": "für ILZ Kno, Raumänderung",
+         "geaendert": true
         },
         {
          "stunde": "3",
