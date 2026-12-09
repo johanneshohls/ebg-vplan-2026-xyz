@@ -1,7 +1,7 @@
 {
  "schule": "Ernst-Barlach-Gymnasium",
- "generiert": "09.12.2026, 16:20 Uhr",
- "last_changed": "2026-12-09T16:39:00",
+ "generiert": "09.12.2026, 16:25 Uhr",
+ "last_changed": "2026-12-09T17:20:00",
  "lehrer": [
   "Bar",
   "Bes",
@@ -17454,7 +17454,7 @@
     },
     "20261210": {
      "datum": "Donnerstag, 10. Dezember 2026",
-     "zeitstempel": "09.12.2026, 16:39",
+     "zeitstempel": "09.12.2026, 17:20",
      "tagesinfo": [
       "2. Block (10.00 - 11.30 Uhr): Jahrgang 9, Webinar zum Thema \"Cybermobbing\""
      ],
@@ -18268,17 +18268,17 @@
          "stunde": "5",
          "fach": "Ph",
          "klasse": "8E",
-         "raum": "205",
-         "info": "",
-         "geaendert": false
+         "raum": "002",
+         "info": "für Ph Hoh, Raumänderung",
+         "geaendert": true
         },
         {
          "stunde": "6",
          "fach": "Ph",
          "klasse": "8E",
-         "raum": "205",
-         "info": "",
-         "geaendert": false
+         "raum": "002",
+         "info": "für Ph Hoh, Raumänderung",
+         "geaendert": true
         },
         {
          "stunde": "7",
@@ -18441,7 +18441,7 @@
          "stunde": "5",
          "fach": "Ph",
          "klasse": "8D",
-         "raum": "002",
+         "raum": "205",
          "info": "für De Tuh",
          "geaendert": true
         },
@@ -18449,7 +18449,7 @@
          "stunde": "6",
          "fach": "Ph",
          "klasse": "8D",
-         "raum": "002",
+         "raum": "205",
          "info": "für De Tuh",
          "geaendert": true
         },
