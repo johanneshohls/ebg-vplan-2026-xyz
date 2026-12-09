@@ -1,7 +1,7 @@
 {
  "schule": "Ernst-Barlach-Gymnasium",
- "generiert": "09.12.2026, 04:40 Uhr",
- "last_changed": "2026-12-08T16:52:00",
+ "generiert": "09.12.2026, 04:45 Uhr",
+ "last_changed": "2026-12-09T05:42:00",
  "lehrer": [
   "Bar",
   "Bes",
@@ -21769,7 +21769,7 @@
    "tage": {
     "20261214": {
      "datum": "Montag, 14. Dezember 2026",
-     "zeitstempel": "08.12.2026, 11:21",
+     "zeitstempel": "09.12.2026, 05:42",
      "tagesinfo": [
       "Wandertag: 7c, 8c"
      ],
@@ -22412,6 +22412,22 @@
          "klasse": "",
          "raum": "101",
          "info": "Nachschreibetermin",
+         "geaendert": true
+        },
+        {
+         "stunde": "7",
+         "fach": "SpMä",
+         "klasse": "7C,7D",
+         "raum": "Tu2",
+         "info": "für SpMä Mue",
+         "geaendert": true
+        },
+        {
+         "stunde": "8",
+         "fach": "SpMä",
+         "klasse": "7C,7D",
+         "raum": "Tu2",
+         "info": "für SpMä Mue",
          "geaendert": true
         }
        ],
@@ -23141,7 +23157,7 @@
          "fach": "---",
          "klasse": "",
          "raum": "",
-         "info": "SpMä 7C,7D Zec",
+         "info": "SpMä 7C,7D Hin",
          "geaendert": true
         },
         {
@@ -23149,7 +23165,7 @@
          "fach": "---",
          "klasse": "",
          "raum": "",
-         "info": "SpMä 7C,7D Zec",
+         "info": "SpMä 7C,7D Hin",
          "geaendert": true
         }
        ],
@@ -23964,24 +23980,7 @@
        "aufsichten": []
       },
       "Zec": {
-       "entries": [
-        {
-         "stunde": "7",
-         "fach": "SpMä",
-         "klasse": "7C,7D",
-         "raum": "Tu2",
-         "info": "für SpMä Mue",
-         "geaendert": true
-        },
-        {
-         "stunde": "8",
-         "fach": "SpMä",
-         "klasse": "7C,7D",
-         "raum": "Tu2",
-         "info": "für SpMä Mue",
-         "geaendert": true
-        }
-       ],
+       "entries": [],
        "aufsichten": []
       }
      }

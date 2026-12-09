@@ -3072,5 +3072,43 @@
    "Std 6 (12:25): für Fr Wag"
   ],
   "zeitstempel": "08.12.2026, 16:52"
+ },
+ {
+  "timestamp": "2026-12-09T04:45:10.602597",
+  "lehrer": "Hin",
+  "datum": "Montag, 14. Dezember 2026",
+  "date_key": "20261214",
+  "changes": [
+   "Std 1 (07:40): Nachschreibetermin",
+   "Std 2 (08:25): Nachschreibetermin",
+   "Std 7 (13:40): für SpMä Mue",
+   "Std 8 (14:25): für SpMä Mue"
+  ],
+  "zeitstempel": "09.12.2026, 05:42"
+ },
+ {
+  "timestamp": "2026-12-09T04:45:10.602597",
+  "lehrer": "Mue",
+  "datum": "Montag, 14. Dezember 2026",
+  "date_key": "20261214",
+  "changes": [
+   "Std 1 (07:40): SpJu 7A,7B Her",
+   "Std 2 (08:25): SpJu 7A,7B Her",
+   "Std 5 (11:40): Geo 9D See",
+   "Std 6 (12:25): Geo 9D See",
+   "Std 7 (13:40): SpMä 7C,7D Hin",
+   "Std 8 (14:25): SpMä 7C,7D Hin"
+  ],
+  "zeitstempel": "09.12.2026, 05:42"
+ },
+ {
+  "timestamp": "2026-12-09T04:45:10.602597",
+  "lehrer": "Zec",
+  "datum": "Montag, 14. Dezember 2026",
+  "date_key": "20261214",
+  "changes": [
+   "Planänderung (Details nicht spezifiziert)"
+  ],
+  "zeitstempel": "09.12.2026, 05:42"
  }
 ]
