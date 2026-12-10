@@ -2931,5 +2931,52 @@
    "Std 2 (08:25): Bio 9C statt Fr (18.12.) St.6"
   ],
   "zeitstempel": "10.12.2026, 11:08"
+ },
+ {
+  "timestamp": "2026-12-10T13:20:11.959351",
+  "lehrer": "Bri",
+  "datum": "Dienstag, 15. Dezember 2026",
+  "date_key": "20261215",
+  "changes": [
+   "Std 7 (13:40): Ma 8C fällt aus, s. IServ: Aufgaben durch FL erteilt; kann zu Hause erledigt werden",
+   "Std 8 (14:25): Ma 8C fällt aus, s. IServ: Aufgaben durch FL erteilt; kann zu Hause erledigt werden"
+  ],
+  "zeitstempel": "10.12.2026, 14:18"
+ },
+ {
+  "timestamp": "2026-12-10T13:20:11.959351",
+  "lehrer": "Käc",
+  "datum": "Dienstag, 15. Dezember 2026",
+  "date_key": "20261215",
+  "changes": [
+   "Std 7 (13:40): Ma 8C fällt aus, s. IServ: Aufgaben durch FL erteilt; kann zu Hause erledigt werden",
+   "Std 8 (14:25): Ma 8C fällt aus, s. IServ: Aufgaben durch FL erteilt; kann zu Hause erledigt werden"
+  ],
+  "zeitstempel": "10.12.2026, 14:18"
+ },
+ {
+  "timestamp": "2026-12-10T13:20:11.959351",
+  "lehrer": "Isb",
+  "datum": "Donnerstag, 17. Dezember 2026",
+  "date_key": "20261217",
+  "changes": [
+   "Std 7 (13:40): zentraler Nachreibeterrmin",
+   "Std 8 (14:25): zentraler Nachreibeterrmin"
+  ],
+  "zeitstempel": "10.12.2026, 14:18"
+ },
+ {
+  "timestamp": "2026-12-10T13:20:11.959351",
+  "lehrer": "Puk",
+  "datum": "Donnerstag, 17. Dezember 2026",
+  "date_key": "20261217",
+  "changes": [
+   "Std 3 (09:40): für Span Puk, begleiteter Unterricht: A. Stolzenberg",
+   "Std 5 (11:40): Hausunterricht",
+   "Std 6 (12:25): Hausunterricht",
+   "Std 7 (13:40): zentraler Nachreibeterrmin",
+   "Std 8 (14:25): zentraler Nachreibeterrmin"
+  ],
+  "zeitstempel": "10.12.2026, 14:18"
  }
 ]

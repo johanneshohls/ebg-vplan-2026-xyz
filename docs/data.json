@@ -1,7 +1,7 @@
 {
  "schule": "Ernst-Barlach-Gymnasium",
- "generiert": "10.12.2026, 13:15 Uhr",
- "last_changed": "2026-12-10T11:08:00",
+ "generiert": "10.12.2026, 13:20 Uhr",
+ "last_changed": "2026-12-10T14:18:00",
  "lehrer": [
   "Bar",
   "Bes",
@@ -24106,7 +24106,7 @@
     },
     "20261215": {
      "datum": "Dienstag, 15. Dezember 2026",
-     "zeitstempel": "10.12.2026, 07:33",
+     "zeitstempel": "10.12.2026, 14:18",
      "tagesinfo": [
       "Wandertag: 7a, 7b"
      ],
@@ -24474,18 +24474,18 @@
         },
         {
          "stunde": "7",
-         "fach": "Ma",
-         "klasse": "8C",
-         "raum": "101",
-         "info": "für Ma Käc",
+         "fach": "---",
+         "klasse": "",
+         "raum": "",
+         "info": "Ma 8C fällt aus, s. IServ: Aufgaben durch FL erteilt; kann zu Hause erledigt werden",
          "geaendert": true
         },
         {
          "stunde": "8",
-         "fach": "Ma",
-         "klasse": "8C",
-         "raum": "101",
-         "info": "für Ma Käc",
+         "fach": "---",
+         "klasse": "",
+         "raum": "",
+         "info": "Ma 8C fällt aus, s. IServ: Aufgaben durch FL erteilt; kann zu Hause erledigt werden",
          "geaendert": true
         }
        ],
@@ -25130,7 +25130,7 @@
          "fach": "---",
          "klasse": "",
          "raum": "",
-         "info": "Ma 8C Bri",
+         "info": "Ma 8C fällt aus, s. IServ: Aufgaben durch FL erteilt; kann zu Hause erledigt werden",
          "geaendert": true
         },
         {
@@ -25138,7 +25138,7 @@
          "fach": "---",
          "klasse": "",
          "raum": "",
-         "info": "Ma 8C Bri",
+         "info": "Ma 8C fällt aus, s. IServ: Aufgaben durch FL erteilt; kann zu Hause erledigt werden",
          "geaendert": true
         }
        ],
@@ -28344,7 +28344,7 @@
     },
     "20261217": {
      "datum": "Donnerstag, 17. Dezember 2026",
-     "zeitstempel": "10.12.2026, 07:33",
+     "zeitstempel": "10.12.2026, 14:18",
      "tagesinfo": [
       "4. Block: zentraler Nachschreibetermin, Co1"
      ],
@@ -29366,6 +29366,22 @@
          "raum": "002",
          "info": "",
          "geaendert": false
+        },
+        {
+         "stunde": "7",
+         "fach": "Span",
+         "klasse": "",
+         "raum": "Aula",
+         "info": "zentraler Nachreibeterrmin",
+         "geaendert": true
+        },
+        {
+         "stunde": "8",
+         "fach": "Span",
+         "klasse": "",
+         "raum": "Aula",
+         "info": "zentraler Nachreibeterrmin",
+         "geaendert": true
         }
        ],
        "aufsichten": []
@@ -30025,7 +30041,7 @@
          "stunde": "7",
          "fach": "Span",
          "klasse": "",
-         "raum": "Co1",
+         "raum": "Aula",
          "info": "zentraler Nachreibeterrmin",
          "geaendert": true
         },
@@ -30033,7 +30049,7 @@
          "stunde": "8",
          "fach": "Span",
          "klasse": "",
-         "raum": "Co1",
+         "raum": "Aula",
          "info": "zentraler Nachreibeterrmin",
          "geaendert": true
         }
