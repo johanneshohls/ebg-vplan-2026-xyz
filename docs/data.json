@@ -1,7 +1,7 @@
 {
  "schule": "Ernst-Barlach-Gymnasium",
- "generiert": "10.12.2026, 06:25 Uhr",
- "last_changed": "2026-12-09T17:20:00",
+ "generiert": "10.12.2026, 06:30 Uhr",
+ "last_changed": "2026-12-10T07:26:00",
  "lehrer": [
   "Bar",
   "Bes",
@@ -24075,7 +24075,7 @@
     },
     "20261215": {
      "datum": "Dienstag, 15. Dezember 2026",
-     "zeitstempel": "09.12.2026, 12:00",
+     "zeitstempel": "10.12.2026, 07:26",
      "tagesinfo": [
       "Wandertag: 7a, 7b"
      ],
@@ -24332,17 +24332,17 @@
          "stunde": "5",
          "fach": "sp1",
          "klasse": "12A-12D",
-         "raum": "Tu1",
-         "info": "",
-         "geaendert": false
+         "raum": "008",
+         "info": "für Sp Bod, Klausur",
+         "geaendert": true
         },
         {
          "stunde": "6",
          "fach": "sp1",
          "klasse": "12A-12D",
-         "raum": "Tu1",
-         "info": "",
-         "geaendert": false
+         "raum": "008",
+         "info": "für Sp Bod, Klausur",
+         "geaendert": true
         }
        ],
        "aufsichten": []
