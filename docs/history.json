@@ -1,27 +1,5 @@
 [
  {
-  "timestamp": "2026-12-03T12:25:10.740871",
-  "lehrer": "Bes",
-  "datum": "Freitag, 11. Dezember 2026",
-  "date_key": "20261211",
-  "changes": [
-   "Std 1 (07:40): für Ma Bes, Raumänderung",
-   "Std 2 (08:25): für Ma Bes, Raumänderung"
-  ],
-  "zeitstempel": "03.12.2026, 13:21"
- },
- {
-  "timestamp": "2026-12-03T12:25:10.740871",
-  "lehrer": "Tuh",
-  "datum": "Freitag, 11. Dezember 2026",
-  "date_key": "20261211",
-  "changes": [
-   "Std 1 (07:40): für ILZ Tuh, Raumänderung",
-   "Std 2 (08:25): für ILZ Tuh, Raumänderung"
-  ],
-  "zeitstempel": "03.12.2026, 13:21"
- },
- {
   "timestamp": "2026-12-03T14:20:29.813674",
   "lehrer": "Her",
   "datum": "Dienstag, 08. Dezember 2026",
