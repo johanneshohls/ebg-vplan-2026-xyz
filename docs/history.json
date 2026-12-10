@@ -1,18 +1,5 @@
 [
  {
-  "timestamp": "2026-12-03T05:30:14.866975",
-  "lehrer": "Bri",
-  "datum": "Donnerstag, 03. Dezember 2026",
-  "date_key": "20261203",
-  "changes": [
-   "Std 1 (07:40): Ma 11D,11A-11C,11E selbst. (v), s. IServ: Aufgaben durch FL erteilt; kann zu Hause erledigt werden",
-   "Std 2 (08:25): Ma 11D,11A-11C,11E selbst. (v), s. IServ: Aufgaben durch FL erteilt; kann zu Hause erledigt werden",
-   "Std 3 (09:40): Ma 11D,11A-11C,11E selbst. (v), s. IServ: Aufgaben durch FL erteilt",
-   "Std 4 (10:25): Ma 11D,11A-11C,11E selbst. (v), s. IServ: Aufgaben durch FL erteilt"
-  ],
-  "zeitstempel": "03.12.2026, 06:28"
- },
- {
   "timestamp": "2026-12-03T11:40:13.517444",
   "lehrer": "Bar",
   "datum": "Donnerstag, 03. Dezember 2026",
