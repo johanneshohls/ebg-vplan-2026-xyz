@@ -2978,5 +2978,15 @@
    "Std 8 (14:25): zentraler Nachreibeterrmin"
   ],
   "zeitstempel": "10.12.2026, 14:18"
+ },
+ {
+  "timestamp": "2026-12-10T13:30:13.284191",
+  "lehrer": "*",
+  "datum": "Donnerstag, 17. Dezember 2026",
+  "date_key": "20261217",
+  "changes": [
+   "Hinweis: 4. Block: zentraler Nachschreibetermin, Aula"
+  ],
+  "zeitstempel": "10.12.2026, 14:29"
  }
 ]

@@ -1,7 +1,7 @@
 {
  "schule": "Ernst-Barlach-Gymnasium",
- "generiert": "10.12.2026, 13:25 Uhr",
- "last_changed": "2026-12-10T14:18:00",
+ "generiert": "10.12.2026, 13:30 Uhr",
+ "last_changed": "2026-12-10T14:29:00",
  "lehrer": [
   "Bar",
   "Bes",
@@ -28344,9 +28344,9 @@
     },
     "20261217": {
      "datum": "Donnerstag, 17. Dezember 2026",
-     "zeitstempel": "10.12.2026, 14:18",
+     "zeitstempel": "10.12.2026, 14:29",
      "tagesinfo": [
-      "4. Block: zentraler Nachschreibetermin, Co1"
+      "4. Block: zentraler Nachschreibetermin, Aula"
      ],
      "lehrer": {
       "Bar": {
