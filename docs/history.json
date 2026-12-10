@@ -3089,5 +3089,16 @@
    "Std 6 (12:25): Bio 9C gehalten am Mo (14.12.) St.2"
   ],
   "zeitstempel": "10.12.2026, 07:33"
+ },
+ {
+  "timestamp": "2026-12-10T10:10:10.070629",
+  "lehrer": "Pel",
+  "datum": "Montag, 14. Dezember 2026",
+  "date_key": "20261214",
+  "changes": [
+   "Std 1 (07:40): Bio 9C statt Fr (18.12.) St.5",
+   "Std 2 (08:25): Bio 9C statt Fr (18.12.) St.6"
+  ],
+  "zeitstempel": "10.12.2026, 11:08"
  }
 ]

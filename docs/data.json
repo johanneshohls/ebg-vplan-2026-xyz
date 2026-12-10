@@ -1,7 +1,7 @@
 {
  "schule": "Ernst-Barlach-Gymnasium",
- "generiert": "10.12.2026, 10:05 Uhr",
- "last_changed": "2026-12-10T08:56:00",
+ "generiert": "10.12.2026, 10:10 Uhr",
+ "last_changed": "2026-12-10T11:08:00",
  "lehrer": [
   "Bar",
   "Bes",
@@ -21864,7 +21864,7 @@
    "tage": {
     "20261214": {
      "datum": "Montag, 14. Dezember 2026",
-     "zeitstempel": "10.12.2026, 07:33",
+     "zeitstempel": "10.12.2026, 11:08",
      "tagesinfo": [
       "Wandertag: 7c, 8c"
      ],
@@ -22168,7 +22168,14 @@
          "geaendert": false
         }
        ],
-       "aufsichten": []
+       "aufsichten": [
+        {
+         "vor_stunde": "3",
+         "uhrzeit": "09:10",
+         "ort": "Haus, WCs, Caféteria",
+         "info": "für OLop"
+        }
+       ]
       },
       "Con": {
        "entries": [],
@@ -23317,7 +23324,7 @@
          "vor_stunde": "3",
          "uhrzeit": "09:10",
          "ort": "Haus, WCs, Caféteria",
-         "info": ""
+         "info": "entfällt, V: Bri"
         }
        ]
       },
@@ -23380,7 +23387,7 @@
          "stunde": "1",
          "fach": "Bio",
          "klasse": "9C",
-         "raum": "K12",
+         "raum": "201",
          "info": "Bio 9C statt Fr (18.12.) St.5",
          "geaendert": true
         },
@@ -23388,7 +23395,7 @@
          "stunde": "2",
          "fach": "Bio",
          "klasse": "9C",
-         "raum": "K12",
+         "raum": "201",
          "info": "Bio 9C statt Fr (18.12.) St.6",
          "geaendert": true
         }
