@@ -1,7 +1,7 @@
 {
  "schule": "Ernst-Barlach-Gymnasium",
- "generiert": "10.12.2026, 07:55 Uhr",
- "last_changed": "2026-12-10T07:33:00",
+ "generiert": "10.12.2026, 08:00 Uhr",
+ "last_changed": "2026-12-10T08:56:00",
  "lehrer": [
   "Bar",
   "Bes",
@@ -17454,7 +17454,7 @@
     },
     "20261210": {
      "datum": "Donnerstag, 10. Dezember 2026",
-     "zeitstempel": "10.12.2026, 07:33",
+     "zeitstempel": "10.12.2026, 08:56",
      "tagesinfo": [
       "2. Block (10.00 - 11.30 Uhr): Jahrgang 9, Webinar zum Thema \"Cybermobbing\""
      ],
@@ -19031,7 +19031,7 @@
          "vor_stunde": "5",
          "uhrzeit": "11:10",
          "ort": "Hof1, WCs, Container",
-         "info": ""
+         "info": "entfällt, V: Pel"
         }
        ]
       },
@@ -19070,7 +19070,14 @@
          "geaendert": true
         }
        ],
-       "aufsichten": []
+       "aufsichten": [
+        {
+         "vor_stunde": "5",
+         "uhrzeit": "11:10",
+         "ort": "Hof1, WCs, Container",
+         "info": "für Ost"
+        }
+       ]
       },
       "Pri": {
        "entries": [
