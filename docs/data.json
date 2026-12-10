@@ -1,7 +1,7 @@
 {
  "schule": "Ernst-Barlach-Gymnasium",
- "generiert": "10.12.2026, 06:30 Uhr",
- "last_changed": "2026-12-10T07:26:00",
+ "generiert": "10.12.2026, 06:35 Uhr",
+ "last_changed": "2026-12-10T07:33:00",
  "lehrer": [
   "Bar",
   "Bes",
@@ -17454,7 +17454,7 @@
     },
     "20261210": {
      "datum": "Donnerstag, 10. Dezember 2026",
-     "zeitstempel": "09.12.2026, 17:20",
+     "zeitstempel": "10.12.2026, 07:33",
      "tagesinfo": [
       "2. Block (10.00 - 11.30 Uhr): Jahrgang 9, Webinar zum Thema \"Cybermobbing\""
      ],
@@ -19701,7 +19701,7 @@
     },
     "20261211": {
      "datum": "Freitag, 11. Dezember 2026",
-     "zeitstempel": "09.12.2026, 12:00",
+     "zeitstempel": "10.12.2026, 07:33",
      "tagesinfo": [
       "3. Block: zentraler Nachschreibetermin, K 07"
      ],
@@ -21857,7 +21857,7 @@
    "tage": {
     "20261214": {
      "datum": "Montag, 14. Dezember 2026",
-     "zeitstempel": "09.12.2026, 12:00",
+     "zeitstempel": "10.12.2026, 07:33",
      "tagesinfo": [
       "Wandertag: 7c, 8c"
      ],
@@ -23274,19 +23274,19 @@
        "entries": [
         {
          "stunde": "1",
-         "fach": "Span",
-         "klasse": "9C",
-         "raum": "007",
-         "info": "",
-         "geaendert": false
+         "fach": "---",
+         "klasse": "",
+         "raum": "",
+         "info": "Span 9C verlegt nach Fr (18.12.) St.5",
+         "geaendert": true
         },
         {
          "stunde": "2",
-         "fach": "Span",
-         "klasse": "9C",
-         "raum": "007",
-         "info": "",
-         "geaendert": false
+         "fach": "---",
+         "klasse": "",
+         "raum": "",
+         "info": "Span 9C verlegt nach Fr (18.12.) St.6",
+         "geaendert": true
         },
         {
          "stunde": "3",
@@ -23368,7 +23368,24 @@
        "aufsichten": []
       },
       "Pel": {
-       "entries": [],
+       "entries": [
+        {
+         "stunde": "1",
+         "fach": "Bio",
+         "klasse": "9C",
+         "raum": "K12",
+         "info": "Bio 9C statt Fr (18.12.) St.5",
+         "geaendert": true
+        },
+        {
+         "stunde": "2",
+         "fach": "Bio",
+         "klasse": "9C",
+         "raum": "K12",
+         "info": "Bio 9C statt Fr (18.12.) St.6",
+         "geaendert": true
+        }
+       ],
        "aufsichten": []
       },
       "Pri": {
@@ -24075,7 +24092,7 @@
     },
     "20261215": {
      "datum": "Dienstag, 15. Dezember 2026",
-     "zeitstempel": "10.12.2026, 07:26",
+     "zeitstempel": "10.12.2026, 07:33",
      "tagesinfo": [
       "Wandertag: 7a, 7b"
      ],
@@ -26286,7 +26303,7 @@
     },
     "20261216": {
      "datum": "Mittwoch, 16. Dezember 2026",
-     "zeitstempel": "09.12.2026, 12:00",
+     "zeitstempel": "10.12.2026, 07:33",
      "tagesinfo": [
       "Wandertag: 9c"
      ],
@@ -28313,7 +28330,7 @@
     },
     "20261217": {
      "datum": "Donnerstag, 17. Dezember 2026",
-     "zeitstempel": "09.12.2026, 12:00",
+     "zeitstempel": "10.12.2026, 07:33",
      "tagesinfo": [
       "4. Block: zentraler Nachschreibetermin, Co1"
      ],
@@ -30532,7 +30549,7 @@
     },
     "20261218": {
      "datum": "Freitag, 18. Dezember 2026",
-     "zeitstempel": "08.12.2026, 11:41",
+     "zeitstempel": "10.12.2026, 07:33",
      "tagesinfo": [],
      "lehrer": {
       "Bar": {
@@ -32202,6 +32219,22 @@
          "raum": "007",
          "info": "",
          "geaendert": false
+        },
+        {
+         "stunde": "5",
+         "fach": "Span",
+         "klasse": "9C",
+         "raum": "007",
+         "info": "Span 9C statt Mo (14.12.) St.1",
+         "geaendert": true
+        },
+        {
+         "stunde": "6",
+         "fach": "Span",
+         "klasse": "9C",
+         "raum": "007",
+         "info": "Span 9C statt Mo (14.12.) St.2",
+         "geaendert": true
         }
        ],
        "aufsichten": []
@@ -32295,19 +32328,19 @@
         },
         {
          "stunde": "5",
-         "fach": "Bio",
-         "klasse": "9C",
-         "raum": "204",
-         "info": "",
-         "geaendert": false
+         "fach": "---",
+         "klasse": "",
+         "raum": "",
+         "info": "Bio 9C gehalten am Mo (14.12.) St.1",
+         "geaendert": true
         },
         {
          "stunde": "6",
-         "fach": "Bio",
-         "klasse": "9C",
-         "raum": "204",
-         "info": "",
-         "geaendert": false
+         "fach": "---",
+         "klasse": "",
+         "raum": "",
+         "info": "Bio 9C gehalten am Mo (14.12.) St.2",
+         "geaendert": true
         }
        ],
        "aufsichten": []
