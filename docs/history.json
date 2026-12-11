@@ -2884,5 +2884,40 @@
    "Std 8 (14:25): ILZ 10A verlegt nach St.2"
   ],
   "zeitstempel": "11.12.2026, 07:35"
+ },
+ {
+  "timestamp": "2026-12-11T12:25:12.006605",
+  "lehrer": "*",
+  "datum": "Montag, 14. Dezember 2026",
+  "date_key": "20261214",
+  "changes": [
+   "Hinweis: Wandertag: 7c, 8c",
+   "Hinweis: 4. Block: zentraler Nachschreibetermin; R 007"
+  ],
+  "zeitstempel": "11.12.2026, 13:21"
+ },
+ {
+  "timestamp": "2026-12-11T12:25:12.006605",
+  "lehrer": "Gor",
+  "datum": "Montag, 14. Dezember 2026",
+  "date_key": "20261214",
+  "changes": [
+   "Std 3 (09:40): für Sk Gor, Raumänderung",
+   "Std 4 (10:25): für Sk Gor, Raumänderung"
+  ],
+  "zeitstempel": "11.12.2026, 13:21"
+ },
+ {
+  "timestamp": "2026-12-11T12:25:12.006605",
+  "lehrer": "Mar",
+  "datum": "Montag, 14. Dezember 2026",
+  "date_key": "20261214",
+  "changes": [
+   "Std 1 (07:40): En 8C fällt aus",
+   "Std 2 (08:25): En 8C fällt aus",
+   "Std 7 (13:40): zentraler Nachreibeterrmin",
+   "Std 8 (14:25): zentraler Nachreibeterrmin"
+  ],
+  "zeitstempel": "11.12.2026, 13:21"
  }
 ]
