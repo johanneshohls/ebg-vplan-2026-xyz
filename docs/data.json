@@ -1,7 +1,7 @@
 {
  "schule": "Ernst-Barlach-Gymnasium",
- "generiert": "11.12.2026, 06:30 Uhr",
- "last_changed": "2026-12-10T19:11:00",
+ "generiert": "11.12.2026, 06:35 Uhr",
+ "last_changed": "2026-12-11T07:35:00",
  "lehrer": [
   "Bar",
   "Bes",
@@ -19708,7 +19708,7 @@
     },
     "20261211": {
      "datum": "Freitag, 11. Dezember 2026",
-     "zeitstempel": "10.12.2026, 07:33",
+     "zeitstempel": "11.12.2026, 07:35",
      "tagesinfo": [
       "3. Block: zentraler Nachschreibetermin, K 07"
      ],
@@ -21777,7 +21777,7 @@
          "stunde": "1",
          "fach": "ILZ",
          "klasse": "10A",
-         "raum": "K07",
+         "raum": "K10",
          "info": "ILZ 10A verlegt von St.7",
          "geaendert": true
         },
@@ -21785,7 +21785,7 @@
          "stunde": "2",
          "fach": "ILZ",
          "klasse": "10A",
-         "raum": "K07",
+         "raum": "K10",
          "info": "ILZ 10A verlegt von St.8",
          "geaendert": true
         },

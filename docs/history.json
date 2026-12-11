@@ -1,28 +1,5 @@
 [
  {
-  "timestamp": "2026-12-04T06:35:10.639179",
-  "lehrer": "Puk",
-  "datum": "Montag, 07. Dezember 2026",
-  "date_key": "20261207",
-  "changes": [
-   "Std 1 (07:40): für Span Puk, begleiteter Unrterricht: A,. Stolz",
-   "Std 3 (09:40): für Geo Mue",
-   "Std 4 (10:25): für Geo Mue"
-  ],
-  "zeitstempel": "04.12.2026, 07:34"
- },
- {
-  "timestamp": "2026-12-04T06:35:10.639179",
-  "lehrer": "Sto",
-  "datum": "Montag, 07. Dezember 2026",
-  "date_key": "20261207",
-  "changes": [
-   "Std 1 (07:40): Begleiteter Unterricht",
-   "Std 2 (08:25): Begleiteter Unterricht"
-  ],
-  "zeitstempel": "04.12.2026, 07:34"
- },
- {
   "timestamp": "2026-12-04T08:00:12.020804",
   "lehrer": "Hol",
   "datum": "Freitag, 11. Dezember 2026",
@@ -2949,5 +2926,21 @@
    "Std 4 (10:25): Gespräch"
   ],
   "zeitstempel": "10.12.2026, 19:11"
+ },
+ {
+  "timestamp": "2026-12-11T06:35:11.876382",
+  "lehrer": "Wag",
+  "datum": "Freitag, 11. Dezember 2026",
+  "date_key": "20261211",
+  "changes": [
+   "Std 1 (07:40): ILZ 10A verlegt von St.7",
+   "Std 2 (08:25): ILZ 10A verlegt von St.8",
+   "Std 5 (11:40): für Fr Wag, Hositation: Herr Pohla",
+   "Std 6 (12:25): Fr 10A Käc",
+   "Std 6 (12:25): Auswertung; Fr 10A Käc",
+   "Std 7 (13:40): ILZ 10A verlegt nach St.1",
+   "Std 8 (14:25): ILZ 10A verlegt nach St.2"
+  ],
+  "zeitstempel": "11.12.2026, 07:35"
  }
 ]
