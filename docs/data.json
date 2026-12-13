@@ -1,7 +1,7 @@
 {
  "schule": "Ernst-Barlach-Gymnasium",
- "generiert": "13.12.2026, 16:20 Uhr",
- "last_changed": "2026-12-13T11:58:00",
+ "generiert": "13.12.2026, 16:25 Uhr",
+ "last_changed": "2026-12-13T17:23:00",
  "lehrer": [
   "Bar",
   "Bes",
@@ -21864,7 +21864,7 @@
    "tage": {
     "20261214": {
      "datum": "Montag, 14. Dezember 2026",
-     "zeitstempel": "13.12.2026, 11:58",
+     "zeitstempel": "13.12.2026, 17:23",
      "tagesinfo": [
       "Wandertag: 7c, 8c",
       "4. Block: zentraler Nachschreibetermin; R 007"
@@ -23391,17 +23391,17 @@
          "stunde": "5",
          "fach": "De",
          "klasse": "9B",
-         "raum": "106",
-         "info": "",
-         "geaendert": false
+         "raum": "201",
+         "info": "für De Ost, Raumänderung",
+         "geaendert": true
         },
         {
          "stunde": "6",
          "fach": "De",
          "klasse": "9B",
-         "raum": "106",
-         "info": "",
-         "geaendert": false
+         "raum": "201",
+         "info": "für De Ost, Raumänderung",
+         "geaendert": true
         },
         {
          "stunde": "7",
