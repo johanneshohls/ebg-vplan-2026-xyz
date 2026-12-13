@@ -1,16 +1,5 @@
 [
  {
-  "timestamp": "2026-12-06T18:05:10.307396",
-  "lehrer": "Pri",
-  "datum": "Montag, 07. Dezember 2026",
-  "date_key": "20261207",
-  "changes": [
-   "Std 7 (13:40): Ge 8E fällt aus",
-   "Std 8 (14:25): Ge 8E fällt aus"
-  ],
-  "zeitstempel": "06.12.2026, 19:04"
- },
- {
   "timestamp": "2026-12-07T07:50:20.148409",
   "lehrer": "Köh",
   "datum": "Dienstag, 08. Dezember 2026",
