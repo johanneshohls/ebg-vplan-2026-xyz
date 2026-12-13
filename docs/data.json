@@ -1,7 +1,7 @@
 {
  "schule": "Ernst-Barlach-Gymnasium",
- "generiert": "13.12.2026, 10:55 Uhr",
- "last_changed": "2026-12-13T09:56:00",
+ "generiert": "13.12.2026, 11:00 Uhr",
+ "last_changed": "2026-12-13T11:58:00",
  "lehrer": [
   "Bar",
   "Bes",
@@ -21864,7 +21864,7 @@
    "tage": {
     "20261214": {
      "datum": "Montag, 14. Dezember 2026",
-     "zeitstempel": "13.12.2026, 09:56",
+     "zeitstempel": "13.12.2026, 11:58",
      "tagesinfo": [
       "Wandertag: 7c, 8c",
       "4. Block: zentraler Nachschreibetermin; R 007"
@@ -21923,6 +21923,22 @@
          "klasse": "10C",
          "raum": "Aula",
          "info": "für Ma Bes, Raumänderung",
+         "geaendert": true
+        },
+        {
+         "stunde": "3",
+         "fach": "Ph",
+         "klasse": "10C",
+         "raum": "201",
+         "info": "für En Hol",
+         "geaendert": true
+        },
+        {
+         "stunde": "4",
+         "fach": "Ph",
+         "klasse": "10C",
+         "raum": "201",
+         "info": "für En Hol",
          "geaendert": true
         },
         {
@@ -22605,51 +22621,51 @@
        "entries": [
         {
          "stunde": "3",
-         "fach": "En",
-         "klasse": "10C",
-         "raum": "005",
-         "info": "",
-         "geaendert": false
+         "fach": "---",
+         "klasse": "",
+         "raum": "",
+         "info": "Ph 10C Bes (für En)",
+         "geaendert": true
         },
         {
          "stunde": "4",
-         "fach": "En",
-         "klasse": "10C",
-         "raum": "005",
-         "info": "",
-         "geaendert": false
+         "fach": "---",
+         "klasse": "",
+         "raum": "",
+         "info": "Ph 10C Bes (für En)",
+         "geaendert": true
         },
         {
          "stunde": "5",
-         "fach": "EN2",
-         "klasse": "12A-12D",
-         "raum": "007",
-         "info": "",
-         "geaendert": false
+         "fach": "---",
+         "klasse": "",
+         "raum": "",
+         "info": "En 12A-12D selbst. (v), Wiederholung des U-Stoffes der letzten Stunden ",
+         "geaendert": true
         },
         {
          "stunde": "6",
-         "fach": "EN2",
-         "klasse": "12A-12D",
-         "raum": "007",
-         "info": "",
-         "geaendert": false
+         "fach": "---",
+         "klasse": "",
+         "raum": "",
+         "info": "En 12A-12D selbst. (v), Wiederholung des U-Stoffes der letzten Stunden ",
+         "geaendert": true
         },
         {
          "stunde": "7",
-         "fach": "fr1",
-         "klasse": "11D,11A-11C,11E",
-         "raum": "005",
-         "info": "",
-         "geaendert": false
+         "fach": "---",
+         "klasse": "",
+         "raum": "",
+         "info": "Fr 11D,11A-11C,11E selbst. (v), Selbststudium; kann zu Hause erledigt werden",
+         "geaendert": true
         },
         {
          "stunde": "8",
-         "fach": "fr1",
-         "klasse": "11D,11A-11C,11E",
-         "raum": "005",
-         "info": "",
-         "geaendert": false
+         "fach": "---",
+         "klasse": "",
+         "raum": "",
+         "info": "Fr 11D,11A-11C,11E selbst. (v), Selbststudium; kann zu Hause erledigt werden",
+         "geaendert": true
         }
        ],
        "aufsichten": []

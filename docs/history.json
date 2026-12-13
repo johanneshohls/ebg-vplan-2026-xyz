@@ -1691,5 +1691,33 @@
    "Std 8 (14:25): für Ge Isb"
   ],
   "zeitstempel": "13.12.2026, 09:56"
+ },
+ {
+  "timestamp": "2026-12-13T11:00:09.992325",
+  "lehrer": "Bes",
+  "datum": "Montag, 14. Dezember 2026",
+  "date_key": "20261214",
+  "changes": [
+   "Std 1 (07:40): für Ma Bes, Raumänderung",
+   "Std 2 (08:25): für Ma Bes, Raumänderung",
+   "Std 3 (09:40): für En Hol",
+   "Std 4 (10:25): für En Hol"
+  ],
+  "zeitstempel": "13.12.2026, 11:58"
+ },
+ {
+  "timestamp": "2026-12-13T11:00:09.992325",
+  "lehrer": "Hol",
+  "datum": "Montag, 14. Dezember 2026",
+  "date_key": "20261214",
+  "changes": [
+   "Std 3 (09:40): Ph 10C Bes (für En)",
+   "Std 4 (10:25): Ph 10C Bes (für En)",
+   "Std 5 (11:40): En 12A-12D selbst. (v), Wiederholung des U-Stoffes der letzten Stunden",
+   "Std 6 (12:25): En 12A-12D selbst. (v), Wiederholung des U-Stoffes der letzten Stunden",
+   "Std 7 (13:40): Fr 11D,11A-11C,11E selbst. (v), Selbststudium; kann zu Hause erledigt werden",
+   "Std 8 (14:25): Fr 11D,11A-11C,11E selbst. (v), Selbststudium; kann zu Hause erledigt werden"
+  ],
+  "zeitstempel": "13.12.2026, 11:58"
  }
 ]
