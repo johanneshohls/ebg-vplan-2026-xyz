@@ -1,7 +1,7 @@
 {
  "schule": "Ernst-Barlach-Gymnasium",
- "generiert": "13.12.2026, 08:55 Uhr",
- "last_changed": "2026-12-11T13:21:00",
+ "generiert": "13.12.2026, 09:00 Uhr",
+ "last_changed": "2026-12-13T09:56:00",
  "lehrer": [
   "Bar",
   "Bes",
@@ -21864,7 +21864,7 @@
    "tage": {
     "20261214": {
      "datum": "Montag, 14. Dezember 2026",
-     "zeitstempel": "11.12.2026, 13:21",
+     "zeitstempel": "13.12.2026, 09:56",
      "tagesinfo": [
       "Wandertag: 7c, 8c",
       "4. Block: zentraler Nachschreibetermin; R 007"
@@ -22330,51 +22330,51 @@
        "entries": [
         {
          "stunde": "3",
-         "fach": "sk1",
-         "klasse": "11A-11E",
-         "raum": "102",
-         "info": "für Sk Gor, Raumänderung",
+         "fach": "---",
+         "klasse": "",
+         "raum": "",
+         "info": "Sk 11D,11A-11C,11E selbst. (v), Selbststudium",
          "geaendert": true
         },
         {
          "stunde": "4",
-         "fach": "sk1",
-         "klasse": "11A-11E",
-         "raum": "102",
-         "info": "für Sk Gor, Raumänderung",
+         "fach": "---",
+         "klasse": "",
+         "raum": "",
+         "info": "Sk 11D,11A-11C,11E selbst. (v), Selbststudium",
          "geaendert": true
         },
         {
          "stunde": "5",
-         "fach": "GE2",
-         "klasse": "12A-12D",
-         "raum": "104",
-         "info": "",
-         "geaendert": false
+         "fach": "---",
+         "klasse": "",
+         "raum": "",
+         "info": "Ge 12A-12D selbst. (v), Selbststudium",
+         "geaendert": true
         },
         {
          "stunde": "6",
-         "fach": "GE2",
-         "klasse": "12A-12D",
-         "raum": "104",
-         "info": "",
-         "geaendert": false
+         "fach": "---",
+         "klasse": "",
+         "raum": "",
+         "info": "Ge 12A-12D selbst. (v), Selbststudium",
+         "geaendert": true
         },
         {
          "stunde": "7",
-         "fach": "Ge",
-         "klasse": "9A",
-         "raum": "104",
-         "info": "",
-         "geaendert": false
+         "fach": "---",
+         "klasse": "",
+         "raum": "",
+         "info": "Ge 9A Isb",
+         "geaendert": true
         },
         {
          "stunde": "8",
-         "fach": "Ge",
-         "klasse": "9A",
-         "raum": "104",
-         "info": "",
-         "geaendert": false
+         "fach": "---",
+         "klasse": "",
+         "raum": "",
+         "info": "Ge 9A Isb",
+         "geaendert": true
         }
        ],
        "aufsichten": []
@@ -22796,7 +22796,7 @@
          "fach": "Ge",
          "klasse": "9A",
          "raum": "104",
-         "info": "",
+         "info": "für Ge Isb",
          "geaendert": false
         },
         {
@@ -22804,7 +22804,7 @@
          "fach": "Ge",
          "klasse": "9A",
          "raum": "104",
-         "info": "",
+         "info": "für Ge Isb",
          "geaendert": false
         }
        ],
