@@ -1,7 +1,7 @@
 {
  "schule": "Ernst-Barlach-Gymnasium",
- "generiert": "14.12.2026, 08:10 Uhr",
- "last_changed": "2026-12-14T05:44:00",
+ "generiert": "14.12.2026, 08:15 Uhr",
+ "last_changed": "2026-12-14T09:14:00",
  "lehrer": [
   "Bar",
   "Bes",
@@ -11109,7 +11109,7 @@
    "tage": {
     "20261214": {
      "datum": "Montag, 14. Dezember 2026",
-     "zeitstempel": "14.12.2026, 05:44",
+     "zeitstempel": "14.12.2026, 09:14",
      "tagesinfo": [
       "Wandertag: 7c, 8c",
       "4. Block: zentraler Nachschreibetermin; R 007"
@@ -12932,17 +12932,17 @@
          "stunde": "3",
          "fach": "KILZ",
          "klasse": "10B",
-         "raum": "Aula",
-         "info": "",
-         "geaendert": false
+         "raum": "103",
+         "info": "für KILZ Schud, Raumänderung",
+         "geaendert": true
         },
         {
          "stunde": "4",
          "fach": "KILZ",
          "klasse": "10B",
-         "raum": "Aula",
-         "info": "",
-         "geaendert": false
+         "raum": "103",
+         "info": "für KILZ Schud, Raumänderung",
+         "geaendert": true
         },
         {
          "stunde": "5",
@@ -13001,17 +13001,17 @@
          "stunde": "3",
          "fach": "Geo",
          "klasse": "9B",
-         "raum": "103",
-         "info": "",
-         "geaendert": false
+         "raum": "Aula",
+         "info": "für Geo See, Raumänderung",
+         "geaendert": true
         },
         {
          "stunde": "4",
          "fach": "Geo",
          "klasse": "9B",
-         "raum": "103",
-         "info": "",
-         "geaendert": false
+         "raum": "Aula",
+         "info": "für Geo See, Raumänderung",
+         "geaendert": true
         },
         {
          "stunde": "5",
