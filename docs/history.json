@@ -1,16 +1,5 @@
 [
  {
-  "timestamp": "2026-12-07T16:30:09.996111",
-  "lehrer": "Bir",
-  "datum": "Dienstag, 15. Dezember 2026",
-  "date_key": "20261215",
-  "changes": [
-   "Std 7 (13:40): Club8 10A-10D,9A-9D fällt aus, Zeitausgleich: s. Teilnahme am Weihnachtskonzert",
-   "Std 8 (14:25): Club8 10A-10D,9A-9D fällt aus, Zeitausgleich: s. Teilnahme am Weihnachtskonzert"
-  ],
-  "zeitstempel": "07.12.2026, 17:27"
- },
- {
   "timestamp": "2026-12-07T16:35:12.532350",
   "lehrer": "Bir",
   "datum": "Dienstag, 08. Dezember 2026",
