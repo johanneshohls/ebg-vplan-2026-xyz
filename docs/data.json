@@ -1,7 +1,7 @@
 {
  "schule": "Ernst-Barlach-Gymnasium",
- "generiert": "14.12.2026, 19:25 Uhr",
- "last_changed": "2026-12-14T09:14:00",
+ "generiert": "14.12.2026, 19:30 Uhr",
+ "last_changed": "2026-12-14T20:26:00",
  "lehrer": [
   "Bar",
   "Bes",
@@ -19865,7 +19865,7 @@
     },
     "20261218": {
      "datum": "Freitag, 18. Dezember 2026",
-     "zeitstempel": "10.12.2026, 07:33",
+     "zeitstempel": "14.12.2026, 20:26",
      "tagesinfo": [],
      "lehrer": {
       "Bar": {
@@ -20708,17 +20708,17 @@
          "stunde": "3",
          "fach": "En",
          "klasse": "8B",
-         "raum": "006",
-         "info": "",
-         "geaendert": false
+         "raum": "008",
+         "info": "für En Hofm, Raumänderung",
+         "geaendert": true
         },
         {
          "stunde": "4",
          "fach": "En",
          "klasse": "8B",
-         "raum": "006",
-         "info": "",
-         "geaendert": false
+         "raum": "008",
+         "info": "für En Hofm, Raumänderung",
+         "geaendert": true
         },
         {
          "stunde": "9",
@@ -21575,19 +21575,19 @@
         },
         {
          "stunde": "5",
-         "fach": "De",
-         "klasse": "8A",
-         "raum": "001",
-         "info": "",
-         "geaendert": false
+         "fach": "---",
+         "klasse": "",
+         "raum": "",
+         "info": "Ma 8A Sta (für De)",
+         "geaendert": true
         },
         {
          "stunde": "6",
-         "fach": "De",
-         "klasse": "8A",
-         "raum": "001",
-         "info": "",
-         "geaendert": false
+         "fach": "---",
+         "klasse": "",
+         "raum": "",
+         "info": "Ma 8A Sta (für De)",
+         "geaendert": true
         },
         {
          "stunde": "7",
@@ -21981,6 +21981,22 @@
          "raum": "205",
          "info": "",
          "geaendert": false
+        },
+        {
+         "stunde": "5",
+         "fach": "Ma",
+         "klasse": "8A",
+         "raum": "001",
+         "info": "für De Ost",
+         "geaendert": true
+        },
+        {
+         "stunde": "6",
+         "fach": "Ma",
+         "klasse": "8A",
+         "raum": "001",
+         "info": "für De Ost",
+         "geaendert": true
         }
        ],
        "aufsichten": []
@@ -21995,7 +22011,7 @@
          "stunde": "3",
          "fach": "Span",
          "klasse": "9D",
-         "raum": "008",
+         "raum": "006",
          "info": "für Span Puk",
          "geaendert": true
         },
@@ -22003,7 +22019,7 @@
          "stunde": "4",
          "fach": "Span",
          "klasse": "9D",
-         "raum": "008",
+         "raum": "006",
          "info": "für Span Puk",
          "geaendert": true
         },

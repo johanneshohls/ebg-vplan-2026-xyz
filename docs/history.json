@@ -1020,5 +1020,55 @@
    "Std 6 (12:25): für Geo Mue"
   ],
   "zeitstempel": "14.12.2026, 09:14"
+ },
+ {
+  "timestamp": "2026-12-14T19:30:12.716776",
+  "lehrer": "Hofm",
+  "datum": "Freitag, 18. Dezember 2026",
+  "date_key": "20261218",
+  "changes": [
+   "Std 3 (09:40): für En Hofm, Raumänderung",
+   "Std 4 (10:25): für En Hofm, Raumänderung"
+  ],
+  "zeitstempel": "14.12.2026, 20:26"
+ },
+ {
+  "timestamp": "2026-12-14T19:30:12.716776",
+  "lehrer": "Ost",
+  "datum": "Freitag, 18. Dezember 2026",
+  "date_key": "20261218",
+  "changes": [
+   "Std 3 (09:40): Bio 9B fällt aus",
+   "Std 4 (10:25): Bio 9B fällt aus",
+   "Std 5 (11:40): Ma 8A Sta (für De)",
+   "Std 6 (12:25): Ma 8A Sta (für De)",
+   "Std 7 (13:40): De 11D,11A-11C,11E selbst. (v), s. IServ: Aufgaben durch FL erteilt; kann zu Hause erledigt werden",
+   "Std 8 (14:25): De 11D,11A-11C,11E selbst. (v), s. IServ: Aufgaben durch FL erteilt; kann zu Hause erledigt werden",
+   "Std 9 (15:40): KL 9B fällt aus",
+   "Std 10 (16:25): KL 9B fällt aus"
+  ],
+  "zeitstempel": "14.12.2026, 20:26"
+ },
+ {
+  "timestamp": "2026-12-14T19:30:12.716776",
+  "lehrer": "Sta",
+  "datum": "Freitag, 18. Dezember 2026",
+  "date_key": "20261218",
+  "changes": [
+   "Std 5 (11:40): für De Ost",
+   "Std 6 (12:25): für De Ost"
+  ],
+  "zeitstempel": "14.12.2026, 20:26"
+ },
+ {
+  "timestamp": "2026-12-14T19:30:12.716776",
+  "lehrer": "Sto",
+  "datum": "Freitag, 18. Dezember 2026",
+  "date_key": "20261218",
+  "changes": [
+   "Std 3 (09:40): für Span Puk",
+   "Std 4 (10:25): für Span Puk"
+  ],
+  "zeitstempel": "14.12.2026, 20:26"
  }
 ]
