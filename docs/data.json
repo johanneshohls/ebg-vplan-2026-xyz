@@ -1,7 +1,7 @@
 {
  "schule": "Ernst-Barlach-Gymnasium",
- "generiert": "14.12.2026, 04:40 Uhr",
- "last_changed": "2026-12-13T17:23:00",
+ "generiert": "14.12.2026, 04:45 Uhr",
+ "last_changed": "2026-12-14T05:44:00",
  "lehrer": [
   "Bar",
   "Bes",
@@ -11109,7 +11109,7 @@
    "tage": {
     "20261214": {
      "datum": "Montag, 14. Dezember 2026",
-     "zeitstempel": "13.12.2026, 17:23",
+     "zeitstempel": "14.12.2026, 05:44",
      "tagesinfo": [
       "Wandertag: 7c, 8c",
       "4. Block: zentraler Nachschreibetermin; R 007"
@@ -13119,16 +13119,16 @@
          "fach": "Fr",
          "klasse": "10A",
          "raum": "Co1",
-         "info": "",
-         "geaendert": false
+         "info": "für Fr Wag",
+         "geaendert": true
         },
         {
          "stunde": "4",
          "fach": "Fr",
          "klasse": "10A",
          "raum": "Co1",
-         "info": "",
-         "geaendert": false
+         "info": "für Fr Wag",
+         "geaendert": true
         }
        ],
        "aufsichten": []
@@ -13335,35 +13335,35 @@
        "entries": [
         {
          "stunde": "1",
-         "fach": "EN1",
-         "klasse": "12A-12D",
-         "raum": "106",
-         "info": "",
-         "geaendert": false
+         "fach": "---",
+         "klasse": "",
+         "raum": "",
+         "info": "En 12A-12D selbst. (v), Weiterarbeit an Projekten zu Ads; kann zu Hause erledigt werden",
+         "geaendert": true
         },
         {
          "stunde": "2",
-         "fach": "EN1",
-         "klasse": "12A-12D",
-         "raum": "106",
-         "info": "",
-         "geaendert": false
+         "fach": "---",
+         "klasse": "",
+         "raum": "",
+         "info": "En 12A-12D selbst. (v), Weiterarbeit an Projekten zu Ads; kann zu Hause erledigt werden",
+         "geaendert": true
         },
         {
          "stunde": "3",
-         "fach": "Fr",
-         "klasse": "10A",
-         "raum": "Co1",
-         "info": "",
-         "geaendert": false
+         "fach": "---",
+         "klasse": "",
+         "raum": "",
+         "info": "Fr 10A Sto",
+         "geaendert": true
         },
         {
          "stunde": "4",
-         "fach": "Fr",
-         "klasse": "10A",
-         "raum": "Co1",
-         "info": "",
-         "geaendert": false
+         "fach": "---",
+         "klasse": "",
+         "raum": "",
+         "info": "Fr 10A Sto",
+         "geaendert": true
         },
         {
          "stunde": "7",
