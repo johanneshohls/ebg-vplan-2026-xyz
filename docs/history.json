@@ -980,5 +980,20 @@
    "Std 6 (12:25): für KILZ Hofm"
   ],
   "zeitstempel": "15.12.2026, 18:00"
+ },
+ {
+  "timestamp": "2026-12-15T18:30:23.705566",
+  "lehrer": "Bod",
+  "datum": "Mittwoch, 16. Dezember 2026",
+  "date_key": "20261216",
+  "changes": [
+   "Std 1 (07:40): SpJu 10A,10D fällt aus",
+   "Std 2 (08:25): SpJu 10A,10D fällt aus",
+   "Std 3 (09:40): Ma 10B,10C Leu (für SpJu), Sport-Ju 10b,c",
+   "Std 4 (10:25): Ma 10B,10C Leu (für SpJu), Sport-Ju 10b,c",
+   "Std 7 (13:40): Sp 11D,11A-11C,11E selbst. (v), s. IServ: Aufgaben durch FL erteilt; kann zu Hause erledigt werden",
+   "Std 8 (14:25): Sp 11D,11A-11C,11E selbst. (v), s. IServ: Aufgaben durch FL erteilt; kann zu Hause erledigt werden"
+  ],
+  "zeitstempel": "15.12.2026, 19:26"
  }
 ]

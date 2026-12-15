@@ -1,7 +1,7 @@
 {
  "schule": "Ernst-Barlach-Gymnasium",
- "generiert": "15.12.2026, 18:25 Uhr",
- "last_changed": "2026-12-15T18:00:00",
+ "generiert": "15.12.2026, 18:30 Uhr",
+ "last_changed": "2026-12-15T19:26:00",
  "lehrer": [
   "Bar",
   "Bes",
@@ -15627,7 +15627,7 @@
     },
     "20261216": {
      "datum": "Mittwoch, 16. Dezember 2026",
-     "zeitstempel": "15.12.2026, 18:00",
+     "zeitstempel": "15.12.2026, 19:26",
      "tagesinfo": [
       "Wandertag: 9c, 10a"
      ],
@@ -15878,7 +15878,7 @@
          "fach": "---",
          "klasse": "",
          "raum": "",
-         "info": "sp1 11D,11A-11C,11E fällt aus",
+         "info": "Sp 11D,11A-11C,11E selbst. (v), s. IServ: Aufgaben durch FL erteilt; kann zu Hause erledigt werden",
          "geaendert": true
         },
         {
@@ -15886,7 +15886,7 @@
          "fach": "---",
          "klasse": "",
          "raum": "",
-         "info": "sp1 11D,11A-11C,11E fällt aus",
+         "info": "Sp 11D,11A-11C,11E selbst. (v), s. IServ: Aufgaben durch FL erteilt; kann zu Hause erledigt werden",
          "geaendert": true
         }
        ],
