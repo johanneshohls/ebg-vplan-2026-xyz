@@ -1,7 +1,7 @@
 {
  "schule": "Ernst-Barlach-Gymnasium",
- "generiert": "15.12.2026, 06:05 Uhr",
- "last_changed": "2026-12-14T20:26:00",
+ "generiert": "15.12.2026, 06:10 Uhr",
+ "last_changed": "2026-12-15T07:09:00",
  "lehrer": [
   "Bar",
   "Bes",
@@ -13392,7 +13392,7 @@
     },
     "20261215": {
      "datum": "Dienstag, 15. Dezember 2026",
-     "zeitstempel": "10.12.2026, 14:18",
+     "zeitstempel": "15.12.2026, 07:09",
      "tagesinfo": [
       "Wandertag: 7a, 7b"
      ],
@@ -13781,35 +13781,35 @@
        "entries": [
         {
          "stunde": "5",
-         "fach": "IMB",
-         "klasse": "10C",
-         "raum": "K09",
-         "info": "",
-         "geaendert": false
+         "fach": "---",
+         "klasse": "",
+         "raum": "",
+         "info": "Bio 10C Ost (für IMB)",
+         "geaendert": true
         },
         {
          "stunde": "6",
-         "fach": "IMB",
-         "klasse": "10C",
-         "raum": "K09",
-         "info": "",
-         "geaendert": false
+         "fach": "---",
+         "klasse": "",
+         "raum": "",
+         "info": "Bio 10C Ost (für IMB)",
+         "geaendert": true
         },
         {
          "stunde": "7",
-         "fach": "ma2",
-         "klasse": "12A-12D",
-         "raum": "Co2",
-         "info": "",
-         "geaendert": false
+         "fach": "---",
+         "klasse": "",
+         "raum": "",
+         "info": "Ma 12A-12D Hei, Aufsicht: Test",
+         "geaendert": true
         },
         {
          "stunde": "8",
-         "fach": "ma2",
-         "klasse": "12A-12D",
-         "raum": "Co2",
-         "info": "",
-         "geaendert": false
+         "fach": "---",
+         "klasse": "",
+         "raum": "",
+         "info": "Ma 12A-12D selbst. (v), s. IServ: Aufgaben durch FL erteilt; kann zu Hause erledigt werden",
+         "geaendert": true
         }
        ],
        "aufsichten": []
@@ -13849,17 +13849,17 @@
          "stunde": "3",
          "fach": "ILZ",
          "klasse": "10C",
-         "raum": "K04",
-         "info": "",
-         "geaendert": false
+         "raum": "008",
+         "info": "für ILZ Fel, Raumänderung",
+         "geaendert": true
         },
         {
          "stunde": "4",
          "fach": "ILZ",
          "klasse": "10C",
-         "raum": "K04",
-         "info": "",
-         "geaendert": false
+         "raum": "008",
+         "info": "für ILZ Fel, Raumänderung",
+         "geaendert": true
         },
         {
          "stunde": "5",
@@ -14097,6 +14097,14 @@
          "raum": "Co2",
          "info": "",
          "geaendert": false
+        },
+        {
+         "stunde": "7",
+         "fach": "ma2",
+         "klasse": "12A-12D",
+         "raum": "Co2",
+         "info": "für Ma Con, Aufsicht: Test",
+         "geaendert": true
         }
        ],
        "aufsichten": []
@@ -14502,7 +14510,7 @@
          "stunde": "3",
          "fach": "Ch",
          "klasse": "9B",
-         "raum": "K12",
+         "raum": "005",
          "info": "für As Bob",
          "geaendert": true
         },
@@ -14510,7 +14518,7 @@
          "stunde": "4",
          "fach": "Ch",
          "klasse": "9B",
-         "raum": "K12",
+         "raum": "005",
          "info": "für As Bob",
          "geaendert": true
         },
@@ -14961,6 +14969,22 @@
          "geaendert": true
         },
         {
+         "stunde": "5",
+         "fach": "Bio",
+         "klasse": "10C",
+         "raum": "201",
+         "info": "für IMB Con",
+         "geaendert": true
+        },
+        {
+         "stunde": "6",
+         "fach": "Bio",
+         "klasse": "10C",
+         "raum": "201",
+         "info": "für IMB Con",
+         "geaendert": true
+        },
+        {
          "stunde": "7",
          "fach": "bio2",
          "klasse": "12A-12D",
@@ -14983,19 +15007,19 @@
        "entries": [
         {
          "stunde": "3",
-         "fach": "Bio",
+         "fach": "Ch",
          "klasse": "9A",
-         "raum": "201",
-         "info": "",
-         "geaendert": false
+         "raum": "K12",
+         "info": "für Bio Pel",
+         "geaendert": true
         },
         {
          "stunde": "4",
-         "fach": "Bio",
+         "fach": "Ch",
          "klasse": "9A",
-         "raum": "201",
-         "info": "",
-         "geaendert": false
+         "raum": "K12",
+         "info": "für Bio Pel",
+         "geaendert": true
         },
         {
          "stunde": "5",
@@ -15154,19 +15178,19 @@
        "entries": [
         {
          "stunde": "1",
-         "fach": "DE2",
-         "klasse": "11A-11E",
-         "raum": "Co3",
-         "info": "",
-         "geaendert": false
+         "fach": "---",
+         "klasse": "",
+         "raum": "",
+         "info": "De 11A-11E selbst. (v), s. IServ: Aufgaben durch FL erteilt; kann zu Hause erledigt werden",
+         "geaendert": true
         },
         {
          "stunde": "2",
-         "fach": "DE2",
-         "klasse": "11A-11E",
-         "raum": "Co3",
-         "info": "",
-         "geaendert": false
+         "fach": "---",
+         "klasse": "",
+         "raum": "",
+         "info": "De 11A-11E selbst. (v), s. IServ: Aufgaben durch FL erteilt; kann zu Hause erledigt werden",
+         "geaendert": true
         }
        ],
        "aufsichten": []
