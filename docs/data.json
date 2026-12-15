@@ -1,7 +1,7 @@
 {
  "schule": "Ernst-Barlach-Gymnasium",
- "generiert": "15.12.2026, 17:00 Uhr",
- "last_changed": "2026-12-15T15:33:00",
+ "generiert": "15.12.2026, 17:05 Uhr",
+ "last_changed": "2026-12-15T18:00:00",
  "lehrer": [
   "Bar",
   "Bes",
@@ -15627,9 +15627,9 @@
     },
     "20261216": {
      "datum": "Mittwoch, 16. Dezember 2026",
-     "zeitstempel": "15.12.2026, 15:33",
+     "zeitstempel": "15.12.2026, 18:00",
      "tagesinfo": [
-      "Wandertag: 9c"
+      "Wandertag: 9c, 10a"
      ],
      "lehrer": {
       "Bar": {
@@ -16343,7 +16343,7 @@
          "fach": "---",
          "klasse": "",
          "raum": "",
-         "info": "Span 8B Köh (für KILZ)",
+         "info": "De 8B Ter (für KILZ)",
          "geaendert": true
         },
         {
@@ -16351,7 +16351,7 @@
          "fach": "---",
          "klasse": "",
          "raum": "",
-         "info": "Span 8B Köh (für KILZ)",
+         "info": "De 8B Ter (für KILZ)",
          "geaendert": true
         }
        ],
@@ -16456,6 +16456,22 @@
       },
       "Hön": {
        "entries": [
+        {
+         "stunde": "1",
+         "fach": "Phil",
+         "klasse": "8D",
+         "raum": "102",
+         "info": "für Span Köh",
+         "geaendert": true
+        },
+        {
+         "stunde": "2",
+         "fach": "Phil",
+         "klasse": "8D",
+         "raum": "102",
+         "info": "für Span Köh",
+         "geaendert": true
+        },
         {
          "stunde": "3",
          "fach": "De",
@@ -16670,50 +16686,34 @@
        "entries": [
         {
          "stunde": "1",
-         "fach": "Span",
-         "klasse": "8D",
-         "raum": "102",
-         "info": "",
-         "geaendert": false
-        },
-        {
-         "stunde": "2",
-         "fach": "Span",
-         "klasse": "8D",
-         "raum": "102",
-         "info": "",
-         "geaendert": false
-        },
-        {
-         "stunde": "3",
-         "fach": "Span",
-         "klasse": "7B",
-         "raum": "003",
-         "info": "",
-         "geaendert": false
-        },
-        {
-         "stunde": "4",
-         "fach": "Span",
-         "klasse": "7B",
-         "raum": "003",
-         "info": "",
-         "geaendert": false
-        },
-        {
-         "stunde": "5",
-         "fach": "Span",
-         "klasse": "8B",
-         "raum": "008",
-         "info": "für KILZ Hofm",
+         "fach": "---",
+         "klasse": "",
+         "raum": "",
+         "info": "Phil 8D Hön (für Span)",
          "geaendert": true
         },
         {
-         "stunde": "6",
-         "fach": "Span",
-         "klasse": "8B",
-         "raum": "008",
-         "info": "für KILZ Hofm",
+         "stunde": "2",
+         "fach": "---",
+         "klasse": "",
+         "raum": "",
+         "info": "Phil 8D Hön (für Span)",
+         "geaendert": true
+        },
+        {
+         "stunde": "3",
+         "fach": "---",
+         "klasse": "",
+         "raum": "",
+         "info": "Ma 7B Sta (für Span)",
+         "geaendert": true
+        },
+        {
+         "stunde": "4",
+         "fach": "---",
+         "klasse": "",
+         "raum": "",
+         "info": "Ma 7B Sta (für Span)",
          "geaendert": true
         }
        ],
@@ -17394,6 +17394,22 @@
          "geaendert": false
         },
         {
+         "stunde": "3",
+         "fach": "Ma",
+         "klasse": "7B",
+         "raum": "003",
+         "info": "für Span Köh",
+         "geaendert": true
+        },
+        {
+         "stunde": "4",
+         "fach": "Ma",
+         "klasse": "7B",
+         "raum": "003",
+         "info": "für Span Köh",
+         "geaendert": true
+        },
+        {
          "stunde": "5",
          "fach": "IMB",
          "klasse": "9D",
@@ -17486,7 +17502,24 @@
        "aufsichten": []
       },
       "Ter": {
-       "entries": [],
+       "entries": [
+        {
+         "stunde": "5",
+         "fach": "De",
+         "klasse": "8B",
+         "raum": "008",
+         "info": "für KILZ Hofm",
+         "geaendert": true
+        },
+        {
+         "stunde": "6",
+         "fach": "De",
+         "klasse": "8B",
+         "raum": "008",
+         "info": "für KILZ Hofm",
+         "geaendert": true
+        }
+       ],
        "aufsichten": []
       },
       "Tie": {
