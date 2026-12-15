@@ -839,5 +839,109 @@
    "Std 2 (08:25): De 11A-11E selbst. (v), s. IServ: Aufgaben durch FL erteilt; kann zu Hause erledigt werden"
   ],
   "zeitstempel": "15.12.2026, 07:09"
+ },
+ {
+  "timestamp": "2026-12-15T14:35:12.419383",
+  "lehrer": "Bod",
+  "datum": "Mittwoch, 16. Dezember 2026",
+  "date_key": "20261216",
+  "changes": [
+   "Std 1 (07:40): SpJu 10A,10D fällt aus",
+   "Std 2 (08:25): SpJu 10A,10D fällt aus",
+   "Std 3 (09:40): Ma 10B,10C Leu (für SpJu), Sport-Ju 10b,c",
+   "Std 4 (10:25): Ma 10B,10C Leu (für SpJu), Sport-Ju 10b,c",
+   "Std 7 (13:40): sp1 11D,11A-11C,11E fällt aus",
+   "Std 8 (14:25): sp1 11D,11A-11C,11E fällt aus"
+  ],
+  "zeitstempel": "15.12.2026, 15:33"
+ },
+ {
+  "timestamp": "2026-12-15T14:35:12.419383",
+  "lehrer": "Leu",
+  "datum": "Mittwoch, 16. Dezember 2026",
+  "date_key": "20261216",
+  "changes": [
+   "Std 3 (09:40): für SpJu Bod, Sport-Ju 10b,c",
+   "Std 4 (10:25): für SpJu Bod, Sport-Ju 10b,c"
+  ],
+  "zeitstempel": "15.12.2026, 15:33"
+ },
+ {
+  "timestamp": "2026-12-15T14:35:12.419383",
+  "lehrer": "Mue",
+  "datum": "Mittwoch, 16. Dezember 2026",
+  "date_key": "20261216",
+  "changes": [
+   "Std 1 (07:40): gesamte Klasse 10D, Mä-und Ju-Gruppe",
+   "Std 2 (08:25): gesamte Klasse 10D"
+  ],
+  "zeitstempel": "15.12.2026, 15:33"
+ },
+ {
+  "timestamp": "2026-12-15T14:35:12.419383",
+  "lehrer": "Pel",
+  "datum": "Mittwoch, 16. Dezember 2026",
+  "date_key": "20261216",
+  "changes": [
+   "Std 5 (11:40): für Ch Pel",
+   "Std 6 (12:25): für Ch Pel"
+  ],
+  "zeitstempel": "15.12.2026, 15:33"
+ },
+ {
+  "timestamp": "2026-12-15T14:35:12.419383",
+  "lehrer": "Schil",
+  "datum": "Mittwoch, 16. Dezember 2026",
+  "date_key": "20261216",
+  "changes": [
+   "Std 5 (11:40): für De Schil, Raumänderung",
+   "Std 6 (12:25): für De Schil, Raumänderung"
+  ],
+  "zeitstempel": "15.12.2026, 15:33"
+ },
+ {
+  "timestamp": "2026-12-15T14:35:12.419383",
+  "lehrer": "Bod",
+  "datum": "Donnerstag, 17. Dezember 2026",
+  "date_key": "20261217",
+  "changes": [
+   "Std 1 (07:40): SpMä 9A,9B Zec",
+   "Std 2 (08:25): SpMä 9A,9B Zec",
+   "Std 3 (09:40): SpJu 9C,9D Stu",
+   "Std 4 (10:25): SpJu 9C,9D Stu"
+  ],
+  "zeitstempel": "15.12.2026, 15:33"
+ },
+ {
+  "timestamp": "2026-12-15T14:35:12.419383",
+  "lehrer": "Stu",
+  "datum": "Donnerstag, 17. Dezember 2026",
+  "date_key": "20261217",
+  "changes": [
+   "Std 3 (09:40): für SpJu Bod",
+   "Std 4 (10:25): für SpJu Bod"
+  ],
+  "zeitstempel": "15.12.2026, 15:33"
+ },
+ {
+  "timestamp": "2026-12-15T14:35:12.419383",
+  "lehrer": "Zec",
+  "datum": "Donnerstag, 17. Dezember 2026",
+  "date_key": "20261217",
+  "changes": [
+   "Std 1 (07:40): für SpMä Zec",
+   "Std 2 (08:25): für SpMä Zec"
+  ],
+  "zeitstempel": "15.12.2026, 15:33"
+ },
+ {
+  "timestamp": "2026-12-15T14:35:12.419383",
+  "lehrer": "Tuh",
+  "datum": "Freitag, 18. Dezember 2026",
+  "date_key": "20261218",
+  "changes": [
+   "Std 1 (07:40): für De Tuh, Crepes"
+  ],
+  "zeitstempel": "15.12.2026, 15:33"
  }
 ]

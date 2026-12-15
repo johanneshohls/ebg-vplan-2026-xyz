@@ -1,7 +1,7 @@
 {
  "schule": "Ernst-Barlach-Gymnasium",
- "generiert": "15.12.2026, 14:30 Uhr",
- "last_changed": "2026-12-15T07:10:00",
+ "generiert": "15.12.2026, 14:35 Uhr",
+ "last_changed": "2026-12-15T15:33:00",
  "lehrer": [
   "Bar",
   "Bes",
@@ -15627,7 +15627,7 @@
     },
     "20261216": {
      "datum": "Mittwoch, 16. Dezember 2026",
-     "zeitstempel": "10.12.2026, 07:33",
+     "zeitstempel": "15.12.2026, 15:33",
      "tagesinfo": [
       "Wandertag: 9c"
      ],
@@ -15843,51 +15843,51 @@
        "entries": [
         {
          "stunde": "1",
-         "fach": "SpJu",
-         "klasse": "10D",
-         "raum": "Tu1",
-         "info": "ohne 10A",
-         "geaendert": false
+         "fach": "---",
+         "klasse": "",
+         "raum": "",
+         "info": "SpJu 10A,10D fällt aus",
+         "geaendert": true
         },
         {
          "stunde": "2",
-         "fach": "SpJu",
-         "klasse": "10D",
-         "raum": "Tu1",
-         "info": "ohne 10A",
-         "geaendert": false
+         "fach": "---",
+         "klasse": "",
+         "raum": "",
+         "info": "SpJu 10A,10D fällt aus",
+         "geaendert": true
         },
         {
          "stunde": "3",
-         "fach": "SpJu",
-         "klasse": "10B,10C",
-         "raum": "Tu1",
-         "info": "",
-         "geaendert": false
+         "fach": "---",
+         "klasse": "",
+         "raum": "",
+         "info": "Ma 10B,10C Leu (für SpJu), Sport-Ju 10b,c",
+         "geaendert": true
         },
         {
          "stunde": "4",
-         "fach": "SpJu",
-         "klasse": "10B,10C",
-         "raum": "Tu1",
-         "info": "",
-         "geaendert": false
+         "fach": "---",
+         "klasse": "",
+         "raum": "",
+         "info": "Ma 10B,10C Leu (für SpJu), Sport-Ju 10b,c",
+         "geaendert": true
         },
         {
          "stunde": "7",
-         "fach": "sp1",
-         "klasse": "11D,11A-11C,11E",
-         "raum": "Tu1",
-         "info": "",
-         "geaendert": false
+         "fach": "---",
+         "klasse": "",
+         "raum": "",
+         "info": "sp1 11D,11A-11C,11E fällt aus",
+         "geaendert": true
         },
         {
          "stunde": "8",
-         "fach": "sp1",
-         "klasse": "11D,11A-11C,11E",
-         "raum": "Tu1",
-         "info": "",
-         "geaendert": false
+         "fach": "---",
+         "klasse": "",
+         "raum": "",
+         "info": "sp1 11D,11A-11C,11E fällt aus",
+         "geaendert": true
         }
        ],
        "aufsichten": []
@@ -16773,6 +16773,22 @@
          "raum": "Co1",
          "info": "",
          "geaendert": false
+        },
+        {
+         "stunde": "3",
+         "fach": "Ma",
+         "klasse": "10B,10C",
+         "raum": "105",
+         "info": "für SpJu Bod, Sport-Ju 10b,c",
+         "geaendert": true
+        },
+        {
+         "stunde": "4",
+         "fach": "Ma",
+         "klasse": "10B,10C",
+         "raum": "105",
+         "info": "für SpJu Bod, Sport-Ju 10b,c",
+         "geaendert": true
         }
        ],
        "aufsichten": [
@@ -16928,7 +16944,7 @@
          "fach": "SpMä",
          "klasse": "10D",
          "raum": "Tu2",
-         "info": "gesamte Klasse 10D",
+         "info": "gesamte Klasse 10D, Mä-und Ju-Gruppe",
          "geaendert": false
         },
         {
@@ -17063,19 +17079,19 @@
        "entries": [
         {
          "stunde": "5",
-         "fach": "Ch",
+         "fach": "Bio",
          "klasse": "9A",
-         "raum": "K12",
-         "info": "",
-         "geaendert": false
+         "raum": "201",
+         "info": "für Ch Pel",
+         "geaendert": true
         },
         {
          "stunde": "6",
-         "fach": "Ch",
+         "fach": "Bio",
          "klasse": "9A",
-         "raum": "K12",
-         "info": "",
-         "geaendert": false
+         "raum": "201",
+         "info": "für Ch Pel",
+         "geaendert": true
         }
        ],
        "aufsichten": []
@@ -17196,17 +17212,17 @@
          "stunde": "5",
          "fach": "DE2",
          "klasse": "11A-11E",
-         "raum": "201",
-         "info": "",
-         "geaendert": false
+         "raum": "Co1",
+         "info": "für De Schil, Raumänderung",
+         "geaendert": true
         },
         {
          "stunde": "6",
          "fach": "DE2",
          "klasse": "11A-11E",
-         "raum": "201",
-         "info": "",
-         "geaendert": false
+         "raum": "Co1",
+         "info": "für De Schil, Raumänderung",
+         "geaendert": true
         }
        ],
        "aufsichten": []
@@ -17654,7 +17670,7 @@
     },
     "20261217": {
      "datum": "Donnerstag, 17. Dezember 2026",
-     "zeitstempel": "10.12.2026, 14:29",
+     "zeitstempel": "15.12.2026, 15:33",
      "tagesinfo": [
       "4. Block: zentraler Nachschreibetermin, Aula"
      ],
@@ -17882,35 +17898,35 @@
        "entries": [
         {
          "stunde": "1",
-         "fach": "SpMä",
-         "klasse": "9A,9B",
-         "raum": "Tu1",
-         "info": "",
-         "geaendert": false
+         "fach": "---",
+         "klasse": "",
+         "raum": "",
+         "info": "SpMä 9A,9B Zec",
+         "geaendert": true
         },
         {
          "stunde": "2",
-         "fach": "SpMä",
-         "klasse": "9A,9B",
-         "raum": "Tu1",
-         "info": "",
-         "geaendert": false
+         "fach": "---",
+         "klasse": "",
+         "raum": "",
+         "info": "SpMä 9A,9B Zec",
+         "geaendert": true
         },
         {
          "stunde": "3",
-         "fach": "SpJu",
-         "klasse": "9C,9D",
-         "raum": "Tu1",
-         "info": "",
-         "geaendert": false
+         "fach": "---",
+         "klasse": "",
+         "raum": "",
+         "info": "SpJu 9C,9D Stu",
+         "geaendert": true
         },
         {
          "stunde": "4",
-         "fach": "SpJu",
-         "klasse": "9C,9D",
-         "raum": "Tu1",
-         "info": "",
-         "geaendert": false
+         "fach": "---",
+         "klasse": "",
+         "raum": "",
+         "info": "SpJu 9C,9D Stu",
+         "geaendert": true
         }
        ],
        "aufsichten": []
@@ -19662,6 +19678,22 @@
       "Stu": {
        "entries": [
         {
+         "stunde": "3",
+         "fach": "SpJu",
+         "klasse": "9C,9D",
+         "raum": "Tu1",
+         "info": "für SpJu Bod",
+         "geaendert": true
+        },
+        {
+         "stunde": "4",
+         "fach": "SpJu",
+         "klasse": "9C,9D",
+         "raum": "Tu1",
+         "info": "für SpJu Bod",
+         "geaendert": true
+        },
+        {
          "stunde": "7",
          "fach": "SpJu",
          "klasse": "8A,8B",
@@ -19871,7 +19903,7 @@
          "fach": "SpMä",
          "klasse": "9A,9B",
          "raum": "Tu1",
-         "info": "",
+         "info": "für SpMä Zec",
          "geaendert": false
         },
         {
@@ -19879,7 +19911,7 @@
          "fach": "SpMä",
          "klasse": "9A,9B",
          "raum": "Tu1",
-         "info": "",
+         "info": "für SpMä Zec",
          "geaendert": false
         }
        ],
@@ -19889,7 +19921,7 @@
     },
     "20261218": {
      "datum": "Freitag, 18. Dezember 2026",
-     "zeitstempel": "14.12.2026, 20:26",
+     "zeitstempel": "15.12.2026, 15:33",
      "tagesinfo": [],
      "lehrer": {
       "Bar": {
@@ -22195,7 +22227,7 @@
          "fach": "De",
          "klasse": "8D",
          "raum": "102",
-         "info": "",
+         "info": "für De Tuh, Crepes",
          "geaendert": false
         },
         {
