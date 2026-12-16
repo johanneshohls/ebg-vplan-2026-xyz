@@ -1,7 +1,7 @@
 {
  "schule": "Ernst-Barlach-Gymnasium",
- "generiert": "16.12.2026, 08:25 Uhr",
- "last_changed": "2026-12-15T19:26:00",
+ "generiert": "16.12.2026, 08:30 Uhr",
+ "last_changed": "2026-12-16T09:25:00",
  "lehrer": [
   "Bar",
   "Bes",
@@ -17703,7 +17703,7 @@
     },
     "20261217": {
      "datum": "Donnerstag, 17. Dezember 2026",
-     "zeitstempel": "15.12.2026, 15:33",
+     "zeitstempel": "16.12.2026, 09:25",
      "tagesinfo": [
       "4. Block: zentraler Nachschreibetermin, Aula"
      ],
@@ -17789,11 +17789,27 @@
          "geaendert": true
         },
         {
+         "stunde": "5",
+         "fach": "En",
+         "klasse": "7C",
+         "raum": "004",
+         "info": "für En Hol, Aufgaben liegen vor.",
+         "geaendert": true
+        },
+        {
          "stunde": "6",
          "fach": "---",
          "klasse": "",
          "raum": "",
          "info": "mue2 11D,11A-11C,11E fällt aus, Zeitausgleich: s. Teilnahme am Weihnachtskonzert",
+         "geaendert": true
+        },
+        {
+         "stunde": "6",
+         "fach": "En",
+         "klasse": "7C",
+         "raum": "004",
+         "info": "für En Hol, Aufgaben liegen vor.",
          "geaendert": true
         },
         {
@@ -18200,7 +18216,14 @@
          "geaendert": false
         }
        ],
-       "aufsichten": []
+       "aufsichten": [
+        {
+         "vor_stunde": "7",
+         "uhrzeit": "13:10",
+         "ort": "Hof1, WCs, Container",
+         "info": "für Hol"
+        }
+       ]
       },
       "Gol": {
        "entries": [
@@ -18578,51 +18601,51 @@
        "entries": [
         {
          "stunde": "1",
-         "fach": "EN2",
-         "klasse": "12A-12D",
-         "raum": "Co1",
-         "info": "",
-         "geaendert": false
+         "fach": "---",
+         "klasse": "",
+         "raum": "",
+         "info": "En 12A-12D selbst. (v), s. IServ: Aufgaben durch FL erteilt; kann zu Hause erledigt werden",
+         "geaendert": true
         },
         {
          "stunde": "2",
-         "fach": "EN2",
-         "klasse": "12A-12D",
-         "raum": "Co1",
-         "info": "",
-         "geaendert": false
+         "fach": "---",
+         "klasse": "",
+         "raum": "",
+         "info": "En 12A-12D selbst. (v), s. IServ: Aufgaben durch FL erteilt; kann zu Hause erledigt werden",
+         "geaendert": true
         },
         {
          "stunde": "3",
-         "fach": "EN1",
-         "klasse": "11D,11A-11C,11E",
-         "raum": "003",
-         "info": "",
-         "geaendert": false
+         "fach": "---",
+         "klasse": "",
+         "raum": "",
+         "info": "En 11D,11A-11C,11E selbst. (v), s. IServ: Aufgaben durch FL erteilt; Anwesenheitspflicht",
+         "geaendert": true
         },
         {
          "stunde": "4",
-         "fach": "EN1",
-         "klasse": "11D,11A-11C,11E",
-         "raum": "003",
-         "info": "",
-         "geaendert": false
+         "fach": "---",
+         "klasse": "",
+         "raum": "",
+         "info": "En 11D,11A-11C,11E selbst. (v), s. IServ: Aufgaben durch FL erteilt; Anwesenheitspflicht",
+         "geaendert": true
         },
         {
          "stunde": "5",
-         "fach": "En",
-         "klasse": "7C",
-         "raum": "004",
-         "info": "",
-         "geaendert": false
+         "fach": "---",
+         "klasse": "",
+         "raum": "",
+         "info": "En 7C Bir, Aufgaben liegen vor.",
+         "geaendert": true
         },
         {
          "stunde": "6",
-         "fach": "En",
-         "klasse": "7C",
-         "raum": "004",
-         "info": "",
-         "geaendert": false
+         "fach": "---",
+         "klasse": "",
+         "raum": "",
+         "info": "En 7C Bir, Aufgaben liegen vor.",
+         "geaendert": true
         }
        ],
        "aufsichten": [
@@ -18630,7 +18653,7 @@
          "vor_stunde": "7",
          "uhrzeit": "13:10",
          "ort": "Hof1, WCs, Container",
-         "info": ""
+         "info": "entfällt, V: Fla"
         }
        ]
       },
