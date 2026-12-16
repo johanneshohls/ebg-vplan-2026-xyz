@@ -1,7 +1,7 @@
 {
  "schule": "Ernst-Barlach-Gymnasium",
- "generiert": "16.12.2026, 12:20 Uhr",
- "last_changed": "2026-12-16T11:18:00",
+ "generiert": "16.12.2026, 12:25 Uhr",
+ "last_changed": "2026-12-16T13:24:00",
  "lehrer": [
   "Bar",
   "Bes",
@@ -17702,7 +17702,7 @@
     },
     "20261217": {
      "datum": "Donnerstag, 17. Dezember 2026",
-     "zeitstempel": "16.12.2026, 09:25",
+     "zeitstempel": "16.12.2026, 13:24",
      "tagesinfo": [
       "4. Block: zentraler Nachschreibetermin, Aula"
      ],
@@ -19540,16 +19540,16 @@
          "stunde": "1",
          "fach": "GE1",
          "klasse": "11A-11E",
-         "raum": "",
-         "info": "für Ge Schuc, Klausur; Aula",
+         "raum": "007",
+         "info": "für Ge Schuc, Klausur",
          "geaendert": true
         },
         {
          "stunde": "2",
          "fach": "GE1",
          "klasse": "11A-11E",
-         "raum": "",
-         "info": "für Ge Schuc, Klausur; Aula",
+         "raum": "007",
+         "info": "für Ge Schuc, Klausur",
          "geaendert": true
         }
        ],

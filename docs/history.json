@@ -750,5 +750,16 @@
    "Planänderung (Details nicht spezifiziert)"
   ],
   "zeitstempel": "16.12.2026, 11:18"
+ },
+ {
+  "timestamp": "2026-12-16T12:25:21.393471",
+  "lehrer": "Schuc",
+  "datum": "Donnerstag, 17. Dezember 2026",
+  "date_key": "20261217",
+  "changes": [
+   "Std 1 (07:40): für Ge Schuc, Klausur",
+   "Std 2 (08:25): für Ge Schuc, Klausur"
+  ],
+  "zeitstempel": "16.12.2026, 13:24"
  }
 ]
