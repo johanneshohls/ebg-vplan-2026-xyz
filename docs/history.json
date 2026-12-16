@@ -761,5 +761,65 @@
    "Std 2 (08:25): für Ge Schuc, Klausur"
   ],
   "zeitstempel": "16.12.2026, 13:24"
+ },
+ {
+  "timestamp": "2026-12-16T14:20:18.868583",
+  "lehrer": "Bir",
+  "datum": "Donnerstag, 17. Dezember 2026",
+  "date_key": "20261217",
+  "changes": [
+   "Std 3 (09:40): für Span Köh",
+   "Std 4 (10:25): für Span Köh",
+   "Std 5 (11:40): mue2 11D,11A-11C,11E fällt aus, Zeitausgleich: s. Teilnahme am Weihnachtskonzert",
+   "Std 5 (11:40): für En Hol, Aufgaben liegen vor.",
+   "Std 6 (12:25): mue2 11D,11A-11C,11E fällt aus, Zeitausgleich: s. Teilnahme am Weihnachtskonzert",
+   "Std 6 (12:25): für En Hol, Aufgaben liegen vor.",
+   "Std 9 (15:40): mue1 11D,11A-11C,11E fällt aus, Zeitausgleich: s. Teilnahme am Weihnachtskonzert",
+   "Std 10 (16:25): mue1 11D,11A-11C,11E fällt aus, Zeitausgleich: s. Teilnahme am Weihnachtskonzert"
+  ],
+  "zeitstempel": "16.12.2026, 15:18"
+ },
+ {
+  "timestamp": "2026-12-16T14:20:18.868583",
+  "lehrer": "Köh",
+  "datum": "Donnerstag, 17. Dezember 2026",
+  "date_key": "20261217",
+  "changes": [
+   "Std 1 (07:40): Lat 7D verlegt nach St.5 (), Teilnahme am Span-Unterricht; R 007",
+   "Std 2 (08:25): Lat 7D verlegt nach St.6 (), Teilnahme am Span-Unterricht, R 007",
+   "Std 3 (09:40): Mu 8B Bir (für Span)",
+   "Std 4 (10:25): Mu 8B Bir (für Span)",
+   "Std 5 (11:40): ILZ 7D gehalten am Di (15.12.) St.1",
+   "Std 6 (12:25): ILZ 7D gehalten am Di (15.12.) St.2"
+  ],
+  "zeitstempel": "16.12.2026, 15:18"
+ },
+ {
+  "timestamp": "2026-12-16T14:20:18.868583",
+  "lehrer": "Köh",
+  "datum": "Freitag, 18. Dezember 2026",
+  "date_key": "20261218",
+  "changes": [
+   "Std 1 (07:40): Span 8B fällt aus",
+   "Std 2 (08:25): Span 8B fällt aus",
+   "Std 3 (09:40): En 8D Pri (für Span)",
+   "Std 4 (10:25): En 8D Pri (für Span)",
+   "Std 5 (11:40): Span 8E fällt aus",
+   "Std 6 (12:25): Span 8E fällt aus",
+   "Std 9 (15:40): KL 7D fällt aus",
+   "Std 10 (16:25): KL 7D fällt aus"
+  ],
+  "zeitstempel": "16.12.2026, 15:18"
+ },
+ {
+  "timestamp": "2026-12-16T14:20:18.868583",
+  "lehrer": "Pri",
+  "datum": "Freitag, 18. Dezember 2026",
+  "date_key": "20261218",
+  "changes": [
+   "Std 3 (09:40): für Span Köh",
+   "Std 4 (10:25): für Span Köh"
+  ],
+  "zeitstempel": "16.12.2026, 15:18"
  }
 ]

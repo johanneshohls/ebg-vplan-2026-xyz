@@ -1,7 +1,7 @@
 {
  "schule": "Ernst-Barlach-Gymnasium",
- "generiert": "16.12.2026, 14:15 Uhr",
- "last_changed": "2026-12-16T13:24:00",
+ "generiert": "16.12.2026, 14:20 Uhr",
+ "last_changed": "2026-12-16T15:18:00",
  "lehrer": [
   "Bar",
   "Bes",
@@ -17702,7 +17702,7 @@
     },
     "20261217": {
      "datum": "Donnerstag, 17. Dezember 2026",
-     "zeitstempel": "16.12.2026, 13:24",
+     "zeitstempel": "16.12.2026, 15:18",
      "tagesinfo": [
       "4. Block: zentraler Nachschreibetermin, Aula"
      ],
@@ -17779,6 +17779,22 @@
       },
       "Bir": {
        "entries": [
+        {
+         "stunde": "3",
+         "fach": "Mu",
+         "klasse": "8B",
+         "raum": "008",
+         "info": "für Span Köh",
+         "geaendert": true
+        },
+        {
+         "stunde": "4",
+         "fach": "Mu",
+         "klasse": "8B",
+         "raum": "008",
+         "info": "für Span Köh",
+         "geaendert": true
+        },
         {
          "stunde": "5",
          "fach": "---",
@@ -18884,7 +18900,7 @@
          "fach": "---",
          "klasse": "",
          "raum": "",
-         "info": "Lat 7D verlegt nach St.5",
+         "info": "Lat 7D verlegt nach St.5 (), Teilnahme am Span-Unterricht; R 007",
          "geaendert": true
         },
         {
@@ -18892,24 +18908,24 @@
          "fach": "---",
          "klasse": "",
          "raum": "",
-         "info": "Lat 7D verlegt nach St.6",
+         "info": "Lat 7D verlegt nach St.6 (), Teilnahme am Span-Unterricht, R 007",
          "geaendert": true
         },
         {
          "stunde": "3",
-         "fach": "Span",
-         "klasse": "8B",
-         "raum": "008",
-         "info": "",
-         "geaendert": false
+         "fach": "---",
+         "klasse": "",
+         "raum": "",
+         "info": "Mu 8B Bir (für Span)",
+         "geaendert": true
         },
         {
          "stunde": "4",
-         "fach": "Span",
-         "klasse": "8B",
-         "raum": "008",
-         "info": "",
-         "geaendert": false
+         "fach": "---",
+         "klasse": "",
+         "raum": "",
+         "info": "Mu 8B Bir (für Span)",
+         "geaendert": true
         },
         {
          "stunde": "5",
@@ -18920,27 +18936,11 @@
          "geaendert": true
         },
         {
-         "stunde": "5",
-         "fach": "Lat",
-         "klasse": "7D",
-         "raum": "005",
-         "info": "Lat 7D verlegt von St.1; ILZ 7D gehalten am Di (15.12.) St.1",
-         "geaendert": true
-        },
-        {
          "stunde": "6",
          "fach": "---",
          "klasse": "",
          "raum": "",
          "info": "ILZ 7D gehalten am Di (15.12.) St.2",
-         "geaendert": true
-        },
-        {
-         "stunde": "6",
-         "fach": "Lat",
-         "klasse": "7D",
-         "raum": "005",
-         "info": "Lat 7D verlegt von St.2; ILZ 7D gehalten am Di (15.12.) St.2",
          "geaendert": true
         }
        ],
@@ -18949,7 +18949,7 @@
          "vor_stunde": "3",
          "uhrzeit": "09:10",
          "ort": "Haus, WCs, Caféteria",
-         "info": ""
+         "info": "entfällt, V: Puk"
         }
        ]
       },
@@ -19441,6 +19441,12 @@
          "uhrzeit": "11:10",
          "ort": "Essenraum und Keller",
          "info": "entfällt, V: Sta"
+        },
+        {
+         "vor_stunde": "3",
+         "uhrzeit": "09:10",
+         "ort": "Haus, WCs, Caféteria",
+         "info": "für Köh"
         }
        ]
       },
@@ -19976,7 +19982,7 @@
     },
     "20261218": {
      "datum": "Freitag, 18. Dezember 2026",
-     "zeitstempel": "15.12.2026, 15:33",
+     "zeitstempel": "16.12.2026, 15:18",
      "tagesinfo": [],
      "lehrer": {
       "Bar": {
@@ -21315,35 +21321,35 @@
        "entries": [
         {
          "stunde": "1",
-         "fach": "Span",
-         "klasse": "8B",
-         "raum": "008",
-         "info": "",
-         "geaendert": false
+         "fach": "---",
+         "klasse": "",
+         "raum": "",
+         "info": "Span 8B fällt aus",
+         "geaendert": true
         },
         {
          "stunde": "2",
-         "fach": "Span",
-         "klasse": "8B",
-         "raum": "008",
-         "info": "",
-         "geaendert": false
+         "fach": "---",
+         "klasse": "",
+         "raum": "",
+         "info": "Span 8B fällt aus",
+         "geaendert": true
         },
         {
          "stunde": "3",
-         "fach": "Span",
-         "klasse": "8D",
-         "raum": "102",
-         "info": "",
-         "geaendert": false
+         "fach": "---",
+         "klasse": "",
+         "raum": "",
+         "info": "En 8D Pri (für Span)",
+         "geaendert": true
         },
         {
          "stunde": "4",
-         "fach": "Span",
-         "klasse": "8D",
-         "raum": "102",
-         "info": "",
-         "geaendert": false
+         "fach": "---",
+         "klasse": "",
+         "raum": "",
+         "info": "En 8D Pri (für Span)",
+         "geaendert": true
         },
         {
          "stunde": "5",
@@ -21363,19 +21369,19 @@
         },
         {
          "stunde": "9",
-         "fach": "KL",
-         "klasse": "7D",
+         "fach": "---",
+         "klasse": "",
          "raum": "",
-         "info": "",
-         "geaendert": false
+         "info": "KL 7D fällt aus",
+         "geaendert": true
         },
         {
          "stunde": "10",
-         "fach": "KL",
-         "klasse": "7D",
+         "fach": "---",
+         "klasse": "",
          "raum": "",
-         "info": "",
-         "geaendert": false
+         "info": "KL 7D fällt aus",
+         "geaendert": true
         }
        ],
        "aufsichten": [
@@ -21383,7 +21389,7 @@
          "vor_stunde": "5",
          "uhrzeit": "11:10",
          "ort": "Haus, WCs, Caféteria",
-         "info": ""
+         "info": "entfällt, V: OLop"
         }
        ]
       },
@@ -21664,7 +21670,14 @@
          "geaendert": true
         }
        ],
-       "aufsichten": []
+       "aufsichten": [
+        {
+         "vor_stunde": "5",
+         "uhrzeit": "11:10",
+         "ort": "Haus, WCs, Caféteria",
+         "info": "für Köh"
+        }
+       ]
       },
       "Ost": {
        "entries": [
@@ -21789,6 +21802,22 @@
          "raum": "005",
          "info": "",
          "geaendert": false
+        },
+        {
+         "stunde": "3",
+         "fach": "En",
+         "klasse": "8D",
+         "raum": "102",
+         "info": "für Span Köh",
+         "geaendert": true
+        },
+        {
+         "stunde": "4",
+         "fach": "En",
+         "klasse": "8D",
+         "raum": "102",
+         "info": "für Span Köh",
+         "geaendert": true
         },
         {
          "stunde": "5",
