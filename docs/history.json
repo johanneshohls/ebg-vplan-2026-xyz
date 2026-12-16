@@ -955,5 +955,43 @@
    "Std 6 (12:25): En 7C Bir, Aufgaben liegen vor."
   ],
   "zeitstempel": "16.12.2026, 09:25"
+ },
+ {
+  "timestamp": "2026-12-16T10:20:16.669239",
+  "lehrer": "Hofm",
+  "datum": "Mittwoch, 16. Dezember 2026",
+  "date_key": "20261216",
+  "changes": [
+   "Std 1 (07:40): En 9C fällt aus",
+   "Std 2 (08:25): En 9C fällt aus",
+   "Std 3 (09:40): Ma 10D Bes (für En)",
+   "Std 4 (10:25): Ma 10D Bes (für En)",
+   "Std 5 (11:40): ILZ 8B Hön (für KILZ)",
+   "Std 6 (12:25): ILZ 8B Hön (für KILZ)"
+  ],
+  "zeitstempel": "16.12.2026, 11:18"
+ },
+ {
+  "timestamp": "2026-12-16T10:20:16.669239",
+  "lehrer": "Hön",
+  "datum": "Mittwoch, 16. Dezember 2026",
+  "date_key": "20261216",
+  "changes": [
+   "Std 1 (07:40): für Span Köh",
+   "Std 2 (08:25): für Span Köh",
+   "Std 5 (11:40): für KILZ Hofm",
+   "Std 6 (12:25): für KILZ Hofm"
+  ],
+  "zeitstempel": "16.12.2026, 11:18"
+ },
+ {
+  "timestamp": "2026-12-16T10:20:16.669239",
+  "lehrer": "Ter",
+  "datum": "Mittwoch, 16. Dezember 2026",
+  "date_key": "20261216",
+  "changes": [
+   "Planänderung (Details nicht spezifiziert)"
+  ],
+  "zeitstempel": "16.12.2026, 11:18"
  }
 ]

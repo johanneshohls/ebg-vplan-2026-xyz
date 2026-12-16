@@ -1,7 +1,7 @@
 {
  "schule": "Ernst-Barlach-Gymnasium",
- "generiert": "16.12.2026, 10:15 Uhr",
- "last_changed": "2026-12-16T09:25:00",
+ "generiert": "16.12.2026, 10:20 Uhr",
+ "last_changed": "2026-12-16T11:18:00",
  "lehrer": [
   "Bar",
   "Bes",
@@ -15627,7 +15627,7 @@
     },
     "20261216": {
      "datum": "Mittwoch, 16. Dezember 2026",
-     "zeitstempel": "15.12.2026, 19:26",
+     "zeitstempel": "16.12.2026, 11:18",
      "tagesinfo": [
       "Wandertag: 9c, 10a"
      ],
@@ -16343,7 +16343,7 @@
          "fach": "---",
          "klasse": "",
          "raum": "",
-         "info": "De 8B Ter (für KILZ)",
+         "info": "ILZ 8B Hön (für KILZ)",
          "geaendert": true
         },
         {
@@ -16351,7 +16351,7 @@
          "fach": "---",
          "klasse": "",
          "raum": "",
-         "info": "De 8B Ter (für KILZ)",
+         "info": "ILZ 8B Hön (für KILZ)",
          "geaendert": true
         }
        ],
@@ -16487,6 +16487,22 @@
          "raum": "002",
          "info": "",
          "geaendert": false
+        },
+        {
+         "stunde": "5",
+         "fach": "ILZ",
+         "klasse": "8B",
+         "raum": "008",
+         "info": "für KILZ Hofm",
+         "geaendert": true
+        },
+        {
+         "stunde": "6",
+         "fach": "ILZ",
+         "klasse": "8B",
+         "raum": "008",
+         "info": "für KILZ Hofm",
+         "geaendert": true
         },
         {
          "stunde": "7",
@@ -17502,24 +17518,7 @@
        "aufsichten": []
       },
       "Ter": {
-       "entries": [
-        {
-         "stunde": "5",
-         "fach": "De",
-         "klasse": "8B",
-         "raum": "008",
-         "info": "für KILZ Hofm",
-         "geaendert": true
-        },
-        {
-         "stunde": "6",
-         "fach": "De",
-         "klasse": "8B",
-         "raum": "008",
-         "info": "für KILZ Hofm",
-         "geaendert": true
-        }
-       ],
+       "entries": [],
        "aufsichten": []
       },
       "Tie": {
