@@ -1,17 +1,5 @@
 [
  {
-  "timestamp": "2026-12-10T18:15:16.463740",
-  "lehrer": "Her",
-  "datum": "Montag, 14. Dezember 2026",
-  "date_key": "20261214",
-  "changes": [
-   "Std 1 (07:40): für SpJu Mue",
-   "Std 2 (08:25): für SpJu Mue",
-   "Std 4 (10:25): Gespräch"
-  ],
-  "zeitstempel": "10.12.2026, 19:11"
- },
- {
   "timestamp": "2026-12-11T06:35:11.876382",
   "lehrer": "Wag",
   "datum": "Freitag, 11. Dezember 2026",
