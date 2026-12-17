@@ -1,7 +1,7 @@
 {
  "schule": "Ernst-Barlach-Gymnasium",
- "generiert": "17.12.2026, 12:50 Uhr",
- "last_changed": "2026-12-17T04:20:00",
+ "generiert": "17.12.2026, 12:55 Uhr",
+ "last_changed": "2026-12-17T13:52:00",
  "lehrer": [
   "Bar",
   "Bes",
@@ -19982,27 +19982,11 @@
     },
     "20261218": {
      "datum": "Freitag, 18. Dezember 2026",
-     "zeitstempel": "16.12.2026, 15:18",
+     "zeitstempel": "17.12.2026, 13:52",
      "tagesinfo": [],
      "lehrer": {
       "Bar": {
        "entries": [
-        {
-         "stunde": "1",
-         "fach": "Mu",
-         "klasse": "",
-         "raum": "310",
-         "info": "Auswertung: WK",
-         "geaendert": true
-        },
-        {
-         "stunde": "2",
-         "fach": "Mu",
-         "klasse": "",
-         "raum": "310",
-         "info": "Auswertung: WK",
-         "geaendert": true
-        },
         {
          "stunde": "3",
          "fach": "inf3",
@@ -20040,22 +20024,6 @@
       },
       "Bes": {
        "entries": [
-        {
-         "stunde": "1",
-         "fach": "Mu",
-         "klasse": "",
-         "raum": "310",
-         "info": "Auswertung: WK",
-         "geaendert": true
-        },
-        {
-         "stunde": "2",
-         "fach": "Mu",
-         "klasse": "",
-         "raum": "310",
-         "info": "Auswertung: WK",
-         "geaendert": true
-        },
         {
          "stunde": "3",
          "fach": "Ma",
@@ -20095,35 +20063,19 @@
        "entries": [
         {
          "stunde": "1",
-         "fach": "---",
-         "klasse": "",
+         "fach": "B",
+         "klasse": "VK",
          "raum": "",
-         "info": "B VK fällt aus",
-         "geaendert": true
-        },
-        {
-         "stunde": "1",
-         "fach": "Mu",
-         "klasse": "",
-         "raum": "310",
-         "info": "Auswertung: WK; B VK fällt aus",
-         "geaendert": true
+         "info": "",
+         "geaendert": false
         },
         {
          "stunde": "2",
-         "fach": "---",
-         "klasse": "",
+         "fach": "B",
+         "klasse": "VK",
          "raum": "",
-         "info": "B VK fällt aus",
-         "geaendert": true
-        },
-        {
-         "stunde": "2",
-         "fach": "Mu",
-         "klasse": "",
-         "raum": "310",
-         "info": "Auswertung: WK; B VK fällt aus",
-         "geaendert": true
+         "info": "",
+         "geaendert": false
         },
         {
          "stunde": "3",
@@ -20242,22 +20194,6 @@
       },
       "Bod": {
        "entries": [
-        {
-         "stunde": "1",
-         "fach": "Mu",
-         "klasse": "",
-         "raum": "310",
-         "info": "Auswertung: WK",
-         "geaendert": true
-        },
-        {
-         "stunde": "2",
-         "fach": "Mu",
-         "klasse": "",
-         "raum": "310",
-         "info": "Auswertung: WK",
-         "geaendert": true
-        },
         {
          "stunde": "3",
          "fach": "sk3",
@@ -21191,22 +21127,6 @@
       "Kar": {
        "entries": [
         {
-         "stunde": "1",
-         "fach": "Mu",
-         "klasse": "",
-         "raum": "310",
-         "info": "Auswertung: WK",
-         "geaendert": true
-        },
-        {
-         "stunde": "2",
-         "fach": "Mu",
-         "klasse": "",
-         "raum": "310",
-         "info": "Auswertung: WK",
-         "geaendert": true
-        },
-        {
          "stunde": "5",
          "fach": "IMB",
          "klasse": "7C",
@@ -21751,22 +21671,6 @@
       "Pel": {
        "entries": [
         {
-         "stunde": "1",
-         "fach": "Mu",
-         "klasse": "",
-         "raum": "310",
-         "info": "Auswertung: WK",
-         "geaendert": true
-        },
-        {
-         "stunde": "2",
-         "fach": "Mu",
-         "klasse": "",
-         "raum": "310",
-         "info": "Auswertung: WK",
-         "geaendert": true
-        },
-        {
          "stunde": "5",
          "fach": "---",
          "klasse": "",
@@ -22002,27 +21906,11 @@
          "geaendert": true
         },
         {
-         "stunde": "1",
-         "fach": "Mu",
-         "klasse": "",
-         "raum": "310",
-         "info": "Auswertung: WK; Ku 9A verlegt nach St.5 (Schud)",
-         "geaendert": true
-        },
-        {
          "stunde": "2",
          "fach": "---",
          "klasse": "",
          "raum": "",
          "info": "Ku 9A verlegt nach St.6",
-         "geaendert": true
-        },
-        {
-         "stunde": "2",
-         "fach": "Mu",
-         "klasse": "",
-         "raum": "310",
-         "info": "Auswertung: WK; Ku 9A verlegt nach St.6 (Schud)",
          "geaendert": true
         },
         {
@@ -22084,24 +21972,7 @@
        ]
       },
       "See": {
-       "entries": [
-        {
-         "stunde": "1",
-         "fach": "Mu",
-         "klasse": "",
-         "raum": "310",
-         "info": "Auswertung: WK",
-         "geaendert": true
-        },
-        {
-         "stunde": "2",
-         "fach": "Mu",
-         "klasse": "",
-         "raum": "310",
-         "info": "Auswertung: WK",
-         "geaendert": true
-        }
-       ],
+       "entries": [],
        "aufsichten": []
       },
       "Sta": {
@@ -22225,22 +22096,6 @@
       },
       "Ter": {
        "entries": [
-        {
-         "stunde": "1",
-         "fach": "Mu",
-         "klasse": "",
-         "raum": "310",
-         "info": "Auswertung: WK",
-         "geaendert": true
-        },
-        {
-         "stunde": "2",
-         "fach": "Mu",
-         "klasse": "",
-         "raum": "310",
-         "info": "Auswertung: WK",
-         "geaendert": true
-        },
         {
          "stunde": "5",
          "fach": "thea1",

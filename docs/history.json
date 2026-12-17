@@ -734,5 +734,101 @@
    "Std 8 (14:25): Ge 7B verlegt nach St.6"
   ],
   "zeitstempel": "17.12.2026, 04:20"
+ },
+ {
+  "timestamp": "2026-12-17T12:55:14.431039",
+  "lehrer": "Bar",
+  "datum": "Freitag, 18. Dezember 2026",
+  "date_key": "20261218",
+  "changes": [
+   "Planänderung (Details nicht spezifiziert)"
+  ],
+  "zeitstempel": "17.12.2026, 13:52"
+ },
+ {
+  "timestamp": "2026-12-17T12:55:14.431039",
+  "lehrer": "Bes",
+  "datum": "Freitag, 18. Dezember 2026",
+  "date_key": "20261218",
+  "changes": [
+   "Std 3 (09:40): für Ma Mar, in Abstimmung mit H. Marski",
+   "Std 4 (10:25): für Ma Mar"
+  ],
+  "zeitstempel": "17.12.2026, 13:52"
+ },
+ {
+  "timestamp": "2026-12-17T12:55:14.431039",
+  "lehrer": "Bir",
+  "datum": "Freitag, 18. Dezember 2026",
+  "date_key": "20261218",
+  "changes": [
+   "Std 5 (11:40): Mu 9B fällt aus",
+   "Std 6 (12:25): Mu 9B fällt aus"
+  ],
+  "zeitstempel": "17.12.2026, 13:52"
+ },
+ {
+  "timestamp": "2026-12-17T12:55:14.431039",
+  "lehrer": "Bod",
+  "datum": "Freitag, 18. Dezember 2026",
+  "date_key": "20261218",
+  "changes": [
+   "Planänderung (Details nicht spezifiziert)"
+  ],
+  "zeitstempel": "17.12.2026, 13:52"
+ },
+ {
+  "timestamp": "2026-12-17T12:55:14.431039",
+  "lehrer": "Kar",
+  "datum": "Freitag, 18. Dezember 2026",
+  "date_key": "20261218",
+  "changes": [
+   "Planänderung (Details nicht spezifiziert)"
+  ],
+  "zeitstempel": "17.12.2026, 13:52"
+ },
+ {
+  "timestamp": "2026-12-17T12:55:14.431039",
+  "lehrer": "Pel",
+  "datum": "Freitag, 18. Dezember 2026",
+  "date_key": "20261218",
+  "changes": [
+   "Std 5 (11:40): Bio 9C gehalten am Mo (14.12.) St.1",
+   "Std 6 (12:25): Bio 9C gehalten am Mo (14.12.) St.2"
+  ],
+  "zeitstempel": "17.12.2026, 13:52"
+ },
+ {
+  "timestamp": "2026-12-17T12:55:14.431039",
+  "lehrer": "Schud",
+  "datum": "Freitag, 18. Dezember 2026",
+  "date_key": "20261218",
+  "changes": [
+   "Std 1 (07:40): Ku 9A verlegt nach St.5",
+   "Std 2 (08:25): Ku 9A verlegt nach St.6",
+   "Std 5 (11:40): Ku 9A verlegt von St.1",
+   "Std 6 (12:25): Ku 9A verlegt von St.2"
+  ],
+  "zeitstempel": "17.12.2026, 13:52"
+ },
+ {
+  "timestamp": "2026-12-17T12:55:14.431039",
+  "lehrer": "See",
+  "datum": "Freitag, 18. Dezember 2026",
+  "date_key": "20261218",
+  "changes": [
+   "Planänderung (Details nicht spezifiziert)"
+  ],
+  "zeitstempel": "17.12.2026, 13:52"
+ },
+ {
+  "timestamp": "2026-12-17T12:55:14.431039",
+  "lehrer": "Ter",
+  "datum": "Freitag, 18. Dezember 2026",
+  "date_key": "20261218",
+  "changes": [
+   "Planänderung (Details nicht spezifiziert)"
+  ],
+  "zeitstempel": "17.12.2026, 13:52"
  }
 ]
