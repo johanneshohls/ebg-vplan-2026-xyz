@@ -1,7 +1,7 @@
 {
  "schule": "Ernst-Barlach-Gymnasium",
- "generiert": "16.12.2026, 22:46 Uhr",
- "last_changed": "2026-12-16T15:18:00",
+ "generiert": "17.12.2026, 04:00 Uhr",
+ "last_changed": "2026-12-17T04:20:00",
  "lehrer": [
   "Bar",
   "Bes",
@@ -17702,7 +17702,7 @@
     },
     "20261217": {
      "datum": "Donnerstag, 17. Dezember 2026",
-     "zeitstempel": "16.12.2026, 15:18",
+     "zeitstempel": "17.12.2026, 04:20",
      "tagesinfo": [
       "4. Block: zentraler Nachschreibetermin, Aula"
      ],
@@ -17783,7 +17783,7 @@
          "stunde": "3",
          "fach": "Mu",
          "klasse": "8B",
-         "raum": "008",
+         "raum": "107",
          "info": "für Span Köh",
          "geaendert": true
         },
@@ -17791,7 +17791,7 @@
          "stunde": "4",
          "fach": "Mu",
          "klasse": "8B",
-         "raum": "008",
+         "raum": "107",
          "info": "für Span Köh",
          "geaendert": true
         },
@@ -18315,17 +18315,17 @@
          "stunde": "3",
          "fach": "GE2",
          "klasse": "11A-11E",
-         "raum": "107",
-         "info": "",
-         "geaendert": false
+         "raum": "008",
+         "info": "für Ge Gor, Raumänderung",
+         "geaendert": true
         },
         {
          "stunde": "4",
          "fach": "GE2",
          "klasse": "11A-11E",
-         "raum": "107",
-         "info": "",
-         "geaendert": false
+         "raum": "008",
+         "info": "für Ge Gor, Raumänderung",
+         "geaendert": true
         },
         {
          "stunde": "5",
