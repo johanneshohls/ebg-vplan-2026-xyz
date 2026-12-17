@@ -1,15 +1,5 @@
 [
  {
-  "timestamp": "2026-12-10T13:30:13.284191",
-  "lehrer": "*",
-  "datum": "Donnerstag, 17. Dezember 2026",
-  "date_key": "20261217",
-  "changes": [
-   "Hinweis: 4. Block: zentraler Nachschreibetermin, Aula"
-  ],
-  "zeitstempel": "10.12.2026, 14:29"
- },
- {
   "timestamp": "2026-12-10T18:15:16.463740",
   "lehrer": "Her",
   "datum": "Montag, 14. Dezember 2026",
