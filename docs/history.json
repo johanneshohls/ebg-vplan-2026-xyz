@@ -1,33 +1,5 @@
 [
  {
-  "timestamp": "2026-12-13T09:00:21.837448",
-  "lehrer": "Gor",
-  "datum": "Montag, 14. Dezember 2026",
-  "date_key": "20261214",
-  "changes": [
-   "Std 3 (09:40): Sk 11D,11A-11C,11E selbst. (v), Selbststudium",
-   "Std 4 (10:25): Sk 11D,11A-11C,11E selbst. (v), Selbststudium",
-   "Std 5 (11:40): Ge 12A-12D selbst. (v), Selbststudium",
-   "Std 6 (12:25): Ge 12A-12D selbst. (v), Selbststudium",
-   "Std 7 (13:40): Ge 9A Isb",
-   "Std 8 (14:25): Ge 9A Isb"
-  ],
-  "zeitstempel": "13.12.2026, 09:56"
- },
- {
-  "timestamp": "2026-12-13T09:00:21.837448",
-  "lehrer": "Isb",
-  "datum": "Montag, 14. Dezember 2026",
-  "date_key": "20261214",
-  "changes": [
-   "Std 5 (11:40): für En Hofm",
-   "Std 6 (12:25): für En Hofm",
-   "Std 7 (13:40): für Ge Isb",
-   "Std 8 (14:25): für Ge Isb"
-  ],
-  "zeitstempel": "13.12.2026, 09:56"
- },
- {
   "timestamp": "2026-12-13T11:00:09.992325",
   "lehrer": "Bes",
   "datum": "Montag, 14. Dezember 2026",
