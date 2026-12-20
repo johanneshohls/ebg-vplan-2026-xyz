@@ -1,16 +1,5 @@
 [
  {
-  "timestamp": "2026-12-13T16:25:11.432210",
-  "lehrer": "Ost",
-  "datum": "Montag, 14. Dezember 2026",
-  "date_key": "20261214",
-  "changes": [
-   "Std 5 (11:40): für De Ost, Raumänderung",
-   "Std 6 (12:25): für De Ost, Raumänderung"
-  ],
-  "zeitstempel": "13.12.2026, 17:23"
- },
- {
   "timestamp": "2026-12-14T04:45:11.273328",
   "lehrer": "Sto",
   "datum": "Montag, 14. Dezember 2026",
