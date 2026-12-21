@@ -1,29 +1,5 @@
 [
  {
-  "timestamp": "2026-12-14T08:15:18.084315",
-  "lehrer": "Schud",
-  "datum": "Montag, 14. Dezember 2026",
-  "date_key": "20261214",
-  "changes": [
-   "Std 3 (09:40): für KILZ Schud, Raumänderung",
-   "Std 4 (10:25): für KILZ Schud, Raumänderung"
-  ],
-  "zeitstempel": "14.12.2026, 09:14"
- },
- {
-  "timestamp": "2026-12-14T08:15:18.084315",
-  "lehrer": "See",
-  "datum": "Montag, 14. Dezember 2026",
-  "date_key": "20261214",
-  "changes": [
-   "Std 3 (09:40): für Geo See, Raumänderung",
-   "Std 4 (10:25): für Geo See, Raumänderung",
-   "Std 5 (11:40): für Geo Mue",
-   "Std 6 (12:25): für Geo Mue"
-  ],
-  "zeitstempel": "14.12.2026, 09:14"
- },
- {
   "timestamp": "2026-12-14T19:30:12.716776",
   "lehrer": "Hofm",
   "datum": "Freitag, 18. Dezember 2026",
