@@ -1,31 +1,5 @@
 [
  {
-  "timestamp": "2026-12-14T04:45:11.273328",
-  "lehrer": "Sto",
-  "datum": "Montag, 14. Dezember 2026",
-  "date_key": "20261214",
-  "changes": [
-   "Std 3 (09:40): für Fr Wag",
-   "Std 4 (10:25): für Fr Wag"
-  ],
-  "zeitstempel": "14.12.2026, 05:44"
- },
- {
-  "timestamp": "2026-12-14T04:45:11.273328",
-  "lehrer": "Wag",
-  "datum": "Montag, 14. Dezember 2026",
-  "date_key": "20261214",
-  "changes": [
-   "Std 1 (07:40): En 12A-12D selbst. (v), Weiterarbeit an Projekten zu Ads; kann zu Hause erledigt werden",
-   "Std 2 (08:25): En 12A-12D selbst. (v), Weiterarbeit an Projekten zu Ads; kann zu Hause erledigt werden",
-   "Std 3 (09:40): Fr 10A Sto",
-   "Std 4 (10:25): Fr 10A Sto",
-   "Std 7 (13:40): En 8D fällt aus",
-   "Std 8 (14:25): En 8D fällt aus"
-  ],
-  "zeitstempel": "14.12.2026, 05:44"
- },
- {
   "timestamp": "2026-12-14T08:15:18.084315",
   "lehrer": "Schud",
   "datum": "Montag, 14. Dezember 2026",
