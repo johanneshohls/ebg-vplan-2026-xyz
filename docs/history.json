@@ -1,35 +1,5 @@
 [
  {
-  "timestamp": "2026-12-16T08:30:11.780871",
-  "lehrer": "Bir",
-  "datum": "Donnerstag, 17. Dezember 2026",
-  "date_key": "20261217",
-  "changes": [
-   "Std 5 (11:40): mue2 11D,11A-11C,11E fällt aus, Zeitausgleich: s. Teilnahme am Weihnachtskonzert",
-   "Std 5 (11:40): für En Hol, Aufgaben liegen vor.",
-   "Std 6 (12:25): mue2 11D,11A-11C,11E fällt aus, Zeitausgleich: s. Teilnahme am Weihnachtskonzert",
-   "Std 6 (12:25): für En Hol, Aufgaben liegen vor.",
-   "Std 9 (15:40): mue1 11D,11A-11C,11E fällt aus, Zeitausgleich: s. Teilnahme am Weihnachtskonzert",
-   "Std 10 (16:25): mue1 11D,11A-11C,11E fällt aus, Zeitausgleich: s. Teilnahme am Weihnachtskonzert"
-  ],
-  "zeitstempel": "16.12.2026, 09:25"
- },
- {
-  "timestamp": "2026-12-16T08:30:11.780871",
-  "lehrer": "Hol",
-  "datum": "Donnerstag, 17. Dezember 2026",
-  "date_key": "20261217",
-  "changes": [
-   "Std 1 (07:40): En 12A-12D selbst. (v), s. IServ: Aufgaben durch FL erteilt; kann zu Hause erledigt werden",
-   "Std 2 (08:25): En 12A-12D selbst. (v), s. IServ: Aufgaben durch FL erteilt; kann zu Hause erledigt werden",
-   "Std 3 (09:40): En 11D,11A-11C,11E selbst. (v), s. IServ: Aufgaben durch FL erteilt; Anwesenheitspflicht",
-   "Std 4 (10:25): En 11D,11A-11C,11E selbst. (v), s. IServ: Aufgaben durch FL erteilt; Anwesenheitspflicht",
-   "Std 5 (11:40): En 7C Bir, Aufgaben liegen vor.",
-   "Std 6 (12:25): En 7C Bir, Aufgaben liegen vor."
-  ],
-  "zeitstempel": "16.12.2026, 09:25"
- },
- {
   "timestamp": "2026-12-16T10:20:16.669239",
   "lehrer": "Hofm",
   "datum": "Mittwoch, 16. Dezember 2026",
