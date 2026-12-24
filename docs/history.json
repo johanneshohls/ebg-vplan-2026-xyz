@@ -1,37 +1,5 @@
 [
  {
-  "timestamp": "2026-12-17T04:00:14.282295",
-  "lehrer": "Bir",
-  "datum": "Donnerstag, 17. Dezember 2026",
-  "date_key": "20261217",
-  "changes": [
-   "Std 3 (09:40): für Span Köh",
-   "Std 4 (10:25): für Span Köh",
-   "Std 5 (11:40): mue2 11D,11A-11C,11E fällt aus, Zeitausgleich: s. Teilnahme am Weihnachtskonzert",
-   "Std 5 (11:40): für En Hol, Aufgaben liegen vor.",
-   "Std 6 (12:25): mue2 11D,11A-11C,11E fällt aus, Zeitausgleich: s. Teilnahme am Weihnachtskonzert",
-   "Std 6 (12:25): für En Hol, Aufgaben liegen vor.",
-   "Std 9 (15:40): mue1 11D,11A-11C,11E fällt aus, Zeitausgleich: s. Teilnahme am Weihnachtskonzert",
-   "Std 10 (16:25): mue1 11D,11A-11C,11E fällt aus, Zeitausgleich: s. Teilnahme am Weihnachtskonzert"
-  ],
-  "zeitstempel": "17.12.2026, 04:20"
- },
- {
-  "timestamp": "2026-12-17T04:00:14.282295",
-  "lehrer": "Gor",
-  "datum": "Donnerstag, 17. Dezember 2026",
-  "date_key": "20261217",
-  "changes": [
-   "Std 3 (09:40): für Ge Gor, Raumänderung",
-   "Std 4 (10:25): für Ge Gor, Raumänderung",
-   "Std 5 (11:40): Ge 7B verlegt von St.7",
-   "Std 6 (12:25): Ge 7B verlegt von St.8",
-   "Std 7 (13:40): Ge 7B verlegt nach St.5",
-   "Std 8 (14:25): Ge 7B verlegt nach St.6"
-  ],
-  "zeitstempel": "17.12.2026, 04:20"
- },
- {
   "timestamp": "2026-12-17T12:55:14.431039",
   "lehrer": "Bar",
   "datum": "Freitag, 18. Dezember 2026",
