@@ -298,5 +298,532 @@
    "Std 2 (08:25): Auswertung: Hospitation; De 9C Sto, Aufgaben liegen vor."
   ],
   "zeitstempel": "18.12.2026, 09:30"
+ },
+ {
+  "timestamp": "2027-01-02T01:44:34.075513",
+  "lehrer": "Bes",
+  "datum": "Dienstag, 12. Januar 2027",
+  "date_key": "20270112",
+  "changes": [
+   "Std 1 (07:40): Ma 10D verlegt nach Do (14.01.) St.7",
+   "Std 2 (08:25): Ma 10D verlegt nach Do (14.01.) St.8"
+  ],
+  "zeitstempel": "18.12.2026, 09:30"
+ },
+ {
+  "timestamp": "2027-01-02T01:44:34.075513",
+  "lehrer": "Bob",
+  "datum": "Dienstag, 12. Januar 2027",
+  "date_key": "20270112",
+  "changes": [
+   "Std 5 (11:40): Ku 8A verlegt nach Do (14.01.) St.1",
+   "Std 6 (12:25): Ku 8A verlegt nach Do (14.01.) St.2",
+   "Std 7 (13:40): KILZ 7B statt Do (14.01.) St.1",
+   "Std 8 (14:25): KILZ 7B statt Do (14.01.) St.2"
+  ],
+  "zeitstempel": "18.12.2026, 09:30"
+ },
+ {
+  "timestamp": "2027-01-02T01:44:34.075513",
+  "lehrer": "Gor",
+  "datum": "Dienstag, 12. Januar 2027",
+  "date_key": "20270112",
+  "changes": [
+   "Std 5 (11:40): für Sk Gor, Klausur",
+   "Std 6 (12:25): für Sk Gor, Klausur"
+  ],
+  "zeitstempel": "18.12.2026, 09:30"
+ },
+ {
+  "timestamp": "2027-01-02T01:44:34.075513",
+  "lehrer": "Hofm",
+  "datum": "Dienstag, 12. Januar 2027",
+  "date_key": "20270112",
+  "changes": [
+   "Std 1 (07:40): En 10D statt Do (14.01.) St.7",
+   "Std 2 (08:25): En 10D statt Do (14.01.) St.8",
+   "Std 5 (11:40): En 8A statt Do (14.01.) St.1",
+   "Std 6 (12:25): En 8A statt Do (14.01.) St.2"
+  ],
+  "zeitstempel": "18.12.2026, 09:30"
+ },
+ {
+  "timestamp": "2027-01-02T01:44:34.075513",
+  "lehrer": "Hol",
+  "datum": "Dienstag, 12. Januar 2027",
+  "date_key": "20270112",
+  "changes": [
+   "Std 3 (09:40): für Fr Hol, Klausur",
+   "Std 4 (10:25): für Fr Hol, Klausur"
+  ],
+  "zeitstempel": "18.12.2026, 09:30"
+ },
+ {
+  "timestamp": "2027-01-02T01:44:34.075513",
+  "lehrer": "Hun",
+  "datum": "Dienstag, 12. Januar 2027",
+  "date_key": "20270112",
+  "changes": [
+   "Std 5 (11:40): ILZ 7A verlegt nach Do (14.01.) St.1",
+   "Std 6 (12:25): ILZ 7A verlegt nach Do (14.01.) St.2"
+  ],
+  "zeitstempel": "18.12.2026, 09:30"
+ },
+ {
+  "timestamp": "2027-01-02T01:44:34.075513",
+  "lehrer": "Isb",
+  "datum": "Dienstag, 12. Januar 2027",
+  "date_key": "20270112",
+  "changes": [
+   "Std 5 (11:40): Ge 7A statt Do (14.01.) St.5",
+   "Std 6 (12:25): Ge 7A statt Do (14.01.) St.6"
+  ],
+  "zeitstempel": "18.12.2026, 09:30"
+ },
+ {
+  "timestamp": "2027-01-02T01:44:34.075513",
+  "lehrer": "Kar",
+  "datum": "Dienstag, 12. Januar 2027",
+  "date_key": "20270112",
+  "changes": [
+   "Std 5 (11:40): für Mu Kar, Klausur",
+   "Std 6 (12:25): für Mu Kar, Klausur"
+  ],
+  "zeitstempel": "18.12.2026, 09:30"
+ },
+ {
+  "timestamp": "2027-01-02T01:44:34.075513",
+  "lehrer": "Mar",
+  "datum": "Dienstag, 12. Januar 2027",
+  "date_key": "20270112",
+  "changes": [
+   "Std 7 (13:40): En 7B verlegt nach Do (14.01.) St.1",
+   "Std 8 (14:25): En 7B verlegt nach Do (14.01.) St.2"
+  ],
+  "zeitstempel": "18.12.2026, 09:30"
+ },
+ {
+  "timestamp": "2027-01-02T01:44:34.075513",
+  "lehrer": "Bar",
+  "datum": "Mittwoch, 13. Januar 2027",
+  "date_key": "20270113",
+  "changes": [
+   "Std 7 (13:40): Auswertung: WK",
+   "Std 8 (14:25): Auswertung: WK"
+  ],
+  "zeitstempel": "18.12.2026, 09:30"
+ },
+ {
+  "timestamp": "2027-01-02T01:44:34.075513",
+  "lehrer": "Bes",
+  "datum": "Mittwoch, 13. Januar 2027",
+  "date_key": "20270113",
+  "changes": [
+   "Std 7 (13:40): GS07 7A-7D,8A-8E fällt aus",
+   "Std 7 (13:40): Auswertung: WK; GS07 7A-7D,8A-8E fällt aus",
+   "Std 8 (14:25): GS07 7A-7D,8A-8E fällt aus",
+   "Std 8 (14:25): Auswertung: WK; GS07 7A-7D,8A-8E fällt aus"
+  ],
+  "zeitstempel": "18.12.2026, 09:30"
+ },
+ {
+  "timestamp": "2027-01-02T01:44:34.075513",
+  "lehrer": "Bir",
+  "datum": "Mittwoch, 13. Januar 2027",
+  "date_key": "20270113",
+  "changes": [
+   "Std 7 (13:40): GS03 7A-7D,8A-8E fällt aus",
+   "Std 7 (13:40): Auswertung: WK; GS03 7A-7D,8A-8E fällt aus",
+   "Std 8 (14:25): GS03 7A-7D,8A-8E fällt aus",
+   "Std 8 (14:25): Auswertung: WK; GS03 7A-7D,8A-8E fällt aus"
+  ],
+  "zeitstempel": "18.12.2026, 09:30"
+ },
+ {
+  "timestamp": "2027-01-02T01:44:34.075513",
+  "lehrer": "Bod",
+  "datum": "Mittwoch, 13. Januar 2027",
+  "date_key": "20270113",
+  "changes": [
+   "Std 7 (13:40): für Sp Bod, SuS aus BO 1+2: Vocatium; Aula",
+   "Std 8 (14:25): für Sp Bod, SuS aus BO 3+4: Vocatium; Aula"
+  ],
+  "zeitstempel": "18.12.2026, 09:30"
+ },
+ {
+  "timestamp": "2027-01-02T01:44:34.075513",
+  "lehrer": "Gor",
+  "datum": "Mittwoch, 13. Januar 2027",
+  "date_key": "20270113",
+  "changes": [
+   "Std 7 (13:40): für Sk Gor, SuS aus BO 1+2: Vocatium; Aula",
+   "Std 8 (14:25): für Sk Gor, SuS aus BO 3+4: Vocatium; Aula"
+  ],
+  "zeitstempel": "18.12.2026, 09:30"
+ },
+ {
+  "timestamp": "2027-01-02T01:44:34.075513",
+  "lehrer": "Her",
+  "datum": "Mittwoch, 13. Januar 2027",
+  "date_key": "20270113",
+  "changes": [
+   "Std 7 (13:40): für BO Her, externer Partner",
+   "Std 8 (14:25): für BO Her"
+  ],
+  "zeitstempel": "18.12.2026, 09:30"
+ },
+ {
+  "timestamp": "2027-01-02T01:44:34.075513",
+  "lehrer": "Hun",
+  "datum": "Mittwoch, 13. Januar 2027",
+  "date_key": "20270113",
+  "changes": [
+   "Std 7 (13:40): für Ph Hun, SuS aus BO 1+2: Vocatium; Aula",
+   "Std 8 (14:25): für Ph Hun, SuS aus BO 3+4: Vocatium; Aula"
+  ],
+  "zeitstempel": "18.12.2026, 09:30"
+ },
+ {
+  "timestamp": "2027-01-02T01:44:34.075513",
+  "lehrer": "Lan",
+  "datum": "Mittwoch, 13. Januar 2027",
+  "date_key": "20270113",
+  "changes": [
+   "Std 1 (07:40): für Sk Lan, Klausur",
+   "Std 2 (08:25): für Sk Lan, Klausur"
+  ],
+  "zeitstempel": "18.12.2026, 09:30"
+ },
+ {
+  "timestamp": "2027-01-02T01:44:34.075513",
+  "lehrer": "Pel",
+  "datum": "Mittwoch, 13. Januar 2027",
+  "date_key": "20270113",
+  "changes": [
+   "Std 7 (13:40): Auswertung: WK",
+   "Std 8 (14:25): Auswertung: WK"
+  ],
+  "zeitstempel": "18.12.2026, 09:30"
+ },
+ {
+  "timestamp": "2027-01-02T01:44:34.075513",
+  "lehrer": "Schud",
+  "datum": "Mittwoch, 13. Januar 2027",
+  "date_key": "20270113",
+  "changes": [
+   "Std 1 (07:40): für Ku Schud, Klausur",
+   "Std 2 (08:25): für Ku Schud, Klausur",
+   "Std 7 (13:40): Auswertung: WK",
+   "Std 8 (14:25): Auswertung: WK"
+  ],
+  "zeitstempel": "18.12.2026, 09:30"
+ },
+ {
+  "timestamp": "2027-01-02T01:44:34.075513",
+  "lehrer": "See",
+  "datum": "Mittwoch, 13. Januar 2027",
+  "date_key": "20270113",
+  "changes": [
+   "Std 7 (13:40): Auswertung: WK",
+   "Std 8 (14:25): Auswertung: WK"
+  ],
+  "zeitstempel": "18.12.2026, 09:30"
+ },
+ {
+  "timestamp": "2027-01-02T01:44:34.075513",
+  "lehrer": "Ter",
+  "datum": "Mittwoch, 13. Januar 2027",
+  "date_key": "20270113",
+  "changes": [
+   "Std 7 (13:40): Auswertung: WK",
+   "Std 8 (14:25): Auswertung: WK"
+  ],
+  "zeitstempel": "18.12.2026, 09:30"
+ },
+ {
+  "timestamp": "2027-01-02T01:44:34.075513",
+  "lehrer": "Bes",
+  "datum": "Donnerstag, 14. Januar 2027",
+  "date_key": "20270114",
+  "changes": [
+   "Std 7 (13:40): Ma 10D statt Di (12.01.) St.1",
+   "Std 8 (14:25): Ma 10D statt Di (12.01.) St.2"
+  ],
+  "zeitstempel": "18.12.2026, 09:30"
+ },
+ {
+  "timestamp": "2027-01-02T01:44:34.075513",
+  "lehrer": "Bob",
+  "datum": "Donnerstag, 14. Januar 2027",
+  "date_key": "20270114",
+  "changes": [
+   "Std 1 (07:40): KILZ 7B gehalten am Di (12.01.) St.7",
+   "Std 1 (07:40): Ku 8A statt Di (12.01.) St.5; KILZ 7B gehalten am Di (12.01.) St.7",
+   "Std 2 (08:25): KILZ 7B gehalten am Di (12.01.) St.8",
+   "Std 2 (08:25): Ku 8A statt Di (12.01.) St.6; KILZ 7B gehalten am Di (12.01.) St.8"
+  ],
+  "zeitstempel": "18.12.2026, 09:30"
+ },
+ {
+  "timestamp": "2027-01-02T01:44:34.075513",
+  "lehrer": "Hofm",
+  "datum": "Donnerstag, 14. Januar 2027",
+  "date_key": "20270114",
+  "changes": [
+   "Std 1 (07:40): En 8A gehalten am Di (12.01.) St.5",
+   "Std 2 (08:25): En 8A gehalten am Di (12.01.) St.6",
+   "Std 3 (09:40): En 12A-12D selbst. (v), s. IServ: Aufgaben durch FL erteilt; Anwesenheitspflicht",
+   "Std 4 (10:25): En 12A-12D selbst. (v), s. IServ: Aufgaben durch FL erteilt; Anwesenheitspflicht",
+   "Std 7 (13:40): En 10D gehalten am Di (12.01.) St.1",
+   "Std 8 (14:25): En 10D gehalten am Di (12.01.) St.2"
+  ],
+  "zeitstempel": "18.12.2026, 09:30"
+ },
+ {
+  "timestamp": "2027-01-02T01:44:34.075513",
+  "lehrer": "Hun",
+  "datum": "Donnerstag, 14. Januar 2027",
+  "date_key": "20270114",
+  "changes": [
+   "Std 1 (07:40): ILZ 7A statt Di (12.01.) St.5",
+   "Std 2 (08:25): ILZ 7A statt Di (12.01.) St.6"
+  ],
+  "zeitstempel": "18.12.2026, 09:30"
+ },
+ {
+  "timestamp": "2027-01-02T01:44:34.075513",
+  "lehrer": "Isb",
+  "datum": "Donnerstag, 14. Januar 2027",
+  "date_key": "20270114",
+  "changes": [
+   "Std 1 (07:40): ILZ 7A verlegt nach Fr (15.01.) St.1 (Pel)",
+   "Std 2 (08:25): En 7A verlegt nach Fr (15.01.) St.2, Hospitation: Herr Pohla, Frau Fuhrmann, Herr Priesemuth",
+   "Std 5 (11:40): Ge 7A gehalten am Di (12.01.) St.5",
+   "Std 6 (12:25): Ge 7A gehalten am Di (12.01.) St.6"
+  ],
+  "zeitstempel": "18.12.2026, 09:30"
+ },
+ {
+  "timestamp": "2027-01-02T01:44:34.075513",
+  "lehrer": "Köh",
+  "datum": "Donnerstag, 14. Januar 2027",
+  "date_key": "20270114",
+  "changes": [
+   "Std 1 (07:40): für Lat Köh, Raumänderung",
+   "Std 2 (08:25): für Lat Köh, Raumänderung"
+  ],
+  "zeitstempel": "18.12.2026, 09:30"
+ },
+ {
+  "timestamp": "2027-01-02T01:44:34.075513",
+  "lehrer": "Mar",
+  "datum": "Donnerstag, 14. Januar 2027",
+  "date_key": "20270114",
+  "changes": [
+   "Std 1 (07:40): En 7B statt Di (12.01.) St.7",
+   "Std 2 (08:25): En 7B statt Di (12.01.) St.8"
+  ],
+  "zeitstempel": "18.12.2026, 09:30"
+ },
+ {
+  "timestamp": "2027-01-02T01:44:34.075513",
+  "lehrer": "Sta",
+  "datum": "Donnerstag, 14. Januar 2027",
+  "date_key": "20270114",
+  "changes": [
+   "Std 5 (11:40): Ma 7A statt Fr (15.01.) St.1",
+   "Std 6 (12:25): Ma 7A statt Fr (15.01.) St.2"
+  ],
+  "zeitstempel": "18.12.2026, 09:30"
+ },
+ {
+  "timestamp": "2027-01-02T01:44:34.075513",
+  "lehrer": "Bar",
+  "datum": "Freitag, 15. Januar 2027",
+  "date_key": "20270115",
+  "changes": [
+   "Std 3 (09:40): Inf 12A-12D selbst. (v), s. IServ: Aufgaben durch FL erteilt; kann zu Hause erledigt werden",
+   "Std 4 (10:25): Inf 12A-12D selbst. (v), s. IServ: Aufgaben durch FL erteilt; kann zu Hause erledigt werden",
+   "Std 7 (13:40): Inf 12A-12D selbst. (v), s. IServ: Aufgaben durch FL erteilt; kann zu Hause erledigt werden",
+   "Std 8 (14:25): Inf 12A-12D selbst. (v), s. IServ: Aufgaben durch FL erteilt; kann zu Hause erledigt werden"
+  ],
+  "zeitstempel": "18.12.2026, 09:30"
+ },
+ {
+  "timestamp": "2027-01-02T01:44:34.075513",
+  "lehrer": "Bir",
+  "datum": "Freitag, 15. Januar 2027",
+  "date_key": "20270115",
+  "changes": [
+   "Std 1 (07:40): für En Pri, Aufgaben erteilt.",
+   "Std 1 (07:40): B VK fällt aus",
+   "Std 2 (08:25): für En Pri, Aufgaben erteilt.",
+   "Std 2 (08:25): B VK fällt aus"
+  ],
+  "zeitstempel": "18.12.2026, 09:30"
+ },
+ {
+  "timestamp": "2027-01-02T01:44:34.075513",
+  "lehrer": "Bod",
+  "datum": "Freitag, 15. Januar 2027",
+  "date_key": "20270115",
+  "changes": [
+   "Std 3 (09:40): für Sk Bod, Raumänderung",
+   "Std 4 (10:25): für Sk Bod, Raumänderung"
+  ],
+  "zeitstempel": "18.12.2026, 09:30"
+ },
+ {
+  "timestamp": "2027-01-02T01:44:34.075513",
+  "lehrer": "Bri",
+  "datum": "Freitag, 15. Januar 2027",
+  "date_key": "20270115",
+  "changes": [
+   "Std 5 (11:40): für Ma Käc, Raumänderung",
+   "Std 6 (12:25): für Ma Käc, Raumänderung"
+  ],
+  "zeitstempel": "18.12.2026, 09:30"
+ },
+ {
+  "timestamp": "2027-01-02T01:44:34.075513",
+  "lehrer": "Fel",
+  "datum": "Freitag, 15. Januar 2027",
+  "date_key": "20270115",
+  "changes": [
+   "Std 1 (07:40): Span 10C verlegt von St.5",
+   "Std 2 (08:25): Span 10C verlegt von St.6",
+   "Std 5 (11:40): Span 10C verlegt nach St.1",
+   "Std 6 (12:25): Span 10C verlegt nach St.2"
+  ],
+  "zeitstempel": "18.12.2026, 09:30"
+ },
+ {
+  "timestamp": "2027-01-02T01:44:34.075513",
+  "lehrer": "Gor",
+  "datum": "Freitag, 15. Januar 2027",
+  "date_key": "20270115",
+  "changes": [
+   "Std 1 (07:40): Ge 10C verlegt nach St.5, Hospitation: Herr Pohla, Frau Fuhrmann",
+   "Std 2 (08:25): Ge 10C verlegt nach St.6 (Mar), Aufgaben liegen vor.",
+   "Std 5 (11:40): Ge 10C verlegt von St.1, Hospitation: Herr Pohla, Frau Fuhrmann",
+   "Std 6 (12:25): Auswertung; R 104"
+  ],
+  "zeitstempel": "18.12.2026, 09:30"
+ },
+ {
+  "timestamp": "2027-01-02T01:44:34.075513",
+  "lehrer": "Her",
+  "datum": "Freitag, 15. Januar 2027",
+  "date_key": "20270115",
+  "changes": [
+   "Std 3 (09:40): für BO Her, Raumänderung",
+   "Std 4 (10:25): für BO Her, Raumänderung"
+  ],
+  "zeitstempel": "18.12.2026, 09:30"
+ },
+ {
+  "timestamp": "2027-01-02T01:44:34.075513",
+  "lehrer": "Hofm",
+  "datum": "Freitag, 15. Januar 2027",
+  "date_key": "20270115",
+  "changes": [
+   "Std 1 (07:40): für En Hofm, Raumänderung",
+   "Std 2 (08:25): für En Hofm, Raumänderung"
+  ],
+  "zeitstempel": "18.12.2026, 09:30"
+ },
+ {
+  "timestamp": "2027-01-02T01:44:34.075513",
+  "lehrer": "Hoh",
+  "datum": "Freitag, 15. Januar 2027",
+  "date_key": "20270115",
+  "changes": [
+   "Std 5 (11:40): für Ma Hoh, Raumänderung",
+   "Std 6 (12:25): für Ma Hoh, Raumänderung"
+  ],
+  "zeitstempel": "18.12.2026, 09:30"
+ },
+ {
+  "timestamp": "2027-01-02T01:44:34.075513",
+  "lehrer": "Isb",
+  "datum": "Freitag, 15. Januar 2027",
+  "date_key": "20270115",
+  "changes": [
+   "Std 1 (07:40): Ge 10C verlegt nach St.5, Hospitation: Herr Pohla, Frau Fuhrmann",
+   "Std 2 (08:25): Ge 10C verlegt nach St.6 (Mar), Aufgaben liegen vor.",
+   "Std 2 (08:25): En 7A statt Do (14.01.) St.2, Hospitation: Herr Pohla, Frau Fuhrmann, Herr Priesemuth; Ge 10C verlegt nach St.6 (Mar), Aufgaben liegen vor.",
+   "Std 3 (09:40): Auswertung; R 104",
+   "Std 4 (10:25): Auswertung; R 104",
+   "Std 5 (11:40): Ge 10C verlegt von St.1, Hospitation: Herr Pohla, Frau Fuhrmann",
+   "Std 6 (12:25): Auswertung; R 104"
+  ],
+  "zeitstempel": "18.12.2026, 09:30"
+ },
+ {
+  "timestamp": "2027-01-02T01:44:34.075513",
+  "lehrer": "Käc",
+  "datum": "Freitag, 15. Januar 2027",
+  "date_key": "20270115",
+  "changes": [
+   "Std 5 (11:40): für Ma Käc, Raumänderung",
+   "Std 6 (12:25): für Ma Käc, Raumänderung"
+  ],
+  "zeitstempel": "18.12.2026, 09:30"
+ },
+ {
+  "timestamp": "2027-01-02T01:44:34.075513",
+  "lehrer": "Mar",
+  "datum": "Freitag, 15. Januar 2027",
+  "date_key": "20270115",
+  "changes": [
+   "Std 1 (07:40): für En Mar, Raumänderung",
+   "Std 2 (08:25): für En Mar, Raumänderung",
+   "Std 6 (12:25): verlegt von St.2 (Ge Isb), Aufgaben liegen vor."
+  ],
+  "zeitstempel": "18.12.2026, 09:30"
+ },
+ {
+  "timestamp": "2027-01-02T01:44:34.075513",
+  "lehrer": "Pel",
+  "datum": "Freitag, 15. Januar 2027",
+  "date_key": "20270115",
+  "changes": [
+   "Std 1 (07:40): statt Do (14.01.) St.1 (En Isb)"
+  ],
+  "zeitstempel": "18.12.2026, 09:30"
+ },
+ {
+  "timestamp": "2027-01-02T01:44:34.075513",
+  "lehrer": "Pri",
+  "datum": "Freitag, 15. Januar 2027",
+  "date_key": "20270115",
+  "changes": [
+   "Std 1 (07:40): En 7D Bir, Aufgaben erteilt.",
+   "Std 2 (08:25): En 7D Bir, Aufgaben erteilt.",
+   "Std 3 (09:40): Auswertung; R 104"
+  ],
+  "zeitstempel": "18.12.2026, 09:30"
+ },
+ {
+  "timestamp": "2027-01-02T01:44:34.075513",
+  "lehrer": "Sta",
+  "datum": "Freitag, 15. Januar 2027",
+  "date_key": "20270115",
+  "changes": [
+   "Std 1 (07:40): Ma 7A gehalten am Do (14.01.) St.5",
+   "Std 2 (08:25): Ma 7A gehalten am Do (14.01.) St.6"
+  ],
+  "zeitstempel": "18.12.2026, 09:30"
+ },
+ {
+  "timestamp": "2027-01-02T01:44:34.075513",
+  "lehrer": "Tuh",
+  "datum": "Freitag, 15. Januar 2027",
+  "date_key": "20270115",
+  "changes": [
+   "Std 3 (09:40): für De Tuh, Klausur",
+   "Std 4 (10:25): für De Tuh, Klausur"
+  ],
+  "zeitstempel": "18.12.2026, 09:30"
  }
 ]
